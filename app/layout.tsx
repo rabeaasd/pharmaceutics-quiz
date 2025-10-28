@@ -6,8 +6,8 @@ import type { Metadata } from "next"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Microbiology Quiz",
-  description: "Test your knowledge of microbiology interactively.",
+  title: "Pharmaceutics Quiz",
+  description: "Test your knowledge of pharmaceutics interactively.",
 }
 
 // ✅ Root layout

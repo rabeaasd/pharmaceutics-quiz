@@ -69,6446 +69,6226 @@ function shuffleQuestions(data: MedicalTerminology): QuestionItem[] {
 
 
 const baseQuestions: MedicalTerminology = {
-  "page_1_2": {
-    "question": "What is the definition of Microbiology?",
+  "page_2": {
+    "question": "What is the general definition of a solution?",
     "options": {
-      "A": "The science that deals with the study of macroscopic organisms.",
-      "B": "The science that deals with the study of microorganisms, their related activities, and their influences on life.",
-      "C": "The science that only studies beneficial applications of microbes.",
-      "D": "The science that studies the classification of animals and plants."
+      "A": "A heterogenous multi-phase system.",
+      "B": "A homogenous one-phase system consisting of two or more components.",
+      "C": "A system where the solute is unevenly distributed.",
+      "D": "A liquid system consisting of only one component."
     },
     "answer": "B"
   },
-  "page_2": {
-    "question": "Microbiology serves which other areas?",
+  "page_2_2": {
+    "question": "What is the term for the component which is dispersed as molecules or ions in the solvent?",
     "options": {
-      "A": "Only medicine and industry.",
-      "B": "Only agriculture and botany.",
-      "C": "Science, industry and agriculture.",
-      "D": "Philosophy and the arts."
+      "A": "The solvent",
+      "B": "The solution",
+      "C": "The phase",
+      "D": "The solute"
     },
-    "answer": "C"
+    "answer": "D"
+  },
+  "page_2_3": {
+    "question": "What is the term for the phase in which the dispersion occurs?",
+    "options": {
+      "A": "The solute",
+      "B": "The solvent",
+      "C": "The solution",
+      "D": "The component"
+    },
+    "answer": "B"
+  },
+  "page_2_4": {
+    "options": {
+      "A": "Solid only",
+      "B": "Liquid only",
+      "C": "Solid and liquid only",
+      "D": "Solid, liquid, and gas"
+    },
+    "answer": "D",
+    "question": "According to the lecture, the solute could be in which state(s) of matter?"
+  },
+  "page_2_5": {
+    "options": {
+      "A": "Uniformly and completely",
+      "B": "Unevenly and partially",
+      "C": "As a separate phase",
+      "D": "As suspended particles"
+    },
+    "answer": "A",
+    "question": "In a solution, how is the solute distributed within the solvent?"
   },
   "page_3": {
-    "question": "What is Bacteriology the study of?",
     "options": {
-      "A": "Fungi",
-      "B": "Bacteria",
-      "C": "Viruses",
-      "D": "Algae"
+      "A": "A liquid preparation where the drug is suspended in a vehicle.",
+      "B": "A solid preparation containing a therapeutic agent.",
+      "C": "A liquid preparation where the therapeutic agent and excipients are dissolved in a solvent system.",
+      "D": "Any mixture of a drug and a vehicle."
     },
-    "answer": "B"
+    "answer": "C",
+    "question": "What is the definition of a 'Pharmaceutical solution'?"
   },
   "page_3_2": {
-    "question": "What is Mycology the study of?",
     "options": {
-      "A": "Algae",
-      "B": "Parasites",
-      "C": "Bacteria",
-      "D": "Fungi"
+      "A": "Drug",
+      "B": "Excipient",
+      "C": "Vehicle",
+      "D": "Solute"
     },
-    "answer": "D"
+    "answer": "C",
+    "question": "In a pharmaceutical solution, the chosen solvent system is also known as the:"
   },
   "page_3_3": {
-    "question": "What is Phycology the study of?",
     "options": {
-      "A": "Algae",
-      "B": "Fungi",
-      "C": "Bacteria",
-      "D": "Viruses"
+      "A": "Excipients",
+      "B": "Solutes",
+      "C": "Suspensions",
+      "D": "Extractives"
     },
-    "answer": "A"
-  },
-  "page_3_4": {
-    "question": "What does Protozoology or Parasitology study?",
-    "options": {
-      "A": "Only protozoa.",
-      "B": "Only helminthes.",
-      "C": "Parasites including protozoa, helminthes, and some parasitic insects.",
-      "D": "Viruses and prions."
-    },
-    "answer": "C"
-  },
-  "page_3_5": {
-    "question": "Virology is the study of...",
-    "options": {
-      "A": "Bacteria and fungi.",
-      "B": "Algae and protozoa.",
-      "C": "Viruses and virus-like particles such as viroids and prions.",
-      "D": "Only infectious diseases."
-    },
-    "answer": "C"
+    "answer": "A",
+    "question": "Besides the therapeutic agent (drug), what other components are mentioned as being dissolved in a pharmaceutical solution?"
   },
   "page_4": {
-    "question": "Which functional discipline of Microbiology studies host reactions to microorganisms?",
     "options": {
-      "A": "Medical Microbiology",
-      "B": "Immunology",
-      "C": "Veterinary Microbiology",
-      "D": "Pharmaceutical Microbiology"
+      "A": "They are always chemically stable in water.",
+      "B": "They can be formulated for different routes of administration.",
+      "C": "They are inexpensive to ship and carry.",
+      "D": "They do not require preservatives."
     },
-    "answer": "B"
+    "answer": "B",
+    "question": "Which of the following is listed as an advantage of solutions?"
   },
   "page_4_2": {
-    "question": "What is Medical Microbiology concerned with?",
     "options": {
-      "A": "The development of drugs for microbes.",
-      "B": "Roles of microorganisms in infectious diseases in humans.",
-      "C": "Animal infectious diseases.",
-      "D": "Applications of microorganisms in fermentation."
+      "A": "Orally",
+      "B": "In mouth & throat",
+      "C": "In body cavities",
+      "D": "Topical"
     },
-    "answer": "B"
+    "answer": "A",
+    "question": "Syrups, Elixirs, and Drops are given as examples of solutions for which route of administration?"
   },
   "page_4_3": {
-    "question": "Which discipline is concerned with the development of drugs and agents for microbial control?",
     "options": {
-      "A": "Immunology",
-      "B": "Medical Microbiology",
-      "C": "Pharmaceutical Microbiology",
-      "D": "Biotechnology"
+      "A": "Orally",
+      "B": "Topically",
+      "C": "In mouth & throat",
+      "D": "In body cavities"
     },
-    "answer": "C"
+    "answer": "D",
+    "question": "Douches and enemas are examples of solutions for administration:"
   },
   "page_4_4": {
-    "question": "Biotechnology is concerned with the applications of microorganisms in which field especially?",
     "options": {
-      "A": "Infectious diseases in humans.",
-      "B": "Animal infectious diseases.",
-      "C": "Fermentation industries.",
-      "D": "Host reactions to microorganisms."
+      "A": "Orally",
+      "B": "Topically",
+      "C": "In mouth & throat",
+      "D": "In body cavities"
     },
-    "answer": "C"
+    "answer": "C",
+    "question": "Mouthwash and gargles are examples of solutions for administration:"
+  },
+  "page_4_5": {
+    "options": {
+      "A": "Orally",
+      "B": "Topical",
+      "C": "In mouth & throat",
+      "D": "In body cavities"
+    },
+    "answer": "B",
+    "question": "Collodions and lotions are examples of solutions for which route of administration?"
+  },
+  "page_4_6": {
+    "options": {
+      "A": "Healthy adults",
+      "B": "Athletes",
+      "C": "Elderly patients and infants",
+      "D": "Patients with no difficulty in swallowing"
+    },
+    "answer": "C",
+    "question": "Solutions are 'easier to swallow,' which is an advantage for which patient groups?"
+  },
+  "page_4_7": {
+    "options": {
+      "A": "It is less than solid-dosage forms.",
+      "B": "It is greater than solid-dosage forms.",
+      "C": "It is exactly the same as solid-dosage forms.",
+      "D": "Bioavailability is not a factor."
+    },
+    "answer": "B",
+    "question": "How does the bioavailability of pharmaceutical solutions compare to oral solid-dosage forms?"
+  },
+  "page_4_8": {
+    "options": {
+      "A": "It requires a dissolution step.",
+      "B": "It does not require a dissolution step before absorption.",
+      "C": "It has a lower bioavailability.",
+      "D": "It must be shaken before use."
+    },
+    "answer": "B",
+    "question": "Why is the therapeutic response of a solution faster than a solid dosage form?"
+  },
+  "page_4_9": {
+    "options": {
+      "A": "They are homogenous, providing a uniform dose.",
+      "B": "They require shaking to ensure a uniform dose.",
+      "C": "They are less uniform than suspensions.",
+      "D": "They must be administered with a special device."
+    },
+    "answer": "A",
+    "question": "What is the advantage of solutions regarding dose uniformity?"
+  },
+  "page_4_10": {
+    "options": {
+      "A": "Aspirin",
+      "B": "Antibiotics",
+      "C": "Paracetamol",
+      "D": "Sodium Bicarbonate"
+    },
+    "answer": "A",
+    "question": "What drug is given as an example of an irritant whose effect can be diluted by formulation as a solution?"
+  },
+  "page_4_11": {
+    "options": {
+      "A": "They concentrate the irritant effect.",
+      "B": "They dilute the irritant effect and minimize adverse effects.",
+      "C": "They bypass the GIT.",
+      "D": "They make the drug chemically unstable."
+    },
+    "answer": "B",
+    "question": "How do solutions help with the irritant effect of some drugs in the GIT?"
   },
   "page_5": {
-    "question": "What is Genetic engineering concerned with?",
     "options": {
-      "A": "The study of animal infectious diseases.",
-      "B": "The manipulation of microorganisms for the production of valuable human proteins.",
-      "C": "Exploring food spoilage and food-born disease.",
-      "D": "The distribution and role of microorganisms in the environment."
+      "A": "They are easy to swallow.",
+      "B": "They provide a uniform dose.",
+      "C": "They are difficult to mask the unpleasant taste.",
+      "D": "They have a fast therapeutic response."
     },
-    "answer": "B"
+    "answer": "C",
+    "question": "Which of the following is listed as a disadvantage of solutions?"
   },
   "page_5_2": {
-    "question": "What technology does genetic engineering utilize for the production of valuable human proteins?",
     "options": {
-      "A": "Fermentation technology.",
-      "B": "Recombinant DNA technology.",
-      "C": "Food spoilage analysis.",
-      "D": "Pest control technology."
+      "A": "Aspirin",
+      "B": "Antibiotics",
+      "C": "Collodions",
+      "D": "Aspirin"
     },
-    "answer": "B"
+    "answer": "B",
+    "question": "Solutions are unsuitable for therapeutic agents that are chemically unstable in water. What example is given?"
   },
   "page_5_3": {
-    "question": "Which discipline explores food spoilage, food-born disease, and flavors from microbial origin?",
     "options": {
-      "A": "Genetic engineering",
-      "B": "Microbial Ecology",
-      "C": "Food Microbiology",
-      "D": "Agricultural Microbiology"
+      "A": "Poor solubility",
+      "B": "High stability",
+      "C": "Good taste",
+      "D": "Low irritant effect"
     },
-    "answer": "C"
+    "answer": "A",
+    "question": "What property of certain therapeutic agents may prohibit their formulation as solutions?"
   },
   "page_5_4": {
-    "question": "What is Microbial Ecology the study of?",
     "options": {
-      "A": "The distribution and role of microorganisms in the environment.",
-      "B": "Microbial populations of significance to plant disease.",
-      "C": "Production of valuable human proteins.",
-      "D": "Food spoilage and food-born disease."
+      "A": "They are lightweight.",
+      "B": "They are expensive to ship and are bulky.",
+      "C": "They are non-breakable.",
+      "D": "They have a pleasant taste."
     },
-    "answer": "A"
+    "answer": "B",
+    "question": "What is a logistical disadvantage of solutions mentioned in the lecture?"
   },
   "page_5_5": {
-    "question": "Which discipline deals with microbial populations significant to plant disease, fertilization, and crop improvement?",
     "options": {
-      "A": "Food Microbiology",
-      "B": "Microbial Ecology",
-      "C": "Genetic engineering",
-      "D": "Agricultural Microbiology"
+      "A": "To mask the unpleasant taste.",
+      "B": "Because they are excellent growth media for bacteria.",
+      "C": "To make them easier to swallow.",
+      "D": "To increase their bioavailability."
     },
-    "answer": "D"
+    "answer": "B",
+    "question": "Why is a preservative required for solutions?"
+  },
+  "page_5_6": {
+    "options": {
+      "A": "Glass bottles are liable to be broken.",
+      "B": "Glass bottles are inexpensive.",
+      "C": "They do not require containers.",
+      "D": "They are easy to carry."
+    },
+    "answer": "A",
+    "question": "What disadvantage is related to the container of solutions?"
+  },
+  "page_5_7": {
+    "options": {
+      "A": "A preservative",
+      "B": "Shaking",
+      "C": "Heating",
+      "D": "A measuring device"
+    },
+    "answer": "D",
+    "question": "What is required for the administration of a solution dose, which is listed as a disadvantage?"
   },
   "page_6": {
-    "question": "What three areas does the discipline of Taxonomy deal with?",
     "options": {
-      "A": "Classification, Identification and Nomenclature (naming).",
-      "B": "Bacteriology, Mycology, and Virology.",
-      "C": "Morphology, Staining, and Physiology.",
-      "D": "Food, Medical, and Agricultural Microbiology."
+      "A": "Simple Solutions Method",
+      "B": "Solutions by chemical reactions",
+      "C": "Solutions by Extraction",
+      "D": "Solutions by Deionization"
     },
-    "answer": "A"
-  },
-  "page_6_2": {
-    "question": "What is the correct hierarchical order for the Classification of Living Organisms?",
-    "options": {
-      "A": "Kingdoms, Families, Genera, Species, Classes, Orders.",
-      "B": "Kingdoms, Divisions (phylum), Classes, Orders, Families, Genera, then Species.",
-      "C": "Species, Genera, Families, Orders, Classes, Kingdoms.",
-      "D": "Divisions, Kingdoms, Classes, Families, Orders, Species."
-    },
-    "answer": "B"
-  },
-  "page_6_3": {
-    "question": "In Linnaeus Classification (1753), what were the two kingdoms all living creatures were classified into?",
-    "options": {
-      "A": "Kingdom Protista and Kingdom Monera.",
-      "B": "Kingdom Animals and Kingdom Plants.",
-      "C": "Kingdom Fungi and Kingdom Protista.",
-      "D": "Kingdom Bacteria and Kingdom Archaea."
-    },
-    "answer": "B"
-  },
-  "page_6_4": {
-    "question": "In Haeckel Classification (1865), what separate kingdom were microorganisms grouped into?",
-    "options": {
-      "A": "Kingdom Fungi.",
-      "B": "Kingdom Monera.",
-      "C": "Kingdom Protista.",
-      "D": "Kingdom Animalia."
-    },
-    "answer": "C"
+    "answer": "D",
+    "question": "Which of the following is NOT listed as a method of solution preparation?"
   },
   "page_7": {
-    "question": "Who proposed the five-kingdom classification system in 1969?",
     "options": {
-      "A": "Carlos Linnaeus",
-      "B": "Haeckel",
-      "C": "Whittaker",
-      "D": "Louis Pasteur"
+      "A": "Stirring or heating",
+      "B": "Extraction",
+      "C": "Chemical reaction",
+      "D": "Precipitation"
     },
-    "answer": "C"
+    "answer": "A",
+    "question": "The 'Simple solutions method' involves dissolving a solute in a solvent by:"
   },
   "page_7_2": {
-    "question": "What are the five kingdoms in the Whittaker Classification system?",
     "options": {
-      "A": "Animalia, Plantae, Protista, Fungi, and Monera.",
-      "B": "Animalia, Plantae, Bacteria, Archaea, and Eukarya.",
-      "C": "Animals, Plants, Protista, Bacteria, and Viruses.",
-      "D": "Prokaryotes, Eukaryotes, Fungi, Plants, and Animals."
+      "A": "The finer the subdivision, the more slowly it will be soluble.",
+      "B": "Subdivision has no effect on solubility speed.",
+      "C": "The finer a drug is in subdivision, the more quickly it will be soluble.",
+      "D": "Only large particles can be dissolved."
     },
-    "answer": "A"
+    "answer": "C",
+    "question": "What is the relationship between a drug's subdivision and its solubility speed?"
+  },
+  "page_7_3": {
+    "options": {
+      "A": "Lime water",
+      "B": "Lugol's solution",
+      "C": "Magnesium citrate solution",
+      "D": "Orange flower water"
+    },
+    "answer": "B",
+    "question": "Strong iodine solution, USP, is also known as:"
+  },
+  "page_7_4": {
+    "options": {
+      "A": "Lime water",
+      "B": "Lugol's solution",
+      "C": "Magnesium citrate solution",
+      "D": "Peppermint water"
+    },
+    "answer": "A",
+    "question": "Calcium hydroxide topical solution, USP, is also known as:"
+  },
+  "page_7_5": {
+    "options": {
+      "A": "Preservatives",
+      "B": "Vehicles or ingredients in more complex preparations.",
+      "C": "Solid-dosage forms.",
+      "D": "Pyrogens."
+    },
+    "answer": "B",
+    "question": "Simple solutions can be used as complete medicinal agents and as:"
   },
   "page_8": {
-    "question": "According to the Whittaker classification, microorganisms occupy how many kingdoms?",
     "options": {
-      "A": "One",
-      "B": "Two",
-      "C": "Three",
-      "D": "Five"
+      "A": "The solvent will deteriorate from heat.",
+      "B": "A volatile or aromatic liquid would be lost.",
+      "C": "The solute may be decomposed by heat.",
+      "D": "The solute is a stable, non-volatile salt."
     },
-    "answer": "C"
+    "answer": "D",
+    "question": "Heating is undesirable when preparing solutions in all of the following cases EXCEPT:"
   },
   "page_8_2": {
-    "question": "Which kingdom includes protozoa and single-celled algae?",
     "options": {
-      "A": "Protista",
-      "B": "Fungi",
-      "C": "Monera",
-      "D": "Animalia"
+      "A": "Chloral hydrate or sodium bicarbonate",
+      "B": "Iodine or calcium hydroxide",
+      "C": "Aspirin or antibiotics",
+      "D": "Magnesium carbonate or citric acid"
     },
-    "answer": "A"
+    "answer": "A",
+    "question": "What two examples are given of solutes that may be decomposed by heat?"
   },
   "page_8_3": {
-    "question": "Which kingdom includes molds and yeasts?",
     "options": {
-      "A": "Protista",
-      "B": "Fungi",
-      "C": "Monera",
-      "D": "Plantae"
+      "A": "Loss of the volatile substance.",
+      "B": "Decomposition of the solvent.",
+      "C": "A faster chemical reaction.",
+      "D": "Precipitation of the solute."
     },
-    "answer": "B"
-  },
-  "page_8_4": {
-    "question": "Which kingdom includes only bacteria (Eubacteria, Archaebacteria and Cyanobacteria)?",
-    "options": {
-      "A": "Protista",
-      "B": "Fungi",
-      "C": "Monera",
-      "D": "Plantae"
-    },
-    "answer": "C"
+    "answer": "A",
+    "question": "Heating aids in the preparation of solutions except when a volatile or aromatic liquid is hot, which would result in:"
   },
   "page_9": {
-    "question": "Who was the first person to see the microbial world using magnifying glasses?",
     "options": {
-      "A": "Louis Pasteur",
-      "B": "Robert Koch",
-      "C": "van Leeuwenhoek",
-      "D": "Whittaker"
+      "A": "Reacting two or more solutes with each other in a suitable solvent.",
+      "B": "Simply dissolving a solute in a solvent.",
+      "C": "Extracting a drug from a vegetable origin.",
+      "D": "Boiling the solvent and condensing the steam."
     },
-    "answer": "C"
+    "answer": "A",
+    "question": "'Solutions By Chemical Reaction' are prepared by:"
   },
   "page_9_2": {
-    "question": "How much did van Leeuwenhoek's simple microscope magnify objects?",
-    "options": {
-      "A": "About 300 times",
-      "B": "Over 1,000 times",
-      "C": "About 100 times",
-      "D": "Over 10,000 times"
-    },
-    "answer": "A"
-  },
-  "page_9_3": {
-    "question": "Who noticed that rod-shaped bacteria were present when lactic acid was produced in wine instead of alcohol?",
-    "options": {
-      "A": "van Leeuwenhoek",
-      "B": "Louis Pasteur",
-      "C": "Robert Koch",
-      "D": "Carlos Linnaeus"
-    },
-    "answer": "B"
-  },
-  "page_9_4": {
-    "question": "What did Pasteur believe was responsible for the spoilage of wine (production of lactic acid)?",
-    "options": {
-      "A": "The yeast",
-      "B": "The bacteria",
-      "C": "The environment itself",
-      "D": "The alcohol"
-    },
-    "answer": "B"
-  },
-  "page_11_12": {
-    "question": "Who provided the first definitive proof of the germ theory of disease?",
-    "options": {
-      "A": "Louis Pasteur",
-      "B": "van Leeuwenhoek",
-      "C": "Robert Koch",
-      "D": "Carlos Linnaeus"
-    },
-    "answer": "C"
-  },
-  "page_12": {
-    "question": "In 1876, Robert Koch showed a relationship between which disease and a bacillus?",
-    "options": {
-      "A": "Typhoid fever",
-      "B": "Tuberculosis",
-      "C": "Anthrax",
-      "D": "Wine spoilage"
-    },
-    "answer": "C"
-  },
-  "page_12_2": {
-    "question": "What is the name of the bacillus that Koch identified as related to anthrax?",
-    "options": {
-      "A": "Bacillus subtilis",
-      "B": "Bacillus anthracis",
-      "C": "Escherichia coli",
-      "D": "Staphylococcus aureus"
-    },
-    "answer": "B"
-  },
-  "page_12_3": {
-    "question": "What is the definition of a 'bacillus'?",
-    "options": {
-      "A": "A spherical bacterium",
-      "B": "A rod shaped bacterium",
-      "C": "A spiral shaped bacterium",
-      "D": "A bacterium that forms spores"
-    },
-    "answer": "B"
-  },
-  "page_12_4": {
-    "question": "What was the outcome when Koch injected healthy mice with spores or bacilli grown in culture from diseased animals?",
-    "options": {
-      "A": "The mice remained healthy.",
-      "B": "The mice developed a different disease.",
-      "C": "The mice developed anthrax, and the bacteria were isolated from their blood.",
-      "D": "The mice produced antibodies against anthrax."
-    },
-    "answer": "C"
-  },
-  "page_12_5": {
-    "question": "What name was given to the criteria Koch formalized to prove a causal relationship between a specific disease and a microorganism?",
-    "options": {
-      "A": "The Germ Theory",
-      "B": "Koch's Postulates",
-      "C": "The Principles of Microbiology",
-      "D": "The Anthrax Criteria"
-    },
-    "answer": "B"
-  },
-  "page_13": {
-    "question": "In Pasteur's swan-neck flask experiment, why did the liquid remain sterile for months/years?",
-    "options": {
-      "A": "The liquid was boiled, killing all microbes.",
-      "B": "The liquid was allowed to cool, preventing growth.",
-      "C": "Dust and microorganisms settled in the bend of the flask neck and couldn't reach the liquid.",
-      "D": "The flask was sealed, preventing air from entering."
-    },
-    "answer": "C"
-  },
-  "page_13_2": {
-    "question": "In Pasteur's experiment, what happened when the flask was tilted, allowing the liquid to contact the deposit in the neck?",
-    "options": {
-      "A": "The liquid remained sterile.",
-      "B": "The liquid turned cloudy due to microbial growth.",
-      "C": "The liquid evaporated.",
-      "D": "The liquid changed color but remained sterile."
-    },
-    "answer": "B"
-  },
-  "page_14": {
-    "question": "Which of the following is NOT a basis for classifying and identifying microorganisms?",
-    "options": {
-      "A": "Morphology (shape, size)",
-      "B": "Staining properties",
-      "C": "The name of the scientist who discovered it",
-      "D": "Nutritional and environmental requirements"
-    },
-    "answer": "C"
-  },
-  "page_14_2": {
-    "question": "What does 'Morphology' refer to in microbial classification?",
-    "options": {
-      "A": "Shape, size and arrangement of cells.",
-      "B": "Presence or absence of endospores and capsules.",
-      "C": "The ability to ferment certain sugars.",
-      "D": "Related DNA sequences."
-    },
-    "answer": "A"
-  },
-  "page_14_3": {
-    "question": "The presence or absence of flagella, endospores, and capsules falls under which classification basis?",
-    "options": {
-      "A": "Morphology",
-      "B": "Staining properties",
-      "C": "Fine Structure",
-      "D": "Physiology"
-    },
-    "answer": "C"
-  },
-  "page_14_4": {
-    "question": "Carbon source and oxygen requirement are examples of which classification basis?",
-    "options": {
-      "A": "Nutritional and environmental requirements.",
-      "B": "Physiology.",
-      "C": "Biochemical activities.",
-      "D": "Genetic relatedness."
-    },
-    "answer": "A"
-  },
-  "page_14_5": {
-    "question": "What is 'Phage typing' as a classification method?",
-    "options": {
-      "A": "The ability to ferment certain sugars.",
-      "B": "Related DNA sequences within related organisms.",
-      "C": "The ability of some viruses to attack related organisms.",
-      "D": "Related antigenic proteins in related organisms."
-    },
-    "answer": "C"
-  },
-  "page_15": {
-    "question": "Which of the following are Eucaryotic microorganisms?",
-    "options": {
-      "A": "Fungi, Single cell Algae and Protozoa.",
-      "B": "Eubacteria and Cyanobacteria.",
-      "C": "Only Eubacteria.",
-      "D": "Only Fungi."
-    },
-    "answer": "A"
-  },
-  "page_15_2": {
-    "question": "What were the two traditional divisions of Procaryotic Microorganisms?",
-    "options": {
-      "A": "Fungi and Protozoa.",
-      "B": "The bacteria (Eubacteria) and Cynobacteria (blue green algae).",
-      "C": "Algae and Fungi.",
-      "D": "Eubacteria and Archaebacteria."
-    },
-    "answer": "B"
-  },
-  "page_15_3": {
-    "question": "What are Eubacteria?",
-    "options": {
-      "A": "Aerobic photosynthetic bacteria.",
-      "B": "True Bacteria, which constitute the bulk of procaryotes.",
-      "C": "Eukaryotic microorganisms.",
-      "D": "Once classified as algae."
-    },
-    "answer": "B"
-  },
-  "page_15_4": {
-    "question": "What are Cynobacteria (blue green algae)?",
-    "options": {
-      "A": "Eukaryotic microorganisms.",
-      "B": "True Bacteria.",
-      "C": "Aerobic photosynthetic bacteria that were once classified as algae.",
-      "D": "Protozoa."
-    },
-    "answer": "C"
-  },
-  "page_16": {
-    "question": "What system is used for the Nomenclature (naming) of microorganisms?",
-    "options": {
-      "A": "The Whittaker Binomial System",
-      "B": "The Linnaeus Binomial System",
-      "C": "The Haeckel Classification System",
-      "D": "The Koch Taxonomic System"
-    },
-    "answer": "B"
-  },
-  "page_16_2": {
-    "question": "According to the Linnaeus Binomial System, each organism is given two names. What are they?",
-    "options": {
-      "A": "The kingdom name and the species name.",
-      "B": "The family name and the genus name.",
-      "C": "The genus name (a general name), and species name (a specific name).",
-      "D": "The class name and the order name."
-    },
-    "answer": "C"
-  },
-  "page_16_3": {
-    "question": "In the name *Staphylococcus aureus*, what does 'Staphyle' mean?",
-    "options": {
-      "A": "Grape bunch",
-      "B": "Sphere",
-      "C": "Golden",
-      "D": "Rod-shaped"
-    },
-    "answer": "A"
-  },
-  "page_16_4": {
-    "question": "In the name *Staphylococcus aureus*, what does 'coccus' mean?",
-    "options": {
-      "A": "Grape bunch",
-      "B": "Sphere",
-      "C": "Golden",
-      "D": "Rod-shaped"
-    },
-    "answer": "B"
-  },
-  "page_16_5": {
-    "question": "In the name *Staphylococcus aureus*, what does 'aur' mean?",
-    "options": {
-      "A": "Grape bunch",
-      "B": "Sphere",
-      "C": "Golden",
-      "D": "Rod-shaped"
-    },
-    "answer": "C"
-  },
-  "page_16_6": {
-    "question": "What do *Staphylococcus aureus* colonies look like on solid culture media?",
-    "options": {
-      "A": "Golden yellow colonies.",
-      "B": "Purple colonies.",
-      "C": "Transparent colonies.",
-      "D": "Green colonies."
-    },
-    "answer": "A"
-  },
-  "page_17": {
-    "question": "The bacterium *Salmonella typhi* was named after whom?",
-    "options": {
-      "A": "The disease it causes (Typhoid fever).",
-      "B": "The microbiologist Salmon.",
-      "C": "The location it was discovered.",
-      "D": "Its golden appearance."
-    },
-    "answer": "B"
-  },
-  "page_17_2": {
-    "question": "In *Salmonella typhi*, what does 'typhi' stand for?",
-    "options": {
-      "A": "The microbiologist who discovered it.",
-      "B": "The disease typhoid fever.",
-      "C": "The shape of the bacterium.",
-      "D": "The family it belongs to."
-    },
-    "answer": "B"
-  },
-  "page_17_3": {
-    "question": "Which of the following is a correct rule for writing binomial names?",
-    "options": {
-      "A": "The first letter of the genus name is capitalized, but not that of the species name.",
-      "B": "Both genus and species names are capitalized.",
-      "C": "Only the species name is capitalized.",
-      "D": "Neither name is capitalized."
-    },
-    "answer": "A"
-  },
-  "page_17_4": {
-    "question": "How should genus and species names be formatted in text?",
-    "options": {
-      "A": "Only bolded.",
-      "B": "Only in quotes.",
-      "C": "Either underlined or italicized.",
-      "D": "In all capital letters."
-    },
-    "answer": "C"
-  },
-  "page_18": {
-    "question": "What is a major difference between a Prokaryotic cell and a Eukaryotic cell regarding the nucleus?",
-    "options": {
-      "A": "Prokaryotes have a defined nucleus, Eukaryotes do not.",
-      "B": "Prokaryotes have a nuclear membrane, Eukaryotes do not.",
-      "C": "Prokaryotes lack a defined nucleus and nuclear membrane, while Eukaryotes have both.",
-      "D": "Both have a defined nucleus, but the prokaryotic one is smaller."
-    },
-    "answer": "C"
-  },
-  "page_18_2": {
-    "question": "Are histone proteins present in Prokaryotic cells?",
-    "options": {
-      "A": "Yes, they are present.",
-      "B": "No, they are absent.",
-      "C": "Only in some prokaryotes.",
-      "D": "Only during cell division."
-    },
-    "answer": "B"
-  },
-  "page_18_3": {
-    "question": "How do the chromosomes differ between Prokaryotic and Eukaryotic cells?",
-    "options": {
-      "A": "Prokaryotes have multiple/linear, Eukaryotes have single/circular.",
-      "B": "Prokaryotes have single/circular, Eukaryotes have multiple/linear.",
-      "C": "Both have single/circular chromosomes.",
-      "D": "Both have multiple/linear chromosomes."
-    },
-    "answer": "B"
-  },
-  "page_18_4": {
-    "question": "What is the sedimentation coefficient of ribosomes in Prokaryotic cells?",
-    "options": {
-      "A": "70S",
-      "B": "80S",
-      "C": "30S",
-      "D": "50S"
-    },
-    "answer": "A"
-  },
-  "page_18_5": {
-    "question": "Is the Endoplasmic Reticulum (ER) present in Prokaryotic cells?",
-    "options": {
-      "A": "Yes, it is present.",
-      "B": "No, it is absent.",
-      "C": "Only the smooth ER is present.",
-      "D": "Only the rough ER is present."
-    },
-    "answer": "B"
-  },
-  "page_18_6": {
-    "question": "What is the typical cell wall component in Prokaryotes (Eubacteria)?",
-    "options": {
-      "A": "Chitin/Cellulose",
-      "B": "Peptidoglycan",
-      "C": "It is always absent.",
-      "D": "Lipopolysaccharide"
-    },
-    "answer": "B"
-  },
-  "page_18_7": {
-    "question": "Where is respiration associated in Prokaryotic cells?",
-    "options": {
-      "A": "Mitochondrial membrane",
-      "B": "Cytoplasmic membrane",
-      "C": "Nucleus",
-      "D": "Ribosomes"
-    },
-    "answer": "B"
-  },
-  "page_20": {
-    "question": "What are the two basic morphological forms of Fungi?",
-    "options": {
-      "A": "Bacteria and Viruses",
-      "B": "Mold (filamentous fungi) and Yeast (oval cells).",
-      "C": "Hyphae and Mycelia.",
-      "D": "Algae and Protozoa."
-    },
-    "answer": "B"
-  },
-  "page_20_2": {
-    "question": "Fungi are what type of microorganisms?",
-    "options": {
-      "A": "Prokaryotic",
-      "B": "Eukaryotic",
-      "C": "Archaebacteria",
-      "D": "Cyanobacteria"
-    },
-    "answer": "B"
-  },
-  "page_20_3": {
-    "question": "What sterol is inserted in the cytoplasmic membranes of fungi?",
-    "options": {
-      "A": "Cholesterol",
-      "B": "Ergosterols",
-      "C": "Peptidoglycan",
-      "D": "Chitin"
-    },
-    "answer": "B"
-  },
-  "page_20_4": {
-    "question": "What are the cell walls of fungi made of?",
-    "options": {
-      "A": "Peptidoglycan",
-      "B": "Cellulose",
-      "C": "Polymers of N-acetyl-glucosamine known as chitin.",
-      "D": "Ergosterols."
-    },
-    "answer": "C"
-  },
-  "page_21": {
-    "question": "Molds are made of long filamentous cells known as what?",
-    "options": {
-      "A": "Mycelia",
-      "B": "Hypae",
-      "C": "Spores",
-      "D": "Yeasts"
-    },
-    "answer": "B"
-  },
-  "page_21_2": {
-    "question": "What is the extensive interwoven mat of filaments formed by growing hyphae called?",
-    "options": {
-      "A": "Mycelia (Single: mycelium).",
-      "B": "Spores.",
-      "C": "Yeast buds.",
-      "D": "Chitin."
-    },
-    "answer": "A"
-  },
-  "page_21_3": {
-    "question": "What is the difference between aerial mycelia and vegetative mycelia?",
-    "options": {
-      "A": "Aerial mycelia absorb nutrients, while vegetative mycelia carry spores.",
-      "B": "Aerial mycelia are under the surface, while vegetative mycelia are above the surface.",
-      "C": "Aerial mycelia carry reproductive spores, while vegetative mycelia absorb nutrients.",
-      "D": "There is no difference; the terms are interchangeable."
-    },
-    "answer": "C"
-  },
-  "page_24": {
-    "question": "What are 'septa' in fungi?",
-    "options": {
-      "A": "Reproductive spores.",
-      "B": "Cross-walls found in the hyphae of some fungi.",
-      "C": "The oval cells of yeasts.",
-      "D": "The scars left by budding."
-    },
-    "answer": "B"
-  },
-  "page_24_2": {
-    "question": "A fungus that has septa is described as...",
-    "options": {
-      "A": "Septate",
-      "B": "Aseptate",
-      "C": "A mold",
-      "D": "A yeast"
-    },
-    "answer": "A"
-  },
-  "page_24_3": {
-    "question": "Fungal colonies are also known as...",
-    "options": {
-      "A": "Hyphae (single = hypha)",
-      "B": "Mycelia (single = mycelium)",
-      "C": "Thalli (single = thallus)",
-      "D": "Septa (single = septum)"
-    },
-    "answer": "C"
-  },
-  "page_24_4": {
-    "question": "How do yeasts, which are oval unicellular fungi, typically reproduce?",
-    "options": {
-      "A": "By forming septa.",
-      "B": "By sexual spores only.",
-      "C": "By asexual means, especially budding.",
-      "D": "By forming filamentous hyphae."
-    },
-    "answer": "C"
-  },
-  "page_24_5": {
-    "question": "What are the asexual spores (conidia) produced by budding in *Candida albicans* known as?",
-    "options": {
-      "A": "Blastospores",
-      "B": "Birth scars",
-      "C": "Septa",
-      "D": "Thalli"
-    },
-    "answer": "A"
-  },
-  "page_24_6": {
-    "question": "What gives *Candida albicans* its common pseudohyphae shape?",
-    "options": {
-      "A": "The formation of septa between cells.",
-      "B": "The blastospores may not detach from each other and elongate.",
-      "C": "The formation of aerial mycelia.",
-      "D": "The presence of a birth scar."
-    },
-    "answer": "B"
-  },
-  "page_26": {
-    "question": "Fungi reproduce by which types of spores?",
-    "options": {
-      "A": "Asexual spores only.",
-      "B": "Sexual spores only.",
-      "C": "Asexual and/or sexual spores.",
-      "D": "Neither; they reproduce by budding only."
-    },
-    "answer": "C"
-  },
-  "page_26_2": {
-    "question": "What is the most common type of multiplication during rapid growth of fungi?",
-    "options": {
-      "A": "Asexual reproduction by formation of conidia.",
-      "B": "Sexual reproduction.",
-      "C": "Budding.",
-      "D": "Septa formation."
-    },
-    "answer": "A"
-  },
-  "page_26_3": {
-    "question": "What are 'conidiophores'?",
-    "options": {
-      "A": "Asexual spores.",
-      "B": "Specialized structures of hyphae that carry conidia (asexual spores).",
-      "C": "Sexual spores.",
-      "D": "The nuclei of fungi."
-    },
-    "answer": "B"
-  },
-  "page_26_4": {
-    "question": "The nuclei of fungi are typically...",
-    "options": {
-      "A": "Haploid (one copy of each chromosome).",
-      "B": "Diploid (two copies of each chromosome).",
-      "C": "Polyploid (many copies of each chromosome).",
-      "D": "Absent."
-    },
-    "answer": "A"
-  },
-  "page_27": {
-    "question": "In humans, fungi mainly cause what type of infections frequently?",
-    "options": {
-      "A": "Systemic infections.",
-      "B": "Cutaneous (skin) infections.",
-      "C": "No infections, they are only beneficial.",
-      "D": "Infections in animals and plants only."
-    },
-    "answer": "B"
-  },
-  "page_27_2": {
-    "question": "What are 'aflatoxins'?",
-    "options": {
-      "A": "Ergot alkaloids.",
-      "B": "Psychotropic toxins like LSD.",
-      "C": "Carcinogenic and hepatotoxic (liver-damaging) toxins produced by fungi.",
-      "D": "Beneficial proteins produced by fungi."
-    },
-    "answer": "C"
-  },
-  "page_27_3": {
-    "question": "LSD is an example of what type of fungal toxin?",
-    "options": {
-      "A": "Ergot alkaloids.",
-      "B": "Psychotropic toxins.",
-      "C": "Aflatoxins.",
-      "D": "Cutaneous toxins."
-    },
-    "answer": "B"
-  },
-  "page_28": {
-    "question": "Algae are what type of organisms?",
-    "options": {
-      "A": "Eukaryotic non-photosynthetic organisms.",
-      "B": "Eukaryotic photosynthetic organisms.",
-      "C": "Prokaryotic photosynthetic organisms.",
-      "D": "Prokaryotic non-photosynthetic organisms."
-    },
-    "answer": "B"
-  },
-  "page_28_2": {
-    "question": "What is 'phytoplankton'?",
-    "options": {
-      "A": "Wandering microscopic algae that move with wind and currents.",
-      "B": "Large algae that form trees.",
-      "C": "Toxic algae.",
-      "D": "Fungi that live in water."
-    },
-    "answer": "A"
-  },
-  "page_28_3": {
-    "question": "What are the cell walls of algae mainly made of?",
-    "options": {
-      "A": "Chitin",
-      "B": "Peptidoglycan",
-      "C": "Cellulose",
-      "D": "Ergosterols"
-    },
-    "answer": "C"
-  },
-  "page_28_4": {
-    "question": "What substance do many algae use to carry out photosynthesis?",
-    "options": {
-      "A": "Chlorophyll a",
-      "B": "Chitin",
-      "C": "Cellulose",
-      "D": "Alginic acid"
-    },
-    "answer": "A"
-  },
-  "page_28_5": {
-    "question": "Are algae motile?",
-    "options": {
-      "A": "No, they are all stationary.",
-      "B": "Yes, many are motile by means of flagella.",
-      "C": "Yes, but only by amoeboid motility.",
-      "D": "Yes, but only by cilia."
-    },
-    "answer": "B"
-  },
-  "page_29": {
-    "question": "What are Protozoa?",
-    "options": {
-      "A": "Eukaryotic, photosynthetic, single-celled organisms.",
-      "B": "Eukaryotic, non-photosynthetic, single-celled organisms.",
-      "C": "Prokaryotic, photosynthetic organisms.",
-      "D": "Prokaryotic, non-photosynthetic organisms."
-    },
-    "answer": "B"
-  },
-  "page_29_2": {
-    "question": "What is a key structural characteristic of Protozoa?",
-    "options": {
-      "A": "They have cell walls made of cellulose.",
-      "B": "They have cell walls made of chitin.",
-      "C": "They have no cell walls.",
-      "D": "They have cell walls made of peptidoglycan."
-    },
-    "answer": "C"
-  },
-  "page_29_3": {
-    "question": "How do many Protozoa move?",
-    "options": {
-      "A": "Only by flagella.",
-      "B": "By amoeboid motility, or by cilia or flagella.",
-      "C": "They do not move.",
-      "D": "Only by cilia."
-    },
-    "answer": "B"
-  },
-  "page_29_4": {
-    "question": "How do Protozoa feed?",
-    "options": {
-      "A": "Only by photosynthesis.",
-      "B": "Only by absorbing soluble nutrients.",
-      "C": "By ingestion of particles (endocytosis) and by absorbing soluble nutrients.",
-      "D": "They do not feed."
-    },
-    "answer": "C"
-  },
-  "page_29_5": {
-    "question": "How do Protozoa reproduce?",
-    "options": {
-      "A": "By sexual as well as asexual (multiple fission or schizogony) means.",
-      "B": "Only by sexual means.",
-      "C": "Only by asexual means.",
-      "D": "By budding only."
-    },
-    "answer": "A"
-  },
-  "page_31": {
-    "question": "Which protozoan in the diagram is shown moving with cilia?",
-    "options": {
-      "A": "Amoeba",
-      "B": "Euglena",
-      "C": "Paramecium",
-      "D": "Plasmodium"
-    },
-    "answer": "C"
-  },
-  "page_31_2": {
-    "question": "Which organism in the diagram moves using pseudopodia?",
-    "options": {
-      "A": "Amoeba",
-      "B": "Paramecium",
-      "C": "Vorticella",
-      "D": "Chlamydomonas"
-    },
-    "answer": "A"
-  },
-  "page_31_3": {
-    "question": "Which organism in the diagram is shown moving with a flagellum?",
-    "options": {
-      "A": "Euglena",
-      "B": "Amoeba",
-      "C": "Paramecium",
-      "D": "Plasmodium"
-    },
-    "answer": "A"
-  },
-  "page_31_4": {
-    "question": "The groups Sarcodina, Mastigophora, Ciliophora, and Apicomplexa are examples of what?",
-    "options": {
-      "A": "Fungi",
-      "B": "Bacteria",
-      "C": "Algae",
-      "D": "Protozoa"
-    },
-    "answer": "D"
-  },
-  "page_31_5": {
-    "question": "What organism is shown inside red blood cells?",
-    "options": {
-      "A": "Amoeba",
-      "B": "Paramecium",
-      "C": "Plasmodium",
-      "D": "Euglena"
-    },
-    "answer": "C"
-  },
-  "page_32": {
-    "question": "What is the name of the well-accepted protocol for the classification of bacteria?",
-    "options": {
-      "A": "Koch's Manual of Systemic Bacteriology",
-      "B": "Pasteur's Manual of Systemic Bacteriology",
-      "C": "Bergey's manual of systemic bacteriology",
-      "D": "Linnaeus' Manual of Systemic Bacteriology"
-    },
-    "answer": "C"
-  },
-  "page_32_2": {
-    "question": "Did recent editions of Bergey's manual continue to use the traditional taxonomy of kingdom, phylum, class, etc.?",
-    "options": {
-      "A": "Yes, they expanded on this system.",
-      "B": "No, they abandoned this extremely difficult taxonomic approach.",
-      "C": "They only use kingdom and phylum.",
-      "D": "They only use family, genus, and species."
-    },
-    "answer": "B"
-  },
-  "page_32_3": {
-    "question": "Instead of the traditional hierarchy, recent editions of Bergey's manual classified bacteria into what?",
-    "options": {
-      "A": "19 different parts",
-      "B": "5 kingdoms",
-      "C": "3 domains",
-      "D": "10 groups"
-    },
-    "answer": "A"
-  },
-  "page_32_4": {
-    "question": "What was the classification into 19 parts based on?",
-    "options": {
-      "A": "Complex genetic relationships only.",
-      "B": "Fewer, well-established characteristics among members of each part.",
-      "C": "Their location in the human body.",
-      "D": "The scientist who discovered them."
-    },
-    "answer": "B"
-  },
-  "page_33": {
-    "question": "In the 19-group classification from Bergey's Manual (Eighth Edition), which group uses light as an energy source?",
-    "options": {
-      "A": "Phototrophic bacteria",
-      "B": "Gliding bacteria",
-      "C": "Spirochetes",
-      "D": "Chemolithotropic bacteria"
-    },
-    "answer": "A"
-  },
-  "page_33_2": {
-    "question": "Which bacterial group is described as 'motile without flagella; they glide'?",
-    "options": {
-      "A": "Phototrophic bacteria",
-      "B": "Gliding bacteria",
-      "C": "Spirochetes",
-      "D": "Sheathed bacteria"
-    },
-    "answer": "B"
-  },
-  "page_33_3": {
-    "question": "Which bacterial group is described as 'tightly coiled spiral cells'?",
-    "options": {
-      "A": "Spirochetes",
-      "B": "Spiral and curved bacteria",
-      "C": "Gliding bacteria",
-      "D": "Actinomycetes"
-    },
-    "answer": "A"
-  },
-  "page_33_4": {
-    "question": "Which bacterial group is described as 'rock-eating bacteria'?",
-    "options": {
-      "A": "Methanogenic bacteria",
-      "B": "Rickettsias",
-      "C": "Mycoplasmas",
-      "D": "Chemolithotropic bacteria"
-    },
-    "answer": "D"
-  },
-  "page_33_5": {
-    "question": "What are Methanogenic bacteria?",
-    "options": {
-      "A": "Methane-producers",
-      "B": "Rock-eating bacteria",
-      "C": "Tightly coiled spiral cells",
-      "D": "Use light as energy source"
-    },
-    "answer": "A"
-  },
-  "page_34": {
-    "question": "Which bacterial group is described as 'branching bacteria'?",
-    "options": {
-      "A": "Rickettsias",
-      "B": "Mycoplasmas",
-      "C": "Actinomycetes and related organisms",
-      "D": "Gram positive cocci"
-    },
-    "answer": "C"
-  },
-  "page_34_2": {
-    "question": "Which bacterial group is described as 'obligate intracellular bacteria, cause arthropod-born diseases'?",
-    "options": {
-      "A": "Rickettsias",
-      "B": "Mycoplasmas",
-      "C": "Actinomycetes",
-      "D": "Endospore-forming rods and cocci"
-    },
-    "answer": "A"
-  },
-  "page_34_3": {
-    "question": "Which bacterial group is described as 'cell wall-less bacteria'?",
-    "options": {
-      "A": "Rickettsias",
-      "B": "Mycoplasmas",
-      "C": "Actinomycetes",
-      "D": "Spirochetes"
-    },
-    "answer": "B"
-  },
-  "page_35": {
-    "question": "What are Cyanobacteria?",
-    "options": {
-      "A": "Photoautotrophic bacteria which release oxygen during their photosynthesis.",
-      "B": "Bacteria that are tolerant to extremely harsh environmental conditions.",
-      "C": "Cell wall-less bacteria.",
-      "D": "Methane-producing bacteria."
-    },
-    "answer": "A"
-  },
-  "page_35_2": {
-    "question": "Where do cyanobacteria contain the enzymes and pigment (chlorophyll) for photosynthesis?",
-    "options": {
-      "A": "In the cytoplasm.",
-      "B": "In the nucleus.",
-      "C": "In specialized membrane-bound structures.",
-      "D": "In the cell wall."
-    },
-    "answer": "C"
-  },
-  "page_35_3": {
-    "question": "What type of cyanobacteria is being used as an animal food supplement?",
-    "options": {
-      "A": "Anabaena",
-      "B": "Gleocapsa",
-      "C": "Spirulina",
-      "D": "All cyanobacteria are toxic."
-    },
-    "answer": "C"
-  },
-  "page_35_4": {
-    "question": "How do cyanobacteria contribute to soil fertility?",
-    "options": {
-      "A": "They are toxic to pests.",
-      "B": "They metabolize and release organic matters useful to plants.",
-      "C": "They are a food supplement.",
-      "D": "They tolerate extreme environments."
-    },
-    "answer": "B"
-  },
-  "page_36": {
-    "question": "Which groups are included in Archaebacteria?",
-    "options": {
-      "A": "Thermo-acidophils, extreme halophils and methanogens.",
-      "B": "Cyanobacteria and Eubacteria.",
-      "C": "Rickettsias and Mycoplasmas.",
-      "D": "Gram-positive and Gram-negative bacteria."
-    },
-    "answer": "A"
-  },
-  "page_36_2": {
-    "question": "What does 'halophilic' mean?",
-    "options": {
-      "A": "Tolerates high temperature.",
-      "B": "Tolerates acidic pH.",
-      "C": "Tolerates very high salt concentration.",
-      "D": "Produces methane."
-    },
-    "answer": "C"
-  },
-  "page_36_3": {
-    "question": "What does 'acidophilic' mean?",
-    "options": {
-      "A": "Tolerates high temperature.",
-      "B": "Tolerates acidic pH.",
-      "C": "Tolerates very high salt concentration.",
-      "D": "Produces methane."
-    },
-    "answer": "B"
-  },
-  "page_36_4": {
-    "question": "What does 'thermophilic' mean?",
-    "options": {
-      "A": "Tolerates high temperature.",
-      "B": "Tolerates acidic pH.",
-      "C": "Tolerates very high salt concentration.",
-      "D": "Produces methane."
-    },
-    "answer": "A"
-  },
-  "page_36_5": {
-    "question": "What does 'methanogenic' mean?",
-    "options": {
-      "A": "Tolerates high temperature.",
-      "B": "Tolerates acidic pH.",
-      "C": "Tolerates very high salt concentration.",
-      "D": "Can generate methane from carbon dioxide and hydrogen gas."
-    },
-    "answer": "D"
-  },
-  "page_37": {
-    "question": "What is a key difference in the cell wall composition between Eubacteria and Archaebacteria?",
-    "options": {
-      "A": "Eubacteria have Peptidoglycan; Archaebacteria have Protein or Polysaccharides.",
-      "B": "Eubacteria have Protein or Polysaccharides; Archaebacteria have Peptidoglycan.",
-      "C": "Both have Peptidoglycan.",
-      "D": "Both have Protein or Polysaccharides."
-    },
-    "answer": "A"
-  },
-  "page_37_2": {
-    "question": "Is N-acetyl muramic acid present in the cell wall of Archaebacteria?",
-    "options": {
-      "A": "Yes, it is present.",
-      "B": "No, it is absent.",
-      "C": "Only in thermophiles.",
-      "D": "Only in methanogens."
-    },
-    "answer": "B"
-  },
-  "page_37_3": {
-    "question": "How do the membrane lipids differ between Eubacteria and Archaebacteria?",
-    "options": {
-      "A": "Eubacteria have Ether-linked fatty acids; Archaebacteria have Ester-linked fatty acids.",
-      "B": "Eubacteria have Ester-linked fatty acids; Archaebacteria have Ether-linked fatty acids.",
-      "C": "Both have Ether-linked fatty acids.",
-      "D": "Both have Ester-linked fatty acids."
-    },
-    "answer": "B"
-  },
-  "page_37_4": {
-    "question": "What is the structure of the lipids in Eubacteria vs. Archaebacteria?",
-    "options": {
-      "A": "Eubacteria have branched chains; Archaebacteria have straight chains.",
-      "B": "Eubacteria have straight chains; Archaebacteria have branched chains.",
-      "C": "Both have straight chains.",
-      "D": "Both have branched chains."
-    },
-    "answer": "B"
-  },
-  "page_39": {
-    "question": "What are the two basic shapes bacteria exist in?",
-    "options": {
-      "A": "Spheres (cocci) and rods (bacilli).",
-      "B": "Spirals and squares.",
-      "C": "Cocci and spirals.",
-      "D": "Rods and clubs."
-    },
-    "answer": "A"
-  },
-  "page_39_2": {
-    "question": "A spherical bacterium is called a...",
-    "options": {
-      "A": "Coccus (plural: cocci).",
-      "B": "Bacillus (plural: bacilli).",
-      "C": "Spirillum",
-      "D": "Vibrio"
-    },
-    "answer": "A"
-  },
-  "page_39_3": {
-    "question": "A rod-shaped bacterium is sometimes called a...",
-    "options": {
-      "A": "Coccus",
-      "B": "Bacillus",
-      "C": "Spirochaete",
-      "D": "Vibrio"
-    },
-    "answer": "B"
-  },
-  "page_39_4": {
-    "question": "Why is shape considered a very important identification criterion for bacteria?",
-    "options": {
-      "A": "Because it is a constant, highly conserved heritable character.",
-      "B": "Because it changes depending on the environment.",
-      "C": "Because all bacteria have the same shape.",
-      "D": "Because it tells you if the bacteria is pathogenic."
-    },
-    "answer": "A"
-  },
-  "page_40": {
-    "question": "A comma-shaped rod is known as a...",
-    "options": {
-      "A": "Spirillum",
-      "B": "Spirochaete",
-      "C": "Vibrio",
-      "D": "Cocco-bacillus"
-    },
-    "answer": "C"
-  },
-  "page_40_2": {
-    "question": "A relaxed-coil spiral rod is known as a...",
-    "options": {
-      "A": "Spirillum",
-      "B": "Spirochaete",
-      "C": "Vibrio",
-      "D": "Fusiform rod"
-    },
-    "answer": "A"
-  },
-  "page_40_3": {
-    "question": "A tight-coil spiral or helical rod is known as a...",
-    "options": {
-      "A": "Spirillum",
-      "B": "Spirochaete",
-      "C": "Vibrio",
-      "D": "Cocco-bacillus"
-    },
-    "answer": "B"
-  },
-  "page_40_4": {
-    "question": "A rod with pointed-ends is known as a...",
-    "options": {
-      "A": "Club-shaped rod",
-      "B": "Square-end rod",
-      "C": "Cocco-bacillus rod",
-      "D": "Fusiform rod"
-    },
-    "answer": "D"
-  },
-  "page_40_5": {
-    "question": "When is the typical morphology of bacteria best seen?",
-    "options": {
-      "A": "In older cells from the stationary stage.",
-      "B": "In younger cells.",
-      "C": "In dead cells.",
-      "D": "After the cells have lysed."
-    },
-    "answer": "B"
-  },
-  "page_40_6": {
-    "question": "When are the *established* morphologies of bacteria usually taken for identification?",
-    "options": {
-      "A": "From cells in the stationary stage of bacterial growth.",
-      "B": "From actively dividing younger cells.",
-      "C": "From cells in the death phase.",
-      "D": "From cells that have lysed."
-    },
-    "answer": "A"
-  },
-  "page_41_42": {
-    "question": "Why can old bacterial cultures NOT be reliably used for establishing morphology?",
-    "options": {
-      "A": "Because they are too young.",
-      "B": "Because they undergo drastic morphological alterations or lyse due to nutrient depletion and toxic waste.",
-      "C": "Because they form characteristic arrangements.",
-      "D": "Because they divide too quickly."
-    },
-    "answer": "B"
-  },
-  "page_42": {
-    "question": "What determines the characteristic arrangement of bacterial cells (e.g., chains, clusters)?",
-    "options": {
-      "A": "The age of the cells.",
-      "B": "The shape of the cells (coccus or rod).",
-      "C": "The plane of division and whether daughter cells detach or remain attached.",
-      "D": "The type of staining dye used."
-    },
-    "answer": "C"
-  },
-  "page_44": {
-    "question": "Bacterial cells carry what net charge on their surfaces?",
-    "options": {
-      "A": "Net negative charges.",
-      "B": "Net positive charges.",
-      "C": "Net neutral charge.",
-      "D": "It varies by species."
-    },
-    "answer": "A"
-  },
-  "page_44_2": {
-    "question": "Because of their surface charge, bacterial cells usually stain easier with what type of dyes?",
-    "options": {
-      "A": "Acidic (anionic, negatively charged) dyes.",
-      "B": "Basic (cationic, positively charged) dyes.",
-      "C": "Neutral dyes.",
-      "D": "Rosaniline dyes."
-    },
-    "answer": "B"
-  },
-  "page_44_3": {
-    "question": "Crystal violet, safranin, basic fuchsin, and methylene blue are all examples of what?",
-    "options": {
-      "A": "Acidic dyes",
-      "B": "Basic rosanilines.",
-      "C": "Decolorizing agents.",
-      "D": "Mordants."
-    },
-    "answer": "B"
-  },
-  "page_44_4": {
-    "question": "What is a 'simple stain' technique?",
-    "options": {
-      "A": "A multi-step procedure using two dyes.",
-      "B": "A technique that stains different bacteria with different colors.",
-      "C": "A technique where a smear is stained with a single dye, and all cells acquire the same color.",
-      "D": "A technique used only for Gram staining."
-    },
-    "answer": "C"
-  },
-  "page_44_5": {
-    "question": "What is the purpose of a simple stain?",
-    "options": {
-      "A": "To differentiate between Gram-positive and Gram-negative bacteria.",
-      "B": "To enhance the recognition of bacterial shapes under the light microscope.",
-      "C": "To identify acid-fast bacteria.",
-      "D": "To see endospores."
-    },
-    "answer": "B"
-  },
-  "page_45": {
-    "question": "What is a 'differential stain'?",
-    "options": {
-      "A": "A procedure that stains all cells the same color.",
-      "B": "A procedure that stains different types of bacteria with different colors after a multi-step procedure.",
-      "C": "A procedure that uses only one dye.",
-      "D": "A procedure used only to see bacterial shape."
-    },
-    "answer": "B"
-  },
-  "page_45_2": {
-    "question": "What two steps are essential in a differential stain procedure?",
-    "options": {
-      "A": "One dye and a heating step.",
-      "B": "Two differently colored dyes and a decolorization step.",
-      "C": "A basic dye and an acidic dye.",
-      "D": "A simple stain and a negative stain."
-    },
-    "answer": "B"
-  },
-  "page_45_3": {
-    "question": "Which of the following is NOT listed as a recognized differential stain?",
-    "options": {
-      "A": "Gram stain",
-      "B": "Acid-fast (or Zhiel-Neelsen) stain",
-      "C": "Spore stain",
-      "D": "Simple stain"
-    },
-    "answer": "D"
-  },
-  "page_47": {
-    "question": "*Corynebacterium* is given as an example of which bacterial morphology?",
-    "options": {
-      "A": "Straight rod",
-      "B": "Club-shaped rod",
-      "C": "Branching rod",
-      "D": "Spore forming rod"
-    },
-    "answer": "B"
-  },
-  "page_47_2": {
-    "question": "*Actinomyces* is given as an example of which bacterial morphology?",
-    "options": {
-      "A": "Straight rod",
-      "B": "Club-shaped rod",
-      "C": "Branching rod",
-      "D": "Comma forms"
-    },
-    "answer": "C"
-  },
-  "page_47_3": {
-    "question": "*Bacillus* is given as an example of which bacterial morphology?",
-    "options": {
-      "A": "Straight rod",
-      "B": "Comma forms",
-      "C": "Spore forming rod",
-      "D": "Spiral forms"
-    },
-    "answer": "C"
-  },
-  "page_47_4": {
-    "question": "Cocci that divide in one plane and form a chain are exemplified by which genus?",
-    "options": {
-      "A": "Neisseria (Diplococci)",
-      "B": "Streptococcus (Chain)",
-      "C": "Sarcina (Tetrad)",
-      "D": "Staphylococcus (Cluster)"
-    },
-    "answer": "B"
-  },
-  "page_47_5": {
-    "question": "Cocci that divide in three planes to form a cube-like group are exemplified by which genus?",
-    "options": {
-      "A": "Neisseria (Diplococci)",
-      "B": "Streptococcus (Chain)",
-      "C": "Sarcina",
-      "D": "Staphylococcus (Cluster)"
-    },
-    "answer": "C"
-  },
-  "page_47_6": {
-    "question": "Cocci that divide in multiple planes to form a grape-like cluster are exemplified by which genus?",
-    "options": {
-      "A": "Neisseria (Diplococci)",
-      "B": "Streptococcus (Chain)",
-      "C": "Sarcina",
-      "D": "Staphylococcus (Cluster)"
-    },
-    "answer": "D"
-  },
-  "page_48": {
-    "question": "Who developed the Gram-stain procedure?",
-    "options": {
-      "A": "Robert Koch",
-      "B": "Louis Pasteur",
-      "C": "Christian Gram",
-      "D": "Carlos Linnaeus"
-    },
-    "answer": "C"
-  },
-  "page_48_2": {
-    "question": "In the Gram stain, what is the function of iodine?",
-    "options": {
-      "A": "It is the primary stain.",
-      "B": "It is a mordant (or fixative) that forms a complex with gentian violet.",
-      "C": "It is the decolorizing agent.",
-      "D": "It is the counter-stain."
-    },
-    "answer": "B"
-  },
-  "page_48_3": {
-    "question": "What is the decolorizing agent used in the Gram stain?",
-    "options": {
-      "A": "Iodine solution",
-      "B": "Acetone-alcohol mixture",
-      "C": "Safranin",
-      "D": "Crystal violet"
-    },
-    "answer": "B"
-  },
-  "page_48_4": {
-    "question": "What is the reason for the difference in decolorization between bacterial types?",
-    "options": {
-      "A": "Differences in their outer envelopes (especially cell walls).",
-      "B": "Differences in their DNA.",
-      "C": "Differences in their ribosomes.",
-      "D": "Differences in their shape."
-    },
-    "answer": "A"
-  },
-  "page_49": {
-    "question": "After the decolorization step, what color are the cells that will become 'Gram-negative'?",
-    "options": {
-      "A": "Purple",
-      "B": "Colorless",
-      "C": "Red",
-      "D": "Blue"
-    },
-    "answer": "B"
-  },
-  "page_49_2": {
-    "question": "What is the counter-stain dye mentioned in the text?",
-    "options": {
-      "A": "Crystal violet",
-      "B": "Iodine",
-      "C": "The red colored Safranin dye.",
-      "D": "Acetone-alcohol."
-    },
-    "answer": "C"
-  },
-  "page_49_3": {
-    "question": "At the end of the Gram stain procedure, what color are the 'Gram-positive' bacteria?",
-    "options": {
-      "A": "Red-pink",
-      "B": "Purple-blue",
-      "C": "Colorless",
-      "D": "Green"
-    },
-    "answer": "B"
-  },
-  "page_49_4": {
-    "question": "At the end of the Gram stain procedure, what color are the 'Gram-negative' bacteria?",
-    "options": {
-      "A": "Red-pink",
-      "B": "Purple-blue",
-      "C": "Colorless",
-      "D": "Green"
-    },
-    "answer": "A"
-  },
-  "page_51": {
-    "question": "Why can't some bacteria, like Mycobacteria, be stained efficiently by the routine Gram stain procedure?",
-    "options": {
-      "A": "Due to the high lipid content (fatty mycolic acids) of their cell envelope.",
-      "B": "Because they are Gram-positive.",
-      "C": "Because they lack a cell wall.",
-      "D": "Because they are too small to see."
-    },
-    "answer": "A"
-  },
-  "page_51_2": {
-    "question": "What are bacteria like Mycobacteria called due to their resistance to staining?",
-    "options": {
-      "A": "Gram-resistant",
-      "B": "Acid-fast (fast = resistant)",
-      "C": "Non-stainable",
-      "D": "Lipid-bacteria"
-    },
-    "answer": "B"
-  },
-  "page_51_3": {
-    "question": "How is the dye (basic Fuchsin) forced to permeate Acid-fast bacteria?",
-    "options": {
-      "A": "By adding alcohol and iodine.",
-      "B": "By heating the dye during staining and including phenol (carbolic acid) in the dye solution.",
-      "C": "By letting the stain sit for 24 hours.",
-      "D": "By using a counter-stain first."
-    },
-    "answer": "B"
-  },
-  "page_51_4": {
-    "question": "What do acid-fast cells resist decolorization by?",
     "options": {
       "A": "Water",
-      "B": "Iodine",
-      "C": "Safranin",
-      "D": "Acid (20% sulfuric acid) or acid alcohol."
+      "B": "Citric acid",
+      "C": "Iodine",
+      "D": "Sodium bicarbonate"
+    },
+    "answer": "B",
+    "question": "Magnesium citrate solution is formed by reacting Magnesium carbonate with:"
+  },
+  "page_10": {
+    "options": {
+      "A": "Synthetic mineral",
+      "B": "Chemical reaction",
+      "C": "Vegetable or animal origin",
+      "D": "Volatile oil"
+    },
+    "answer": "C",
+    "question": "'Solutions by Extraction' are typically used for drugs of what origin?"
+  },
+  "page_10_2": {
+    "options": {
+      "A": "Simple solutions",
+      "B": "Aromatic waters",
+      "C": "'Extractives'",
+      "D": "Tinctures"
+    },
+    "answer": "C",
+    "question": "Preparations made by extraction are often classified as:"
+  },
+  "page_10_3": {
+    "options": {
+      "A": "Water containing other substances.",
+      "B": "Alcohol only.",
+      "C": "Volatile oils.",
+      "D": "Strong acids."
+    },
+    "answer": "A",
+    "question": "In the 'Solutions by Extraction' method, drugs are extracted with water or:"
+  },
+  "page_11": {
+    "options": {
+      "A": "The active drug",
+      "B": "The preservative",
+      "C": "The medium containing the ingredients of the drug.",
+      "D": "The container for the solution."
+    },
+    "answer": "C",
+    "question": "What is a 'vehicle' defined as in a drug preparation?"
+  },
+  "page_11_2": {
+    "options": {
+      "A": "The nature & physicochemical properties of active ingredients.",
+      "B": "The color of the final solution.",
+      "C": "The cost of the bottle.",
+      "D": "The availability of preservatives."
+    },
+    "answer": "A",
+    "question": "The choice of a vehicle depends on the intended use and:"
+  },
+  "page_11_3": {
+    "options": {
+      "A": "The solvent",
+      "B": "The solute",
+      "C": "The excipient",
+      "D": "The preservative"
+    },
+    "answer": "A",
+    "question": "In solutions, what component serves as the vehicle?"
+  },
+  "page_12": {
+    "options": {
+      "A": "Aqueous solutions",
+      "B": "Viscid aqueous solution",
+      "C": "Non-aqueous solutions",
+      "D": "Extractive solutions"
+    },
+    "answer": "D",
+    "question": "Which of the following is NOT one of the classifications of solutions according to the nature of the vehicle?"
+  },
+  "page_13": {
+    "options": {
+      "A": "Water",
+      "B": "Aromatic water",
+      "C": "Extracts (aqueous acids)",
+      "D": "Alcohol"
+    },
+    "answer": "D",
+    "question": "Aqueous solutions may use all of the following vehicles EXCEPT:"
+  },
+  "page_14": {
+    "options": {
+      "A": "It is a favorable medium for many chemical reactions.",
+      "B": "It supports the growth of microorganisms.",
+      "C": "In pure form, it adds cost to the product.",
+      "D": "It is tasteless and pharmacologically inactive (inert)."
+    },
+    "answer": "D",
+    "question": "Which of the following is listed as an ADVANTAGE of using water as a vehicle?"
+  },
+  "page_14_2": {
+    "options": {
+      "A": "It is tasteless.",
+      "B": "It supports the growth of microorganisms when contaminated.",
+      "C": "It is pharmacologically inactive (inert).",
+      "D": "It dissolves a wide range of materials."
+    },
+    "answer": "B",
+    "question": "Which of the following is listed as a DISADVANTAGE of using water as a vehicle?"
+  },
+  "page_14_3": {
+    "options": {
+      "A": "It is a favorable medium for many chemical reactions.",
+      "B": "It is inert (pharmacologically inactive).",
+      "C": "It supports microbial growth.",
+      "D": "It is expensive in pure form."
+    },
+    "answer": "B",
+    "question": "What is an advantage of water as a solvent related to its chemical activity?"
+  },
+  "page_14_4": {
+    "options": {
+      "A": "It is a favorable medium for many chemical reactions.",
+      "B": "It is inert (pharmacologically inactive).",
+      "C": "It lacks toxicity.",
+      "D": "It is tasteless."
+    },
+    "answer": "A",
+    "question": "What is a disadvantage of water related to its chemical reactivity?"
+  },
+  "page_15": {
+    "options": {
+      "A": "Potable water (Tap water)",
+      "B": "Deionized water",
+      "C": "Reverse osmosis water",
+      "D": "Medicated water"
+    },
+    "answer": "A",
+    "question": "Which of the following is listed as a 'Type of Water'?"
+  },
+  "page_15_2": {
+    "options": {
+      "A": "Potable water",
+      "B": "Freshly boiled & cooled water",
+      "C": "Purified water",
+      "D": "Distilled water"
+    },
+    "answer": "D",
+    "question": "Which of these is NOT one of the four types of water listed?"
+  },
+  "page_16": {
+    "options": {
+      "A": "Possible bacterial contamination and presence of dissolved salts.",
+      "B": "It is too pure and expensive.",
+      "C": "It is sterile and pyrogen-free.",
+      "D": "It cannot be boiled."
+    },
+    "answer": "A",
+    "question": "Why is 'Potable water' (Tap water) NOT permitted for dispensing pharmaceutical dosage forms?"
+  },
+  "page_16_2": {
+    "options": {
+      "A": "Boiling does not destroy vegetative bacteria.",
+      "B": "It cannot be used for any pharmaceutical preparation.",
+      "C": "On storage for a long time, spores may yield vegetative microorganisms.",
+      "D": "It is more contaminated than tap water."
+    },
+    "answer": "C",
+    "question": "What is the limitation of 'Freshly boiled and cooled water'?"
+  },
+  "page_16_3": {
+    "options": {
+      "A": "A structure produced by bacteria to resist extreme conditions.",
+      "B": "A type of vegetative bacteria.",
+      "C": "A dissolved salt found in tap water.",
+      "D": "A pyrogen."
+    },
+    "answer": "A",
+    "question": "What is a 'spore', as defined in the context of boiled water?"
+  },
+  "page_16_4": {
+    "options": {
+      "A": "It has no effect.",
+      "B": "It makes them multiply.",
+      "C": "It can destroy them.",
+      "D": "It turns them into spores."
+    },
+    "answer": "C",
+    "question": "What effect does boiling have on vegetative bacteria?"
+  },
+  "page_17": {
+    "options": {
+      "A": "Oral use",
+      "B": "Topical use",
+      "C": "Parenteral administration",
+      "D": "Nasal use"
+    },
+    "answer": "C",
+    "question": "'Purified water' is used for all aqueous dosage forms EXCEPT those intended for:"
+  },
+  "page_17_2": {
+    "options": {
+      "A": "All ions",
+      "B": "Pyrogens",
+      "C": "Volatile oils",
+      "D": "Dissolved drugs"
+    },
+    "answer": "B",
+    "question": "'Water For Injection (WFI)' is defined as purified water that is free from:"
+  },
+  "page_17_3": {
+    "options": {
+      "A": "As a solvent in oral syrups.",
+      "B": "As a solvent in parenteral solutions.",
+      "C": "To make aromatic waters.",
+      "D": "As a cleansing gargle."
+    },
+    "answer": "B",
+    "question": "What is the primary use of 'Water For Injection (WFI)'?"
+  },
+  "page_17_4": {
+    "options": {
+      "A": "Sterile means the same as pyrogen-free.",
+      "B": "Pyrogen-free means the same as contaminated.",
+      "C": "Sterile does not mean pyrogen-free.",
+      "D": "All purified water is sterile."
+    },
+    "answer": "C",
+    "question": "What important note (N.B.) is made regarding sterility?"
+  },
+  "page_17_5": {
+    "options": {
+      "A": "Vegetative bacteria",
+      "B": "Bacterial spores",
+      "C": "Bacterial endotoxins & exotoxins",
+      "D": "Dissolved salts"
+    },
+    "answer": "C",
+    "question": "What are pyrogens explicitly defined as?"
+  },
+  "page_18": {
+    "options": {
+      "A": "Distillation",
+      "B": "Deionization",
+      "C": "Reverse osmosis",
+      "D": "Extraction"
+    },
+    "answer": "B",
+    "question": "Which method for preparing purified water involves the 'removal of ions... using ion exchange resins'?"
+  },
+  "page_18_2": {
+    "options": {
+      "A": "Distillation",
+      "B": "Deionization",
+      "C": "Reverse osmosis",
+      "D": "Extraction"
+    },
+    "answer": "A",
+    "question": "Which method for preparing purified water involves 'boiling of water then condensing the steam'?"
+  },
+  "page_18_3": {
+    "options": {
+      "A": "Distillation",
+      "B": "Deionization",
+      "C": "Reverse osmosis",
+      "D": "Extraction"
+    },
+    "answer": "C",
+    "question": "Which method for preparing purified water involves using a 'semi-permeable membrane and applying pressure'?"
+  },
+  "page_18_4": {
+    "options": {
+      "A": "$H^{+}$ and $OH^{-}$ ions",
+      "B": "$Na^{+}$ and $Cl^{-}$ ions",
+      "C": "Pyrogens",
+      "D": "Volatile oils"
+    },
+    "answer": "A",
+    "question": "In deionization, ions are removed from water and replaced with what?"
+  },
+  "page_18_5": {
+    "options": {
+      "A": "Deionized water",
+      "B": "Distilled water",
+      "C": "Potable water",
+      "D": "Water for injection"
+    },
+    "answer": "A",
+    "question": "What is the product of the 'Deionization' method called?"
+  },
+  "page_18_6": {
+    "options": {
+      "A": "Deionized water",
+      "B": "Distilled water",
+      "C": "Potable water",
+      "D": "Water for injection"
+    },
+    "answer": "B",
+    "question": "What is the product of the 'Distillation' method called?"
+  },
+  "page_18_7": {
+    "options": {
+      "A": "Pyrogens",
+      "B": "Ions only",
+      "C": "Dissolved salts",
+      "D": "All bacteria"
+    },
+    "answer": "C",
+    "question": "What does 'Reverse osmosis' primarily remove from water?"
+  },
+  "page_20": {
+    "options": {
+      "A": "Medicated Waters",
+      "B": "Simple Solutions",
+      "C": "Extractives",
+      "D": "Elixirs"
+    },
+    "answer": "A",
+    "question": "'Aromatic Waters' are also known as:"
+  },
+  "page_20_2": {
+    "options": {
+      "A": "Volatile oil or other aromatic or volatile substances.",
+      "B": "Non-volatile substances only.",
+      "C": "Therapeutic agents and excipients.",
+      "D": "Dissolved salts and pyrogens."
+    },
+    "answer": "A",
+    "question": "Aromatic waters are defined as clear, saturated aqueous solutions of:"
+  },
+  "page_20_3": {
+    "options": {
+      "A": "As a parenteral solvent.",
+      "B": "As flavored or perfumed vehicles.",
+      "C": "As a main therapeutic agent.",
+      "D": "To remove ear wax."
+    },
+    "answer": "B",
+    "question": "What is the principal use of aromatic waters?"
+  },
+  "page_20_4": {
+    "options": {
+      "A": "They are completely different.",
+      "B": "They are similar.",
+      "C": "They are odorless and tasteless.",
+      "D": "They are always unpleasant."
+    },
+    "answer": "B",
+    "question": "How do the odors and tastes of aromatic waters compare to their source materials?"
+  },
+  "page_21": {
+    "options": {
+      "A": "They are compatible with all salts.",
+      "B": "They are incompatible with soluble salts.",
+      "C": "They require salt to be stable.",
+      "D": "They are a type of salt solution."
+    },
+    "answer": "B",
+    "question": "What is the 'Salting-out' effect in relation to aromatic waters?"
+  },
+  "page_21_2": {
+    "options": {
+      "A": "In warm, bright places.",
+      "B": "In cool dark places.",
+      "C": "Frozen.",
+      "D": "They do not require special storage."
+    },
+    "answer": "B",
+    "question": "How should aromatic waters be stored?"
+  },
+  "page_21_3": {
+    "options": {
+      "A": "They deteriorate (become cloudy) with time.",
+      "B": "They are very expensive.",
+      "C": "They are incompatible with water.",
+      "D": "They are flammable."
+    },
+    "answer": "A",
+    "question": "Why should aromatic waters be freshly prepared?"
+  },
+  "page_21_4": {
+    "options": {
+      "A": "Light and excessive heat",
+      "B": "Cold and darkness",
+      "C": "Salts and acids",
+      "D": "Stirring and shaking"
+    },
+    "answer": "A",
+    "question": "Aromatic waters are sensitive to what two environmental factors?"
+  },
+  "page_22": {
+    "options": {
+      "A": "Distillation method and Solution method",
+      "B": "Extraction method and Simple method",
+      "C": "Chemical Reaction method and Heating method",
+      "D": "Deionization method and Osmosis method"
+    },
+    "answer": "A",
+    "question": "What are the two methods listed for the preparation of Aromatic Water?"
+  },
+  "page_23": {
+    "options": {
+      "A": "Orange flower water",
+      "B": "Peppermint water",
+      "C": "Lime water",
+      "D": "Rose water"
+    },
+    "answer": "A",
+    "question": "Which aromatic water is given as an example of the 'Distillation method'?"
+  },
+  "page_23_2": {
+    "options": {
+      "A": "Slow and expensive",
+      "B": "Fast and economic",
+      "C": "Simple and quick",
+      "D": "New and efficient"
+    },
+    "answer": "A",
+    "question": "How is the distillation method for preparing aromatic water described?"
+  },
+  "page_23_3": {
+    "options": {
+      "A": "It is placed in a still with water and then distilled.",
+      "B": "It is agitated with water for 15 minutes.",
+      "C": "It is filtered out before starting.",
+      "D": "It is added to the final product."
+    },
+    "answer": "A",
+    "question": "In the distillation method, what is done with the 'odoriferous portion of the plant'?"
+  },
+  "page_23_4": {
+    "options": {
+      "A": "By adding soluble salts.",
+      "B": "By returning the distillate to the still several times with fresh drug.",
+      "C": "By shaking vigorously for 12 hours.",
+      "D": "By filtering the excess oil."
+    },
+    "answer": "B",
+    "question": "In the distillation method, how can a 'saturated' aromatic water be obtained?"
+  },
+  "page_24": {
+    "options": {
+      "A": "Orange flower water",
+      "B": "Peppermint water",
+      "C": "Lugol's solution",
+      "D": "Anise water"
+    },
+    "answer": "B",
+    "question": "Which aromatic water is given as an example of the 'Solution method'?"
+  },
+  "page_24_2": {
+    "options": {
+      "A": "15 minutes",
+      "B": "1 hour",
+      "C": "At least 12 hours",
+      "D": "At least 24 hours"
+    },
+    "answer": "C",
+    "question": "In the solution method, after agitating with water for 15 minutes, how long must the mixture be 'set aside'?"
+  },
+  "page_24_3": {
+    "options": {
+      "A": "Slow and expensive",
+      "B": "Complicated and slow",
+      "C": "Simple, quick and economic",
+      "D": "Ineffective and unstable"
+    },
+    "answer": "C",
+    "question": "How is the solution method for preparing aromatic water described?"
+  },
+  "page_24_4": {
+    "options": {
+      "A": "The volatile substance is agitated with purified water for 15 minutes.",
+      "B": "The substance is placed in a still and distilled.",
+      "C": "The solution is filtered.",
+      "D": "The mixture is set aside for 12 hours."
+    },
+    "answer": "A",
+    "question": "What is the first step in the 'Solution method' for preparing aromatic water?"
+  },
+  "page_25": {
+    "options": {
+      "A": "Mold growth",
+      "B": "Salting-out",
+      "C": "Extraction",
+      "D": "Heating"
+    },
+    "answer": "A",
+    "question": "Deterioration of aromatic water can occur due to Volatilization, Decomposition, and:"
+  },
+  "page_25_2": {
+    "options": {
+      "A": "A cloudy preparation",
+      "B": "A bright blue color",
+      "C": "Formation of large crystals",
+      "D": "It becomes very viscous"
+    },
+    "answer": "A",
+    "question": "What is the visual sign of deteriorated aromatic water?"
+  },
+  "page_25_3": {
+    "options": {
+      "A": "A pleasant, stronger odor",
+      "B": "A disagreeable odor",
+      "C": "A sweet taste",
+      "D": "A high viscosity"
+    },
+    "answer": "B",
+    "question": "Besides being cloudy, what other characteristic does deteriorated aromatic water have?"
+  },
+  "page_26": {
+    "options": {
+      "A": "Aqueous",
+      "B": "Viscid Aqueous",
+      "C": "Non-Aqueous",
+      "D": "Extracts"
+    },
+    "answer": "B",
+    "question": "According to the classification chart, 'Syrups' and 'Mucilage' are examples of what type of solution?"
+  },
+  "page_26_2": {
+    "options": {
+      "A": "Aqueous",
+      "B": "Viscid Aqueous",
+      "C": "Non-Aqueous",
+      "D": "Extracts"
+    },
+    "answer": "C",
+    "question": "According to the classification chart, 'Elixirs', 'Spirits', and 'Collodions' are examples of what type of solution?"
+  },
+  "page_26_3": {
+    "options": {
+      "A": "Aqueous",
+      "B": "Viscid Aqueous",
+      "C": "Non-Aqueous",
+      "D": "Extracts"
+    },
+    "answer": "A",
+    "question": "According to the classification chart, 'Gargles', 'Enemas', and 'Nasal washes' are examples of what type of solution?"
+  },
+  "page_26_4": {
+    "options": {
+      "A": "Elixirs",
+      "B": "Gargles",
+      "C": "Linctus",
+      "D": "Liniments"
+    },
+    "answer": "C",
+    "question": "Which of the following is an example of a 'Viscid Aqueous' solution?"
+  },
+  "page_26_5": {
+    "options": {
+      "A": "Syrups",
+      "B": "Tinctures",
+      "C": "Mouthwashes",
+      "D": "Jellies"
+    },
+    "answer": "B",
+    "question": "Which of the following is an example of a 'Non-Aqueous' solution?"
+  },
+  "page_26_6": {
+    "options": {
+      "A": "Aqueous Solutions",
+      "B": "Non-Aqueous Solutions",
+      "C": "Aromatic Waters",
+      "D": "Viscid Aqueous Solutions"
+    },
+    "answer": "D",
+    "question": "Honey, Mucilage, and Jellies are all classified as:"
+  },
+  "page_26_7": {
+    "options": {
+      "A": "Aqueous Solutions",
+      "B": "Non-Aqueous Solutions",
+      "C": "Aromatic Waters",
+      "D": "Viscid Aqueous Solutions"
+    },
+    "answer": "B",
+    "question": "Liniments and Glycerins are classified as:"
+  },
+  "page_26_8": {
+    "options": {
+      "A": "Aqueous Solutions",
+      "B": "Non-Aqueous Solutions",
+      "C": "Aromatic Waters",
+      "D": "Viscid Aqueous Solutions"
+    },
+    "answer": "A",
+    "question": "Otic solutions and Sprays are classified as:"
+  },
+  "page_28": {
+    "options": {
+      "A": "A solution for treating the pharynx.",
+      "B": "A device used to introduce a stream of water into the body for medical or hygienic reasons.",
+      "C": "A viscid solution used as a vehicle.",
+      "D": "A solution for removing ear wax."
+    },
+    "answer": "B",
+    "question": "What is a 'Douche'?"
+  },
+  "page_28_2": {
+    "options": {
+      "A": "It can cause an imbalance of the pH of the vagina.",
+      "B": "It bypasses the first pass effect.",
+      "C": "It is expensive to ship.",
+      "D": "It can cause electrolyte imbalance."
+    },
+    "answer": "A",
+    "question": "What is the main disadvantage of frequent douching?"
+  },
+  "page_28_3": {
+    "options": {
+      "A": "To avoid transferring intestinal bacteria into the vagina.",
+      "B": "To avoid an imbalance of pH.",
+      "C": "To prevent 'salting-out'.",
+      "D": "To save costs."
+    },
+    "answer": "A",
+    "question": "Why must the same bag NOT be used for an enema and a vaginal douche?"
+  },
+  "page_29": {
+    "options": {
+      "A": "Treating sore throats",
+      "B": "Nasal congestion",
+      "C": "Constipation",
+      "D": "Removing ear wax"
+    },
+    "answer": "C",
+    "question": "What is a primary use for 'Enemas'?"
+  },
+  "page_29_2": {
+    "options": {
+      "A": "It can by-pass the first pass effect.",
+      "B": "It is easy to swallow.",
+      "C": "It enhances oral hygiene.",
+      "D": "It treats the pharynx."
+    },
+    "answer": "A",
+    "question": "What is a key advantage of administering a drug via an enema?"
+  },
+  "page_29_3": {
+    "options": {
+      "A": "By absorbing water from the intestine.",
+      "B": "By causing expansion of the lower intestinal tract, leading to cramping and peristalsis.",
+      "C": "By dissolving the contents of the intestine.",
+      "D": "By numbing the rectal tissues."
+    },
+    "answer": "B",
+    "question": "How do enemas work to cause evacuation?"
+  },
+  "page_29_4": {
+    "options": {
+      "A": "Electrolyte imbalance (repeated enema)",
+      "B": "High bioavailability",
+      "C": "Bypassing the first pass effect",
+      "D": "High cost"
+    },
+    "answer": "A",
+    "question": "Which of the following is listed as a disadvantage of enemas?"
+  },
+  "page_29_5": {
+    "options": {
+      "A": "Douches",
+      "B": "Gargles",
+      "C": "Enemas",
+      "D": "Otic solutions"
+    },
+    "answer": "C",
+    "question": "Ruptures to the bowel or rectal tissues are a listed disadvantage for which preparation?"
+  },
+  "page_30": {
+    "options": {
+      "A": "Rectum and colon",
+      "B": "Nasal passages",
+      "C": "Pharynx and nasopharynx",
+      "D": "Ear canal"
+    },
+    "answer": "C",
+    "question": "'Gargles' are solutions used for treating the:"
+  },
+  "page_30_2": {
+    "options": {
+      "A": "It is swallowed immediately.",
+      "B": "It is held in the throat and air is forced from the lungs, then it is expectorated.",
+      "C": "It is introduced into a body cavity via a douche bag.",
+      "D": "It is applied topically to wounds."
+    },
+    "answer": "B",
+    "question": "How is a gargle used?"
+  },
+  "page_30_3": {
+    "options": {
+      "A": "Antiseptics, antibiotics, or anesthetics",
+      "B": "Volatile oils and aromatic substances",
+      "C": "Magnesium carbonate and citric acid",
+      "D": "Cerumen removers"
+    },
+    "answer": "A",
+    "question": "What types of ingredients are typically found in gargles?"
+  },
+  "page_30_4": {
+    "options": {
+      "A": "Removing ear wax",
+      "B": "Nasal irrigation",
+      "C": "Cleansing wounds",
+      "D": "Relieving constipation"
+    },
+    "answer": "C",
+    "question": "Besides sore throats and viral infections, gargles can also be used topically for:"
+  },
+  "page_30_5": {
+    "options": {
+      "A": "Rapid relief of pharyngeal and oral pain.",
+      "B": "High systemic bioavailability.",
+      "C": "Bypassing the first-pass effect.",
+      "D": "Long-term stability."
+    },
+    "answer": "A",
+    "question": "What is the main advantage of gargles?"
+  },
+  "page_31": {
+    "options": {
+      "A": "Anesthetic",
+      "B": "Antiseptic",
+      "C": "Antibiotic",
+      "D": "Astringent"
+    },
+    "answer": "B",
+    "question": "Mouthwash (or Mouth rinse) is used to enhance oral hygiene and as an:"
+  },
+  "page_31_2": {
+    "options": {
+      "A": "Gingivitis",
+      "B": "Sore throat",
+      "C": "Nasal congestion",
+      "D": "Ear infections"
+    },
+    "answer": "A",
+    "question": "Anti-plaque mouth rinses kill bacterial plaque that causes caries, bad breath, and:"
+  },
+  "page_31_3": {
+    "options": {
+      "A": "Caries",
+      "B": "Gingivitis",
+      "C": "Pharyngitis",
+      "D": "Cerumen"
+    },
+    "answer": "B",
+    "question": "Mouthwash helps fight early gum disease, which is also known as:"
+  },
+  "page_32": {
+    "options": {
+      "A": "Drops or sprays",
+      "B": "Gargles or rinses",
+      "C": "Enemas or douches",
+      "D": "Syrups or elixirs"
+    },
+    "answer": "A",
+    "question": "Nasal solutions are designed to be administered as:"
+  },
+  "page_32_2": {
+    "options": {
+      "A": "They are highly vascularized tissues.",
+      "B": "They contain pyrogen-free water.",
+      "C": "They are not sensitive to pH.",
+      "D": "They are part of the GIT."
+    },
+    "answer": "A",
+    "question": "Why are the nasal passages a good site for rapid systemic absorption?"
+  },
+  "page_32_3": {
+    "options": {
+      "A": "It avoids first pass metabolism.",
+      "B": "It is easy to swallow.",
+      "C": "It has a pleasant taste.",
+      "D": "It can be used for constipation."
+    },
+    "answer": "A",
+    "question": "A key advantage of nasal solutions for systemic absorption is that:"
+  },
+  "page_32_4": {
+    "options": {
+      "A": "Injections",
+      "B": "Oral solid-dosage forms",
+      "C": "Topical lotions",
+      "D": "Oral solutions"
+    },
+    "answer": "A",
+    "question": "For peptides and small molecular compounds, intranasal bioavailability is comparable to:"
+  },
+  "page_32_5": {
+    "options": {
+      "A": "Bioavailability decreases as the molecular weight of a compound increases.",
+      "B": "Bioavailability is always very low.",
+      "C": "It is only good for large molecular weight compounds.",
+      "D": "It is affected by the first pass effect."
+    },
+    "answer": "A",
+    "question": "What is the main disadvantage of nasal solutions regarding bioavailability?"
+  },
+  "page_32_6": {
+    "options": {
+      "A": "Naphazoline",
+      "B": "Corticosteroids",
+      "C": "Hormones",
+      "D": "Aspirin"
+    },
+    "answer": "A",
+    "question": "What drug is given as an example for reducing nasal congestion?"
+  },
+  "page_32_7": {
+    "options": {
+      "A": "Medication Delivery",
+      "B": "Nasal Irrigation",
+      "C": "Reducing nasal congestion",
+      "D": "Cleansing wounds"
+    },
+    "answer": "A",
+    "question": "Hormones and Antihistamines are given as examples of what use for nasal solutions?"
+  },
+  "page_33": {
+    "options": {
+      "A": "Excessive cerumen (ear wax)",
+      "B": "Plaque",
+      "C": "Pyrogens",
+      "D": "Nasal congestion"
+    },
+    "answer": "A",
+    "question": "'Otic Solutions' are used for treating ear infections, inflammation, or pain, and for the removal of:"
+  },
+  "page_33_2": {
+    "options": {
+      "A": "Rapid delivery of drugs to the site of action.",
+      "B": "High systemic bioavailability.",
+      "C": "Pleasant taste.",
+      "D": "Avoids first-pass metabolism."
+    },
+    "answer": "A",
+    "question": "What is the main advantage of otic solutions?"
+  },
+  "page_33_3": {
+    "options": {
+      "A": "Rapid delivery to site of action.",
+      "B": "It sometimes creates skin irritation.",
+      "C": "It is used for ear wax removal.",
+      "D": "It is an aqueous solution."
+    },
+    "answer": "B",
+    "question": "Which of the following is listed as a disadvantage of otic solutions?"
+  },
+  "page_33_4": {
+    "options": {
+      "A": "Ear preparation",
+      "B": "Nasal solutions",
+      "C": "Gargles",
+      "D": "Liniments"
+    },
+    "answer": "A",
+    "question": "Otic solutions are also known as:"
+  },
+  "page_33_5": {
+    "options": {
+      "A": "Volatile oils",
+      "B": "Appropriate buffers, solvents, and dispersants.",
+      "C": "Magnesium carbonate and citric acid",
+      "D": "Antibiotics only"
+    },
+    "answer": "B",
+    "question": "What ingredients may otic solutions contain?"
+  },
+  "page_33_6": {
+    "options": {
+      "A": "A type of bacteria",
+      "B": "Ear wax",
+      "C": "A pyrogen",
+      "D": "A preservative"
+    },
+    "answer": "B",
+    "question": "What is 'cerumen'?"
+  },
+  "page_33_7": {
+    "options": {
+      "A": "Rapid delivery",
+      "B": "Relief from pain",
+      "C": "Appropriate quantity",
+      "D": "Systemic absorption"
+    },
+    "answer": "C",
+    "question": "A disadvantage of otic solutions is that 'sometimes can't give...'"
+  },
+  "page_27": {
+    "options": {
+      "A": "Douches",
+      "B": "Gargles",
+      "C": "Syrups",
+      "D": "Nasal washes"
+    },
+    "answer": "C",
+    "question": "Which of these is NOT listed as an example of a pharmaceutical aqueous solution"
+  },
+  "2_page_1": {
+    "question": "What is the title of the presentation listed on page 1?",
+    "options": {
+      "A": "Pharmaceutical Solution, Lecture 2",
+      "B": "Viscid Aqueous Solutions, Lecture 2",
+      "C": "Non-Aqueous Solutions, Lecture 3",
+      "D": "Pharmaceutics I, Lecture 2"
+    },
+    "answer": "A"
+  },
+  "2_page_2": {
+    "question": "According to the classification chart on page 2, 'Syrups' and 'Honey' are examples of what?",
+    "options": {
+      "A": "Aqueous Solutions",
+      "B": "Viscid Aqueous Solutions",
+      "C": "Non-Aqueous Solutions",
+      "D": "Extractives"
+    },
+    "answer": "B"
+  },
+  "2_page_2_2": {
+    "question": "Which of the following is classified as a 'Non-Aqueous' solution in the chart?",
+    "options": {
+      "A": "Gargles",
+      "B": "Mucilage",
+      "C": "Otic solutions",
+      "D": "Elixirs"
     },
     "answer": "D"
   },
-  "page_52": {
-    "question": "After the acid-fast stain procedure, what color are the Acid-fast bacteria?",
+  "2_page_2_3": {
+    "question": "'Douches', 'Enemas', and 'Nasal washes' are all listed as examples of which type of solution?",
     "options": {
-      "A": "Pink-red",
-      "B": "Blue",
-      "C": "Purple",
-      "D": "Colorless"
+      "A": "Aqueous",
+      "B": "Viscid Aqueous",
+      "C": "Non-Aqueous",
+      "D": "Spirits"
     },
     "answer": "A"
   },
-  "page_52_2": {
-    "question": "What happens to all *other* types of bacteria (non-acid-fast) after acid treatment in this stain?",
+  "2_page_2_4": {
+    "question": "According to the chart, 'Linctus' and 'Liniments' fall under which category?",
     "options": {
-      "A": "They also retain the pink-red color.",
-      "B": "They turn purple.",
-      "C": "They lose their pink color.",
-      "D": "They are destroyed."
+      "A": "Aqueous",
+      "B": "Viscid Aqueous",
+      "C": "Non-Aqueous",
+      "D": "Jellies"
     },
     "answer": "C"
   },
-  "page_52_3": {
-    "question": "The Acid-Fast stain is of considerable significance in diagnosing which two mycobacterial diseases?",
+  "2_page_2_5": {
+    "question": "Which of the following is NOT listed as a 'Viscid Aqueous' solution?",
     "options": {
-      "A": "Anthrax and Typhoid fever",
-      "B": "Staphylococcus and Streptococcus infections",
-      "C": "Tuberculosis and leprosy",
-      "D": "Food poisoning and wine spoilage"
+      "A": "Syrups",
+      "B": "Honey",
+      "C": "Tinctures",
+      "D": "Jellies"
     },
     "answer": "C"
   },
-  "page_52_4": {
-    "question": "Leprosy is caused by which microorganism?",
+  "2_page_2_6": {
+    "question": "'Collodions', 'Spirits', and 'Glycerins' are all classified as:",
     "options": {
-      "A": "Mycobacterium tuberculosis",
-      "B": "M. Leprae",
-      "C": "Staphylococcus aureus",
-      "D": "Bacillus anthracis"
+      "A": "Aqueous Solutions",
+      "B": "Viscid Aqueous Solutions",
+      "C": "Non-Aqueous Solutions",
+      "D": "Medicated Waters"
+    },
+    "answer": "C"
+  },
+  "2_page_3": {
+    "question": "What are the four types of 'Viscid Aqueous Solutions' listed?",
+    "options": {
+      "A": "Syrup, Honey, Mucilage, Jellies",
+      "B": "Syrup, Elixir, Spirit, Tincture",
+      "C": "Douche, Enema, Gargle, Spray",
+      "D": "Collodion, Linctus, Liniment, Glycerin"
+    },
+    "answer": "A"
+  },
+  "2_page_3_2": {
+    "question": "Viscid aqueous solutions are described as viscous liquids or:",
+    "options": {
+      "A": "Gases",
+      "B": "Solids",
+      "C": "Semisolids",
+      "D": "Powders"
+    },
+    "answer": "C"
+  },
+  "2_page_3_3": {
+    "question": "Mucilage is also referred to by what term in parentheses?",
+    "options": {
+      "A": "(gums)",
+      "B": "(syrups)",
+      "C": "(jellies)",
+      "D": "(honey)"
+    },
+    "answer": "A"
+  },
+  "2_page_4": {
+    "question": "What is the first disadvantage listed for viscid solutions?",
+    "options": {
+      "A": "Delayed onset of action",
+      "B": "Not suitable for unconscious patients",
+      "C": "Not convenient for GIT disorders",
+      "D": "Very expensive"
+    },
+    "answer": "A"
+  },
+  "2_page_4_2": {
+    "question": "Why do viscid solutions have a delayed onset of action?",
+    "options": {
+      "A": "Because absorption takes time",
+      "B": "Because they are hyperacidic",
+      "C": "Because they are used in emergencies",
+      "D": "Because they are non-viscous"
+    },
+    "answer": "A"
+  },
+  "2_page_4_3": {
+    "question": "For which two patient types are viscid solutions considered 'not suitable'?",
+    "options": {
+      "A": "Conscious and stable patients",
+      "B": "Emergency and unconscious patients",
+      "C": "Pediatric and geriatric patients",
+      "D": "Patients with skin disorders"
     },
     "answer": "B"
   },
-  "page_53": {
-    "question": "What is the outermost layer of the mycobacterial cell wall shown in the diagram?",
+  "2_page_4_4": {
+    "question": "Viscid solutions are not convenient for patients with which kind of disorder?",
     "options": {
-      "A": "Mycolic acid",
-      "B": "Arabinogalactan",
-      "C": "Peptidoglycan",
-      "D": "Surface glycolipids"
+      "A": "Respiratory disorder",
+      "B": "Cardiovascular disorder",
+      "C": "Gastrointestinal disorder",
+      "D": "Neurological disorder"
+    },
+    "answer": "C"
+  },
+  "2_page_4_5": {
+    "question": "Which of these is NOT listed as a gastrointestinal disorder for which viscid solutions are inconvenient?",
+    "options": {
+      "A": "Diarrhea",
+      "B": "Constipation",
+      "C": "Ulceration",
+      "D": "Vomiting"
     },
     "answer": "D"
   },
-  "page_53_2": {
-    "question": "Which component is located between the surface glycolipids and the arabinogalactan in the diagram?",
+  "2_page_4_6": {
+    "question": "Hyperacidity in the stomach is given as an example of what type of disorder?",
     "options": {
-      "A": "Mycolic acid",
-      "B": "Peptidoglycan",
-      "C": "Lipid bilayer",
-      "D": "Lipoarabinomannan"
+      "A": "Gastrointestinal disorder",
+      "B": "Emergency condition",
+      "C": "A condition for unconscious patients",
+      "D": "A reason for delayed onset"
     },
     "answer": "A"
   },
-  "page_53_3": {
-    "question": "What component is located just outside the lipid bilayer (cell membrane)?",
+  "2_page_5": {
+    "question": "How is 'Syrup' defined?",
     "options": {
-      "A": "Mycolic acid",
-      "B": "Arabinogalactan",
-      "C": "Peptidoglycan",
-      "D": "Surface glycolipids"
+      "A": "Sweet concentrated 'saturated' aqueous solutions of sugar",
+      "B": "Any liquid containing sorbitol",
+      "C": "A non-aqueous solution",
+      "D": "A type of mucilage"
     },
-    "answer": "C"
-  },
-  "page_53_4": {
-    "question": "What is the structure labeled 'MAPC' in the diagram?",
-    "options": {
-      "A": "Mycolic acid",
-      "B": "Lipoarabinomannan",
-      "C": "A porin",
-      "D": "The text does not explicitly define it, but it's part of the cell wall structure."
-    },
-    "answer": "D"
-  },
-  "page_54": {
-    "question": "In the diagram of the Acid-Fast stain procedure, what is the first step?",
-    "options": {
-      "A": "Cover smear with carbolfuchsin and steam over boiling water.",
-      "B": "Decolorize with acid-alcohol.",
-      "C": "Counterstain with methylene blue.",
-      "D": "Rinse with water."
-    },
-    "answer": "A"
-  },
-  "page_54_2": {
-    "question": "What is the second step in the Acid-Fast stain procedure diagram?",
-    "options": {
-      "A": "Cover smear with carbolfuchsin.",
-      "B": "After cooling, decolorize with acid-alcohol.",
-      "C": "Counterstain with methylene blue.",
-      "D": "Blot dry."
-    },
-    "answer": "B"
-  },
-  "page_54_3": {
-    "question": "What is the counterstain used in the Acid-Fast stain procedure?",
-    "options": {
-      "A": "Carbolfuchsin",
-      "B": "Acid-alcohol",
-      "C": "Methylene blue",
-      "D": "Safranin"
-    },
-    "answer": "C"
-  },
-  "page_54_4": {
-    "question": "What is the purpose of rinsing with water in step 3?",
-    "options": {
-      "A": "To stop the decolorization action of the acid-alcohol.",
-      "B": "To apply the counterstain.",
-      "C": "To heat the slide.",
-      "D": "To fix the smear."
-    },
-    "answer": "A"
-  },
-  "page_56": {
-    "question": "What are the three indispensable structures that *must* be found in all living cells, whether prokaryotic or eukaryotic?",
-    "options": {
-      "A": "Cell wall, Nucleus, and Ribosomes",
-      "B": "The cytoplasmic membrane, The Genome (DNA and RNA), and Ribosomes",
-      "C": "The cytoplasmic membrane, Flagella, and Capsule",
-      "D": "Nucleus, Mitochondria, and Ribosomes"
-    },
-    "answer": "B"
-  },
-  "page_56_2": {
-    "question": "Is the prokaryotic cell considered much less sophisticated than the eukaryotic cell?",
-    "options": {
-      "A": "Yes, it is far less sophisticated.",
-      "B": "No, it is relatively simpler, but not much less sophisticated.",
-      "C": "Yes, it is a primitive, non-functional cell.",
-      "D": "No, it is much more sophisticated than a eukaryotic cell."
-    },
-    "answer": "B"
-  },
-  "page_57": {
-    "question": "Which of the following is considered a 'dispensable' structure in prokaryotes, meaning the organism might be able to survive without it?",
-    "options": {
-      "A": "The Genome (DNA/RNA)",
-      "B": "The Cytoplasmic membrane",
-      "C": "Ribosomes",
-      "D": "Flagella"
-    },
-    "answer": "D"
-  },
-  "page_57_2": {
-    "question": "Which of these is NOT listed as a dispensable structure in prokaryotes?",
-    "options": {
-      "A": "Cell wall",
-      "B": "Capsule",
-      "C": "Ribosomes",
-      "D": "Plasmids"
-    },
-    "answer": "C"
-  },
-  "page_57_3": {
-    "question": "What is another name for extrachromosomal DNA in prokaryotes?",
-    "options": {
-      "A": "Glycocalyx",
-      "B": "Pili",
-      "C": "Plasmids",
-      "D": "Flagella"
-    },
-    "answer": "C"
-  },
-  "page_58": {
-    "question": "How many outer layers does the envelope of a Gram Positive bacterium have?",
-    "options": {
-      "A": "Two: Cell wall (C.W) and Cytoplasmic membrane",
-      "B": "Three: Outer membrane, Cell Wall, and Inner (cytoplasmic) membrane",
-      "C": "One: Peptidoglycan only",
-      "D": "Four: Capsule, Outer membrane, Cell wall, and Cytoplasmic membrane"
-    },
-    "answer": "A"
-  },
-  "page_58_2": {
-    "question": "How many outer layers does the envelope of a Gram Negative bacterium have?",
-    "options": {
-      "A": "Two: Cell wall (C.W) and Cytoplasmic membrane",
-      "B": "Three: Outer membrane, Cell Wall, and Inner (cytoplasmic) membrane",
-      "C": "One: Peptidoglycan only",
-      "D": "Two: Outer membrane and Inner membrane"
-    },
-    "answer": "B"
-  },
-  "page_58_3": {
-    "question": "How does the thickness of the cell wall (C.W.) compare between Gram Positive and Gram Negative bacteria?",
-    "options": {
-      "A": "Gram Positive is Thin; Gram Negative is Thick.",
-      "B": "Gram Positive is Thick (up to 40 layers or more); Gram Negative is Thin (as to one layer).",
-      "C": "Both are the same thickness.",
-      "D": "Gram Positive has no cell wall; Gram Negative has a thick cell wall."
-    },
-    "answer": "B"
-  },
-  "page_58_4": {
-    "question": "Are Teichoic acids present in Gram Negative bacteria?",
-    "options": {
-      "A": "Yes, they are present.",
-      "B": "No, they are absent.",
-      "C": "Only in the outer membrane.",
-      "D": "Only in the cytoplasmic membrane."
-    },
-    "answer": "B"
-  },
-  "page_58_5": {
-    "question": "Is Lipopolysaccharide (LPS) present in Gram Positive bacteria?",
-    "options": {
-      "A": "Yes, it is present.",
-      "B": "No, it is absent.",
-      "C": "Yes, it is a major component of their cell wall.",
-      "D": "Yes, but in small amounts."
-    },
-    "answer": "B"
-  },
-  "page_59": {
-    "question": "What is another name for the Lipopolysaccharide (LPS) of the outer membrane of Gram negative bacteria?",
-    "options": {
-      "A": "Endotoxin",
-      "B": "Exotoxin",
-      "C": "Teichoic acid",
-      "D": "Peptidoglycan"
-    },
-    "answer": "A"
-  },
-  "page_59_2": {
-    "question": "What does 'pyrogenic' mean in the context of LPS?",
-    "options": {
-      "A": "Fever-causing",
-      "B": "Cell-bound",
-      "C": "Toxic",
-      "D": "Antibiotic"
-    },
-    "answer": "A"
-  },
-  "page_59_3": {
-    "question": "LPS is widely distributed in Gram negative bacteria but absent from which group?",
-    "options": {
-      "A": "Archaebacteria",
-      "B": "Gram positive ones",
-      "C": "All bacteria",
-      "D": "Viruses"
-    },
-    "answer": "B"
-  },
-  "page_59_4": {
-    "question": "What symptoms of diseases caused by Gram negative infections is LPS responsible for?",
-    "options": {
-      "A": "Fever, intra-vascular coagulation and shock.",
-      "B": "Only fever.",
-      "C": "Only shock.",
-      "D": "Skin rashes and coughing."
-    },
-    "answer": "A"
-  },
-  "page_60": {
-    "question": "Are the toxicity and pathological effects of different endotoxins (LPS) different depending on their source bacterium?",
-    "options": {
-      "A": "Yes, they are completely different.",
-      "B": "No, the effects are the same whatever their sources.",
-      "C": "It depends on the patient.",
-      "D": "Only the toxicity is the same, the effects are different."
-    },
-    "answer": "B"
-  },
-  "page_60_2": {
-    "question": "Chemically, LPS is made of three parts. Which of these is NOT one of the parts?",
-    "options": {
-      "A": "Lipid A",
-      "B": "A core polysaccharide",
-      "C": "Outer polysaccharide",
-      "D": "Teichoic acid"
-    },
-    "answer": "D"
-  },
-  "page_60_3": {
-    "question": "Which part of the LPS is the toxic component?",
-    "options": {
-      "A": "Lipid A: a phospholipid.",
-      "B": "The core polysaccharide.",
-      "C": "The outer polysaccharide.",
-      "D": "Ketodeoxyoctulonate (KDO)."
-    },
-    "answer": "A"
-  },
-  "page_60_4": {
-    "question": "What links the core polysaccharide to Lipid A?",
-    "options": {
-      "A": "The outer polysaccharide.",
-      "B": "A phospholipid.",
-      "C": "Ketodeoxyoctulonate (KDO).",
-      "D": "A sugar unit."
-    },
-    "answer": "C"
-  },
-  "page_61": {
-    "question": "In which group of bacteria are Teichoic acids found?",
-    "options": {
-      "A": "Only in Gram positive bacteria.",
-      "B": "Only in Gram negative bacteria.",
-      "C": "In both Gram positive and Gram negative bacteria.",
-      "D": "In Archaebacteria only."
-    },
-    "answer": "A"
-  },
-  "page_61_2": {
-    "question": "Is the function of Teichoic acids clearly understood?",
-    "options": {
-      "A": "Yes, their only function is to cause fever.",
-      "B": "Yes, their only function is to adsorb bacteriophages.",
-      "C": "No, their function is not clear.",
-      "D": "Yes, they control the level of cations."
-    },
-    "answer": "C"
-  },
-  "page_61_3": {
-    "question": "Which of the following is NOT listed as an *attributed* (potential) function of teichoic acids?",
-    "options": {
-      "A": "Control of level of cations that penetrate the cytoplasmic membranes.",
-      "B": "Antigenic stimuli.",
-      "C": "Adsorption of certain bacteriophages.",
-      "D": "Acting as the primary endotoxin."
-    },
-    "answer": "D"
-  },
-  "page_61_4": {
-    "question": "Chemically, what are Teichoic acids?",
-    "options": {
-      "A": "Polymers of glycerol or ribitol phosphate molecules.",
-      "B": "Phospholipids, just like Lipid A.",
-      "C": "A core polysaccharide of five sugars.",
-      "D": "Polymers of N-acetyl-glucosamine."
-    },
-    "answer": "A"
-  },
-  "page_62": {
-    "question": "What are other names for the Cell Wall of Eubacteria?",
-    "options": {
-      "A": "Peptidoglycan or Murein or mucopeptide.",
-      "B": "LPS or Endotoxin.",
-      "C": "Chitin or Cellulose.",
-      "D": "Outer membrane or Inner membrane."
-    },
-    "answer": "A"
-  },
-  "page_62_2": {
-    "question": "Which bacterial group lacks N-acetylmuramic acid in its cell wall when it is made of polysaccharide?",
-    "options": {
-      "A": "Eubacteria",
-      "B": "Gram-positive bacteria",
-      "C": "Archae bacterial cell wall",
-      "D": "Mycoplasma"
-    },
-    "answer": "C"
-  },
-  "page_62_3": {
-    "question": "Some Archaebacteria may have a cell wall made of what alternative substance?",
-    "options": {
-      "A": "Peptidoglycan",
-      "B": "Protein only",
-      "C": "Lipopolysaccharide",
-      "D": "Mycolic acid"
-    },
-    "answer": "B"
-  },
-  "page_62_4": {
-    "question": "Which bacteria lack a cell wall completely under all conditions?",
-    "options": {
-      "A": "Eubacteria",
-      "B": "Archaebacteria",
-      "C": "Mycoplasma",
-      "D": "Gram-positive bacteria"
-    },
-    "answer": "C"
-  },
-  "page_62_5": {
-    "question": "Why are the shapes and sizes of Mycoplasma cells quite variable?",
-    "options": {
-      "A": "Because of their thick cell wall.",
-      "B": "Because of their lack of cell wall.",
-      "C": "Because they have a protein-only cell wall.",
-      "D": "Because they are Archaebacteria."
-    },
-    "answer": "B"
-  },
-  "page_63": {
-    "question": "What does it mean that Mycoplasma are 'highly pleomorphic'?",
-    "options": {
-      "A": "They have varying shapes and sizes.",
-      "B": "They are very small.",
-      "C": "They lack a cell wall.",
-      "D": "They can incorporate sterols."
-    },
-    "answer": "A"
-  },
-  "page_63_2": {
-    "question": "Why can Mycoplasma pass through bacterial filters that retain other bacteria?",
-    "options": {
-      "A": "Because they are highly pathogenic.",
-      "B": "Because their size is very small and they lack a rigid cell wall.",
-      "C": "Because they can digest the filter.",
-      "D": "Because they incorporate sterols into their membranes."
-    },
-    "answer": "B"
-  },
-  "page_63_3": {
-    "question": "What distinctive feature allows Mycoplasma to confer some rigidity to their membranes to compensate for the absence of a cell wall?",
-    "options": {
-      "A": "Their ability to incorporate sterols, such as cholesterol, into their cell membranes.",
-      "B": "Their high pleomorphism.",
-      "C": "Their very small size.",
-      "D": "Their peptidoglycan layer."
-    },
-    "answer": "A"
-  },
-  "page_63_4": {
-    "question": "What is the bacterial peptidoglycan made of?",
-    "options": {
-      "A": "Homopolymers of two alternating amino sugars, cross-linked by short peptide chains.",
-      "B": "Only short peptide chains.",
-      "C": "Only alternating amino sugars.",
-      "D": "Lipids and polysaccharides."
-    },
-    "answer": "A"
-  },
-  "page_64": {
-    "question": "What are the two alternating amino-sugars that form the polymeric chain of peptidoglycan?",
-    "options": {
-      "A": "N-Acetyl-glucosamine (NAG) and N-Acetyl-Muramic acid (NAM).",
-      "B": "L-Ala and D-Glu.",
-      "C": "D-Ala and L-Lys.",
-      "D": "Glycerol and Ribitol phosphate."
-    },
-    "answer": "A"
-  },
-  "page_64_2": {
-    "question": "What kind of linkage joins NAG and NAM to form the polymeric chain?",
-    "options": {
-      "A": "O-1, 4- glycosidic Linkage",
-      "B": "Peptide Cross-Linking Chains",
-      "C": "A tetra-peptide chain",
-      "D": "Ester-linkage"
-    },
-    "answer": "A"
-  },
-  "page_64_3": {
-    "question": "How many amino acids are typically in the 'Tetra-peptide chain' that attaches to the amino sugars?",
-    "options": {
-      "A": "Two",
-      "B": "Four",
-      "C": "Five",
-      "D": "Ten"
-    },
-    "answer": "B"
-  },
-  "page_64_4": {
-    "question": "What is the function of the 'Peptide Cross-Linking Chains (Cross Bridges)'?",
-    "options": {
-      "A": "To link the amino sugars NAG and NAM together.",
-      "B": "To attach the polymers (chains) to each other.",
-      "C": "To form the tetra-peptide chain.",
-      "D": "To attach to the cytoplasmic membrane."
-    },
-    "answer": "B"
-  },
-  "page_65": {
-    "question": "In the 'Gram-positive Cell Wall' diagram, what is the thick, multi-layered structure called?",
-    "options": {
-      "A": "Peptidoglycan",
-      "B": "Outer Membrane",
-      "C": "Periplasmic Space",
-      "D": "LPS"
-    },
-    "answer": "A"
-  },
-  "page_65_2": {
-    "question": "In the 'Gram-positive Cell Wall' diagram, what are the vertical green strands labeled 'LTA' that span the peptidoglycan layer?",
-    "options": {
-      "A": "LTA (Lipoteichoic acid)",
-      "B": "Protein",
-      "C": "Phospholipid",
-      "D": "Porins"
-    },
-    "answer": "A"
-  },
-  "page_65_3": {
-    "question": "In the 'Gram-negative Cell Wall' diagram, what is the structure *outside* of the thin Peptidoglycan layer?",
-    "options": {
-      "A": "Cytoplasmic Membrane",
-      "B": "Outer Membrane",
-      "C": "A thick Peptidoglycan layer",
-      "D": "LTA"
-    },
-    "answer": "B"
-  },
-  "page_65_4": {
-    "question": "What is the space between the Outer Membrane and the Inner Membrane in the 'Gram-negative Cell Wall' diagram called?",
-    "options": {
-      "A": "Cytoplasm",
-      "B": "Peptidoglycan",
-      "C": "Periplasmic Space",
-      "D": "LPS"
-    },
-    "answer": "C"
-  },
-  "page_65_5": {
-    "question": "What structures labeled 'Porins' and 'LPS' are found in the 'Gram-negative Cell Wall' diagram?",
-    "options": {
-      "A": "In the Inner Membrane",
-      "B": "In the Peptidoglycan layer",
-      "C": "In the Outer Membrane",
-      "D": "In the Cytoplasm"
-    },
-    "answer": "C"
-  },
-  "page_66": {
-    "question": "What is the *main* function of the bacterial peptidoglycan (cell wall)?",
-    "options": {
-      "A": "To protect the bacterial cell from bursting in hypotonic media or shrinking in hypertonic environments.",
-      "B": "To help the cell acquire its shape.",
-      "C": "To store cellular metabolites.",
-      "D": "To allow the cell to move."
-    },
-    "answer": "A"
-  },
-  "page_66_2": {
-    "question": "What is the osmotic pressure of the bacterial cytoplasm like?",
-    "options": {
-      "A": "Considerably low.",
-      "B": "Considerably high.",
-      "C": "The same as the outside environment.",
-      "D": "Zero."
-    },
-    "answer": "B"
-  },
-  "page_66_3": {
-    "question": "What does a high osmotic pressure in the cytoplasm indicate?",
-    "options": {
-      "A": "That cellular metabolites are scarce.",
-      "B": "That cellular metabolites (amino acids, sugars, etc.) are at abundance in a free form.",
-      "C": "That the cell is about to burst.",
-      "D": "That the cell is in a hypertonic environment."
-    },
-    "answer": "B"
-  },
-  "page_67": {
-    "question": "The osmotic pressure inside the bacterial cytoplasm can range from...",
-    "options": {
-      "A": "5 atmospheres to 20 atmospheres.",
-      "B": "1 atmosphere to 2 atmospheres.",
-      "C": "0 atmospheres to 1 atmosphere.",
-      "D": "100 atmospheres to 200 atmospheres."
-    },
-    "answer": "A"
-  },
-  "page_67_2": {
-    "question": "What is the relationship between the osmotic pressure of the cytoplasm and the thickness of the cell wall?",
-    "options": {
-      "A": "When pressure is low, the wall is thick.",
-      "B": "When pressure is high, the wall is thin.",
-      "C": "When pressure is high, the wall is usually considerably thicker.",
-      "D": "There is no relationship."
-    },
-    "answer": "C"
-  },
-  "page_67_3": {
-    "question": "Besides protecting from osmotic variations, what is the other function of the cell wall discussed on page 68?",
-    "options": {
-      "A": "It helps the bacterial cell to acquire and maintain its shape.",
-      "B": "It helps the cell move.",
-      "C": "It stores food for the cell.",
-      "D": "It contains the cell's genetic material."
-    },
-    "answer": "A"
-  },
-  "page_68": {
-    "question": "How can the cell wall be removed from bacterial cells?",
-    "options": {
-      "A": "By treatment with wall-active antibiotics (e.g., penicillins) or the enzyme lysozyme.",
-      "B": "By placing the cells in a hypotonic solution.",
-      "C": "By placing the cells in a hypertonic solution.",
-      "D": "By staining the cells with crystal violet."
-    },
-    "answer": "A"
-  },
-  "page_68_2": {
-    "question": "What is another name for the enzyme lysozyme?",
-    "options": {
-      "A": "Penicillin",
-      "B": "Beta-lactam",
-      "C": "Nuramidase",
-      "D": "Peptidoglycan"
-    },
-    "answer": "C"
-  },
-  "page_69": {
-    "question": "Upon wall removal in an isotonic environment, what shape do rod-shaped bacteria become?",
-    "options": {
-      "A": "They quickly round up (become spheres).",
-      "B": "They stay rod-shaped.",
-      "C": "They become spiral-shaped.",
-      "D": "They lyse immediately."
-    },
-    "answer": "A"
-  },
-  "page_69_2": {
-    "question": "What are these round, wall-less cells called in Gram-positive bacteria?",
-    "options": {
-      "A": "Spheroplasts",
-      "B": "Protoplasts",
-      "C": "Mycoplasma",
-      "D": "L-forms"
-    },
-    "answer": "B"
-  },
-  "page_69_3": {
-    "question": "What are these round, wall-less cells called in Gram-negative bacteria?",
-    "options": {
-      "A": "Spheroplasts",
-      "B": "Protoplasts",
-      "C": "Mycoplasma",
-      "D": "L-forms"
-    },
-    "answer": "A"
-  },
-  "page_69_4": {
-    "question": "What happens to protoplasts or spheroplasts when placed in a hypotonic environment (e.g., water)?",
-    "options": {
-      "A": "They shrink.",
-      "B": "They swell rapidly and ultimately burst (plasmolysis).",
-      "C": "They are unaffected.",
-      "D": "They form a new cell wall."
-    },
-    "answer": "B"
-  },
-  "page_69_5": {
-    "question": "What happens to bacterial cells in a Hypertonic environment?",
-    "options": {
-      "A": "They swell and burst.",
-      "B": "Water diffuses out and the cells eventually shrink.",
-      "C": "They are unaffected.",
-      "D": "Water diffuses in, but the cell wall protects them."
-    },
-    "answer": "B"
-  },
-  "page_70": {
-    "question": "What is the basic structure of the Bacterial Cytoplasmic Membrane?",
-    "options": {
-      "A": "A single layer of phospholipids.",
-      "B": "A Peptidoglycan layer.",
-      "C": "A Phospholipid Bilayer impregnated by Proteins.",
-      "D": "A layer of Teichoic acids."
-    },
-    "answer": "C"
-  },
-  "page_70_2": {
-    "question": "What property does the spatial orientation of the phospholipid bilayer confer to the membrane?",
-    "options": {
-      "A": "An overall hydrophobic surface.",
-      "B": "An outer and inner hydrophilic surface, and a continuous hydrophobic layer in between.",
-      "C": "An overall hydrophilic surface.",
-      "D": "A completely permeable barrier."
-    },
-    "answer": "B"
-  },
-  "page_70_3": {
-    "question": "How is the entry and exit of most molecules to and from the cytoplasm achieved?",
-    "options": {
-      "A": "They pass directly through the phospholipid bilayer.",
-      "B": "Through the proteins that span the membrane.",
-      "C": "Through the cell wall.",
-      "D": "Through the porins in the outer membrane."
-    },
-    "answer": "B"
-  },
-  "page_71": {
-    "question": "What is the 'prime function' of the cell membrane?",
-    "options": {
-      "A": "Respiration and energy production.",
-      "B": "Cell Wall Synthesis.",
-      "C": "Selective Permeability: mediating the transport of certain molecules across the membrane.",
-      "D": "Enzyme and Toxin Secretion."
-    },
-    "answer": "C"
-  },
-  "page_71_2": {
-    "question": "Transport of molecules by membrane proteins that is energy-dependent is called...",
-    "options": {
-      "A": "Active transport",
-      "B": "Facilitated diffusion",
-      "C": "Passive diffusion",
-      "D": "Osmosis"
-    },
-    "answer": "A"
-  },
-  "page_71_3": {
-    "question": "Transport of molecules by membrane proteins that is energy-independent is called...",
-    "options": {
-      "A": "Active transport",
-      "B": "Facilitated diffusion",
-      "C": "Passive diffusion",
-      "D": "Osmosis"
-    },
-    "answer": "B"
-  },
-  "page_71_4": {
-    "question": "How do certain molecules, e.g. water, pass the membrane without the aid of proteins?",
-    "options": {
-      "A": "By active transport",
-      "B": "By facilitated diffusion",
-      "C": "By passive diffusion",
-      "D": "They cannot pass without proteins."
-    },
-    "answer": "C"
-  },
-  "page_72": {
-    "question": "Where are the respiratory chain components located in a bacterial cell?",
-    "options": {
-      "A": "In the cell membrane.",
-      "B": "In the mitochondria.",
-      "C": "In the cytoplasm.",
-      "D": "In the cell wall."
-    },
-    "answer": "A"
-  },
-  "page_72_2": {
-    "question": "Bacterial cytoplasmic membranes are equivalent to what structure in eukaryotes in terms of respiration?",
-    "options": {
-      "A": "The nucleus",
-      "B": "The endoplasmic reticulum",
-      "C": "The Golgi apparatus",
-      "D": "Mitochondrial membranes"
-    },
-    "answer": "D"
-  },
-  "page_72_3": {
-    "question": "Where are most precursor units required for the synthesis of the cell wall synthesized?",
-    "options": {
-      "A": "In the cytoplasm.",
-      "B": "At the inner surface or inside the membrane.",
-      "C": "In the periplasmic space.",
-      "D": "Outside the cell."
-    },
-    "answer": "B"
-  },
-  "page_73": {
-    "question": "How does the cell membrane participate in cell division?",
-    "options": {
-      "A": "It is required for septum formation and participates in DNA replication and segregation.",
-      "B": "It dissolves during cell division.",
-      "C": "It only helps with DNA replication.",
-      "D": "It only forms the septum."
-    },
-    "answer": "A"
-  },
-  "page_73_2": {
-    "question": "What are 'signal sequences' used for?",
-    "options": {
-      "A": "To help larger protein molecules (enzymes, toxins) cross from the interior to the exterior of the cell.",
-      "B": "To signal the start of DNA replication.",
-      "C": "To signal the start of cell division.",
-      "D": "To help water cross the membrane."
-    },
-    "answer": "A"
-  },
-  "page_74": {
-    "question": "What is 'compartmentalization' essential for?",
-    "options": {
-      "A": "Allowing all substances to mix freely.",
-      "B": "Enabling reactions to take place that would otherwise be impossible.",
-      "C": "Only for eukaryotic cells.",
-      "D": "Preventing any materials from entering or leaving the cell."
-    },
-    "answer": "B"
-  },
-  "page_74_2": {
-    "question": "Which of the following is NOT one of the five main methods by which substances can move across a cell membrane?",
-    "options": {
-      "A": "Simple Diffusion",
-      "B": "Osmosis",
-      "C": "Active Transport",
-      "D": "Septum Formation"
-    },
-    "answer": "D"
-  },
-  "page_74_3": {
-    "question": "What is the fifth method listed for substances to move across a cell membrane?",
-    "options": {
-      "A": "Facilitated Diffusion",
-      "B": "Vesicles",
-      "C": "Signal Sequences",
-      "D": "Passive Diffusion"
-    },
-    "answer": "B"
-  },
-  "page_75": {
-    "question": "What is 'Simple Diffusion' (also called lipid diffusion)?",
-    "options": {
-      "A": "The transport of substances by a protein molecule.",
-      "B": "The pumping of substances using ATP.",
-      "C": "The diffusion of substances directly through the lipid bi-layer part of the membrane.",
-      "D": "The movement of water across a membrane."
-    },
-    "answer": "C"
-  },
-  "page_75_2": {
-    "question": "What types of substances can move by simple diffusion?",
-    "options": {
-      "A": "Lipid-soluble molecules (e.g., steroids) or very small molecules (e.g., H2O, O2, CO2).",
-      "B": "Any charged ion.",
-      "C": "Large proteins and sugars.",
-      "D": "Only water."
-    },
-    "answer": "A"
-  },
-  "page_75_3": {
-    "question": "Is energy involved in simple diffusion?",
-    "options": {
-      "A": "Yes, it is an active process.",
-      "B": "No, it is a passive diffusion process.",
-      "C": "Only when moving large molecules.",
-      "D": "Only when moving water."
-    },
-    "answer": "B"
-  },
-  "page_75_4": {
-    "question": "In simple diffusion, substances can only move in which direction?",
-    "options": {
-      "A": "Down their concentration gradient.",
-      "B": "Up their concentration gradient.",
-      "C": "In any direction, regardless of concentration.",
-      "D": "Into the cell only."
-    },
-    "answer": "A"
-  },
-  "page_77": {
-    "question": "What is 'Facilitated Diffusion'?",
-    "options": {
-      "A": "The transport of substances across a membrane by a trans-membrane protein molecule.",
-      "B": "The diffusion of lipids directly through the membrane.",
-      "C": "The pumping of substances using ATP.",
-      "D": "The movement of water across a membrane."
-    },
-    "answer": "A"
-  },
-  "page_77_2": {
-    "question": "Is energy involved in facilitated diffusion?",
-    "options": {
-      "A": "Yes, it is an active process.",
-      "B": "No, it is a passive diffusion process.",
-      "C": "Only for large molecules.",
-      "D": "Only for ions."
-    },
-    "answer": "B"
-  },
-  "page_77_3": {
-    "question": "In facilitated diffusion, substances can only move in which direction?",
-    "options": {
-      "A": "Down their concentration gradient.",
-      "B": "Up their concentration gradient.",
-      "C": "In any direction.",
-      "D": "Out of the cell only."
-    },
-    "answer": "A"
-  },
-  "page_77_4": {
-    "question": "What are the two kinds of transport proteins involved in facilitated diffusion?",
-    "options": {
-      "A": "Channel Proteins and Carrier Proteins",
-      "B": "Simple Proteins and Complex Proteins",
-      "C": "Pumps and Pores",
-      "D": "Lipid Proteins and Water Proteins"
-    },
-    "answer": "A"
-  },
-  "page_78": {
-    "question": "What do 'Channel Proteins' do?",
-    "options": {
-      "A": "They form a water-filled pore or channel to allow charged substances (ions) to diffuse.",
-      "B": "They have a binding site and flip between two states.",
-      "C": "They use ATP to pump molecules.",
-      "D": "They diffuse directly through the lipid bilayer."
-    },
-    "answer": "A"
-  },
-  "page_78_2": {
-    "question": "What do 'Carrier Proteins' do?",
-    "options": {
-      "A": "They form a water-filled pore.",
-      "B": "They have a binding site for a specific solute and flip between two states.",
-      "C": "They use ATP to pump molecules.",
-      "D": "They are only used for simple diffusion."
-    },
-    "answer": "B"
-  },
-  "page_78_3": {
-    "question": "Why does the rate of facilitated diffusion have a maximum rate (curved relationship), while simple (lipid) diffusion does not (linear relationship)?",
-    "options": {
-      "A": "Because facilitated diffusion uses energy.",
-      "B": "Because the rate of facilitated diffusion is limited by the number of transport proteins.",
-      "C": "Because simple diffusion is faster.",
-      "D": "Because facilitated diffusion can move against the gradient."
-    },
-    "answer": "B"
-  },
-  "page_80": {
-    "question": "What is 'Active Transport'?",
-    "options": {
-      "A": "The pumping of substances across a membrane by a trans-membrane protein pump molecule.",
-      "B": "The diffusion of substances down their concentration gradient.",
-      "C": "The movement of substances through a channel protein without energy.",
-      "D": "The diffusion of lipids directly through the membrane."
-    },
-    "answer": "A"
-  },
-  "page_80_2": {
-    "question": "What enzyme activity do protein pumps also have?",
-    "options": {
-      "A": "They are ATPase enzymes, splitting ATP into ADP + Pi for energy.",
-      "B": "They are lysozymes, breaking down cell walls.",
-      "C": "They are polymerases, building DNA.",
-      "D": "They have no enzyme activity."
-    },
-    "answer": "A"
-  },
-  "page_80_3": {
-    "question": "What is the *only* transport mechanism that can transport substances *up* (against) their concentration gradient?",
-    "options": {
-      "A": "Simple Diffusion",
-      "B": "Facilitated Diffusion",
-      "C": "Active Transport (or Pumping)",
-      "D": "Osmosis"
-    },
-    "answer": "C"
-  },
-  "page_82": {
-    "question": "What is the Outer Membrane (OM) of a Gram-negative bacterium similar to?",
-    "options": {
-      "A": "The peptidoglycan cell wall.",
-      "B": "The cytoplasmic (inner) membrane (i.e., it is a phospholipid bilayer).",
-      "C": "The capsule.",
-      "D": "The teichoic acids of a Gram-positive cell."
-    },
-    "answer": "B"
-  },
-  "page_82_2": {
-    "question": "What are the proteins in the Outer Membrane called?",
-    "options": {
-      "A": "Porins",
-      "B": "Carrier proteins",
-      "C": "Channel proteins",
-      "D": "ATPases"
-    },
-    "answer": "A"
-  },
-  "page_82_3": {
-    "question": "What is the function of porins?",
-    "options": {
-      "A": "To act as pores that allow the passage of certain molecular size.",
-      "B": "To pump molecules against their gradient.",
-      "C": "To bind to specific solutes and flip.",
-      "D": "To perform respiration."
-    },
-    "answer": "A"
-  },
-  "page_83": {
-    "question": "According to Figure 16 (A), a Gram-positive bacterium has a thick peptidoglycan layer that contains what?",
-    "options": {
-      "A": "Lipopolysaccharide and porin proteins.",
-      "B": "Teichoic and lipoteichoic acids.",
-      "C": "A periplasmic space and an outer membrane.",
-      "D": "Only peptidoglycan."
-    },
-    "answer": "B"
-  },
-  "page_83_2": {
-    "question": "According to Figure 16 (B), a Gram-negative bacterium has a thin peptidoglycan layer and what other structure?",
-    "options": {
-      "A": "An outer membrane that contains lipopolysaccharide, phospholipids, and proteins.",
-      "B": "A thick layer of teichoic acids.",
-      "C": "Only a cytoplasmic membrane.",
-      "D": "A layer of mycolic acid."
-    },
-    "answer": "A"
-  },
-  "page_83_3": {
-    "question": "Where is the periplasmic space located in a Gram-negative bacterium?",
-    "options": {
-      "A": "Inside the cytoplasm.",
-      "B": "Between the cytoplasmic and outer membranes.",
-      "C": "Within the outer membrane.",
-      "D": "Outside the entire cell."
-    },
-    "answer": "B"
-  },
-  "page_83_4": {
-    "question": "What attaches the outer membrane to the peptidoglycan in a Gram-negative bacterium?",
-    "options": {
-      "A": "Lipoteichoic acid",
-      "B": "Lipoprotein links",
-      "C": "Carrier proteins",
-      "D": "Porin proteins"
-    },
-    "answer": "B"
-  },
-  "page_84": {
-    "question": "In the summary diagram, what structure is present in the GRAM NEGATIVE cell envelope but ABSENT in the GRAM POSITIVE cell envelope?",
-    "options": {
-      "A": "Peptidoglycan layer",
-      "B": "Cytoplasmic membrane",
-      "C": "Outer membrane",
-      "D": "Ribosome"
-    },
-    "answer": "C"
-  },
-  "page_84_2": {
-    "question": "In the summary diagram, what structure is present in the GRAM POSITIVE cell envelope but ABSENT in the GRAM NEGATIVE cell envelope?",
-    "options": {
-      "A": "Surface proteins",
-      "B": "Peptidoglycan layer",
-      "C": "The text does not explicitly show one.",
-      "D": "Periplasmic space"
-    },
-    "answer": "C"
-  },
-  "page_84_3": {
-    "question": "In the GRAM NEGATIVE diagram, what is the 'Inclusion body'?",
-    "options": {
-      "A": "The genetic material.",
-      "B": "A structure for motility.",
-      "C": "A ribosome.",
-      "D": "A storage granule within the cytoplasm."
-    },
-    "answer": "D"
-  },
-  "page_84_4": {
-    "question": "What is the 'Mesosome' shown in the GRAM POSITIVE diagram?",
-    "options": {
-      "A": "An invagination of the cytoplasmic membrane.",
-      "B": "The genetic material.",
-      "C": "A storage granule.",
-      "D": "The outer membrane."
-    },
-    "answer": "A"
-  },
-  "page_85": {
-    "question": "The detailed diagram shows the 'Gram negative cell envelope' has a 'Thin cell wall' and an 'Outer membrane'. What components are shown in this outer membrane?",
-    "options": {
-      "A": "Teichoic acids and Lipoteichoic acids",
-      "B": "Porin protein, LPS, Phospholipid, and Protein",
-      "C": "Only Peptidoglycan",
-      "D": "Only Protein and Phospholipid"
-    },
-    "answer": "B"
-  },
-  "page_85_2": {
-    "question": "The detailed diagram shows the 'Gram positive cell envelope' has a 'Thick cell wall'. What components are shown embedded in this thick wall?",
-    "options": {
-      "A": "Teichoic acids and Lipoteichoic acids",
-      "B": "Porin protein and LPS",
-      "C": "Periplasmic space",
-      "D": "Outer membrane"
-    },
-    "answer": "A"
-  },
-  "page_85_3": {
-    "question": "What is the 'Nucleoid'?",
-    "options": {
-      "A": "The region in the cytoplasm containing the bacterial chromosome.",
-      "B": "A small plasmid.",
-      "C": "A storage granule.",
-      "D": "An invagination of the cell membrane."
-    },
-    "answer": "A"
-  },
-  "page_85_4": {
-    "question": "What are 'Pili' shown as?",
-    "options": {
-      "A": "Long, whip-like tails for motility.",
-      "B": "Short, hair-like appendages.",
-      "C": "The outer membrane.",
-      "D": "Storage granules."
-    },
-    "answer": "B"
-  },
-  "page_87": {
-    "question": "The electromicrographs on this page show cell division. What does 'CW' stand for?",
-    "options": {
-      "A": "Cell Wall",
-      "B": "Cytoplasmic Water",
-      "C": "Chromosome",
-      "D": "Capsule"
-    },
-    "answer": "A"
-  },
-  "page_87_2": {
-    "question": "What does 'CM' stand for?",
-    "options": {
-      "A": "Cell Mass",
-      "B": "Cytoplasmic Membrane",
-      "C": "Chromosome",
-      "D": "Capsule"
-    },
-    "answer": "B"
-  },
-  "page_87_3": {
-    "question": "What does 'OM' stand for in the Gram(-) image?",
-    "options": {
-      "A": "Outer Membrane",
-      "B": "Organic Material",
-      "C": "Organelle",
-      "D": "Osmotic Membrane"
-    },
-    "answer": "A"
-  },
-  "page_87_4": {
-    "question": "What does 'S' stand for in the Gram(+) image?",
-    "options": {
-      "A": "Spore",
-      "B": "Septum",
-      "C": "Surface",
-      "D": "Sphere"
-    },
-    "answer": "B"
-  },
-  "page_87_5": {
-    "question": "What does 'N' stand for in the images?",
-    "options": {
-      "A": "Nucleus",
-      "B": "Nucleoid",
-      "C": "Nitrogen",
-      "D": "Nutrient"
-    },
-    "answer": "B"
-  },
-  "page_88": {
-    "question": "What is the 'Glycocalyx'?",
-    "options": {
-      "A": "A loose layer of a muco-polysaccharide substance that surrounds the outer envelope.",
-      "B": "A rigid, well-defined layer that protects from phagocytosis.",
-      "C": "The bacterial cell wall.",
-      "D": "A structure for motility."
-    },
-    "answer": "A"
-  },
-  "page_88_2": {
-    "question": "What is another name for the Glycocalyx?",
-    "options": {
-      "A": "Slime",
-      "B": "Capsule",
-      "C": "Cell wall",
-      "D": "Pili"
-    },
-    "answer": "A"
-  },
-  "page_88_3": {
-    "question": "What texture do colonies of bacteria with a glycocalyx, like *Leuconostoc mesenteroides*, often exhibit?",
-    "options": {
-      "A": "Dry and granular",
-      "B": "Highly mucoid",
-      "C": "Hard and solid",
-      "D": "Invisible"
-    },
-    "answer": "B"
-  },
-  "page_88_4": {
-    "question": "What appears to be the function of the glycocalyx?",
-    "options": {
-      "A": "To help bacterial cells cling (adherence) strongly to surfaces.",
-      "B": "To protect the cell from osmotic lysis.",
-      "C": "To store food.",
-      "D": "To perform photosynthesis."
-    },
-    "answer": "A"
-  },
-  "page_88_5": {
-    "question": "Why are glycocalyxes of some bacteria considered 'virulence factors'?",
-    "options": {
-      "A": "Because they are toxic.",
-      "B": "Because a pathogen must establish a foothold (colonization) on the host to be pathogenic.",
-      "C": "Because they repel white blood cells.",
-      "D": "Because they store antibiotics."
-    },
-    "answer": "B"
-  },
-  "page_89": {
-    "question": "While most bacterial capsules are polysaccharide, what is the capsule of *Bacillus anthracis* made of?",
-    "options": {
-      "A": "A poly-glutamic acid capsule (a polymeric peptide).",
-      "B": "A muco-polysaccharide.",
-      "C": "Lipopolysaccharide.",
-      "D": "Teichoic acid."
-    },
-    "answer": "A"
-  },
-  "page_89_2": {
-    "question": "What is the main known function of the capsule of *Streptococcus pneumoniae*?",
-    "options": {
-      "A": "To help the bacterium adhere to surfaces.",
-      "B": "To protect the bacterium against phagocytosis by white blood cells.",
-      "C": "To store food for the bacterium.",
-      "D": "To allow the bacterium to move."
-    },
-    "answer": "B"
-  },
-  "page_89_3": {
-    "question": "How does the capsule of *Streptococcus pneumoniae* protect it from phagocytes?",
-    "options": {
-      "A": "It is toxic to the phagocyte.",
-      "B": "It is too thick for the phagocyte to digest.",
-      "C": "Its highly negative net charge helps repulse the negatively charged phagocyte.",
-      "D": "It camouflages the bacterium."
-    },
-    "answer": "C"
-  },
-  "page_89_4": {
-    "question": "What is another role some bacterial capsules play?",
-    "options": {
-      "A": "Helping the adherence of bacteria to surfaces through their mucoid characteristics.",
-      "B": "Storing genetic material.",
-      "C": "Sensing the environment.",
-      "D": "Causing osmotic lysis."
-    },
-    "answer": "A"
-  },
-  "page_90": {
-    "question": "What is the 'genome'?",
-    "options": {
-      "A": "A single gene.",
-      "B": "The total gene content of a cell.",
-      "C": "A plasmid.",
-      "D": "A ribosome."
-    },
-    "answer": "B"
-  },
-  "page_90_2": {
-    "question": "What are 'genes'?",
-    "options": {
-      "A": "Segments on the double stranded DNA that contain information for the synthesis of a single protein.",
-      "B": "The total gene content of a cell.",
-      "C": "Small circular DNA molecules.",
-      "D": "Storage granules."
-    },
-    "answer": "A"
-  },
-  "page_90_3": {
-    "question": "What does the genetic material (chromosome) of bacteria typically consist of?",
-    "options": {
-      "A": "A single, circular DNA molecule.",
-      "B": "Multiple, linear DNA molecules.",
-      "C": "A single, linear DNA molecule.",
-      "D": "Multiple, circular DNA molecules."
-    },
-    "answer": "A"
-  },
-  "page_90_4": {
-    "question": "The bacterial chromosome is 'haploid'. What does this mean?",
-    "options": {
-      "A": "It carries two copies of each gene.",
-      "B": "It carries one copy of each gene.",
-      "C": "It has no genes.",
-      "D": "It is made of RNA."
-    },
-    "answer": "B"
-  },
-  "page_90_5": {
-    "question": "What is the smallest known bacterial genome?",
-    "options": {
-      "A": "E. coli DNA",
-      "B": "The mycoplasmal DNA",
-      "C": "Yeast DNA",
-      "D": "Bacillus anthracis DNA"
-    },
-    "answer": "B"
-  },
-  "page_91": {
-    "question": "What are 'Plasmids'?",
-    "options": {
-      "A": "The main bacterial chromosome.",
-      "B": "Small (few hundred genes), circular DNA molecules that may be found in the cytoplasm.",
-      "C": "The ribosomes of the cell.",
-      "D": "Storage granules for DNA."
-    },
-    "answer": "B"
-  },
-  "page_91_2": {
-    "question": "How do plasmids replicate?",
-    "options": {
-      "A": "They are dependent on the main chromosome and replicate at the same time (synchronously).",
-      "B": "They replicate independent of the bacterial main chromosome (asynchronously).",
-      "C": "They do not replicate.",
-      "D": "They only replicate uni-directionally."
-    },
-    "answer": "B"
-  },
-  "page_91_3": {
-    "question": "What controls the replication rate of plasmids?",
-    "options": {
-      "A": "The host chromosome.",
-      "B": "The plasmid itself.",
-      "C": "The environment.",
-      "D": "Nothing, it is random."
-    },
-    "answer": "A"
-  },
-  "page_91_4": {
-    "question": "What are 'episomes'?",
-    "options": {
-      "A": "Plasmids that have been cured from the cell.",
-      "B": "Plasmids that replicate uni-directionally.",
-      "C": "Integrated plasmids (plasmids that integrate into the main chromosome).",
-      "D": "Large plasmids."
-    },
-    "answer": "C"
-  },
-  "page_92": {
-    "question": "What is the 'copy number' of a plasmid?",
-    "options": {
-      "A": "The number of copies of the same plasmid per cell.",
-      "B": "The number of different types of plasmids in a cell.",
-      "C": "The number of genes on a plasmid.",
-      "D": "The number of cells that contain the plasmid."
-    },
-    "answer": "A"
-  },
-  "page_92_2": {
-    "question": "What is 'plasmid curing'?",
-    "options": {
-      "A": "The process of a plasmid integrating into the chromosome.",
-      "B": "The process of a plasmid replicating.",
-      "C": "The process of removal of a plasmid from the cell, e.g., by acridine dyes.",
-      "D": "The process of a plasmid gaining new genes."
-    },
-    "answer": "C"
-  },
-  "page_92_3": {
-    "question": "What is the difference between small and large plasmids?",
-    "options": {
-      "A": "Small plasmids carry more genes than large plasmids.",
-      "B": "Large plasmids carry more genes than small plasmids.",
-      "C": "Small plasmids are episomes, large plasmids are not.",
-      "D": "Large plasmids are episomes, small plasmids are not."
-    },
-    "answer": "B"
-  },
-  "page_93": {
-    "question": "What is a 'conjugative plasmid'?",
-    "options": {
-      "A": "A plasmid that carries genes for antibiotic resistance.",
-      "B": "A plasmid that carries genes for the formation of a sex pilus and other gene-transfer proteins.",
-      "C": "A plasmid that cannot be transferred to another cell.",
-      "D": "A plasmid that has integrated into the chromosome."
-    },
-    "answer": "B"
-  },
-  "page_93_2": {
-    "question": "What process does the 'sex pilus' mediate?",
-    "options": {
-      "A": "Conjugation (transfer of genetic material) between two bacterial cells.",
-      "B": "Adherence of the bacterium to a surface.",
-      "C": "Motility of the bacterium.",
-      "D": "Plasmid curing."
-    },
-    "answer": "A"
-  },
-  "page_93_3": {
-    "question": "How are 'non-conjugative plasmids' (which do not code for sex pili) transferred?",
-    "options": {
-      "A": "They cannot be transferred.",
-      "B": "Their mobility is aided by other conjugative plasmids.",
-      "C": "They are transferred by flagella.",
-      "D": "They are transferred by simple diffusion."
-    },
-    "answer": "B"
-  },
-  "page_93_4": {
-    "question": "What happens when a bacterial cell gains a plasmid?",
-    "options": {
-      "A": "It acquires the ability to synthesize a new protein and hence a new property or trait.",
-      "B": "It immediately dies.",
-      "C": "It loses its main chromosome.",
-      "D": "It becomes an episome."
-    },
-    "answer": "A"
-  },
-  "page_94": {
-    "question": "Are plasmids essential for the survival of bacterial cells?",
-    "options": {
-      "A": "Yes, a cell cannot live without plasmids.",
-      "B": "No, plasmids are not essential for survival.",
-      "C": "Only large plasmids are essential.",
-      "D": "Only conjugative plasmids are essential."
-    },
-    "answer": "B"
-  },
-  "page_94_2": {
-    "question": "How can plasmids act as 'survival factors' for bacteria like *Pseudomonas*?",
-    "options": {
-      "A": "They carry information for the synthesis of degradative enzymes that can degrade unusual carbon/nitrogen compounds.",
-      "B": "They make the cell wall thicker.",
-      "C": "They help the cell move away from danger.",
-      "D": "They store essential nutrients."
-    },
-    "answer": "A"
-  },
-  "page_95": {
-    "question": "What is an 'R factor'?",
-    "options": {
-      "A": "A plasmid that codes for resistance of bacteria to antibiotics.",
-      "B": "A plasmid that codes for nitrogen fixation.",
-      "C": "A plasmid that codes for resistance to heavy metals.",
-      "D": "A plasmid that codes for bacterial toxins."
-    },
-    "answer": "A"
-  },
-  "page_95_2": {
-    "question": "R plasmids carry genes for transfer (RTF) and genes coding for what?",
-    "options": {
-      "A": "Nitrogen fixation",
-      "B": "Resistance to one or more antibiotics.",
-      "C": "Bacterial toxins.",
-      "D": "Degradative enzymes."
-    },
-    "answer": "B"
-  },
-  "page_95_3": {
-    "question": "Enzymes required for nitrogen fixation in the bacterium *Rhizobium* are coded for by what?",
-    "options": {
-      "A": "The main chromosome",
-      "B": "Plasmids",
-      "C": "Ribosomes",
-      "D": "R factors"
-    },
-    "answer": "B"
-  },
-  "page_95_4": {
-    "question": "Enterotoxins (toxins that affect the GIT) of enterotoxigenic strains of *E. coli* are coded for by what?",
-    "options": {
-      "A": "The main chromosome",
-      "B": "Plasmids",
-      "C": "The cell wall",
-      "D": "The capsule"
-    },
-    "answer": "B"
-  },
-  "page_96": {
-    "question": "What are 'bacteriocins'?",
-    "options": {
-      "A": "Antibiotics that kill all bacteria.",
-      "B": "Lethal proteins that cause lysis of other closely-related bacterial species.",
-      "C": "Enzymes that degrade hydrocarbons.",
-      "D": "Proteins that make up pili."
-    },
-    "answer": "B"
-  },
-  "page_96_2": {
-    "question": "What are 'Col factors'?",
-    "options": {
-      "A": "Plasmids that code for degradative enzymes in Pseudomonas.",
-      "B": "Plasmids that code for resistance to UV radiation.",
-      "C": "Conjugative plasmids that code for Colicins (bacteriocins of E. coli).",
-      "D": "Plasmids that code for enzymes to synthesize antibiotics."
-    },
-    "answer": "C"
-  },
-  "page_96_3": {
-    "question": "Many degradative enzymes produced by the genus *Pseudomonas* that degrade difficult substrates (like hydrocarbons in oil) are coded by what?",
-    "options": {
-      "A": "Plasmids",
-      "B": "The main chromosome",
-      "C": "The ribosomes",
-      "D": "The capsule"
-    },
-    "answer": "A"
-  },
-  "page_96_4": {
-    "question": "Enzymes required for the synthesis of several important antibiotics by *Streptomyces* species are coded for by what?",
-    "options": {
-      "A": "The main chromosome",
-      "B": "Plasmids",
-      "C": "The cell wall",
-      "D": "Bacteriocins"
-    },
-    "answer": "B"
-  },
-  "page_97": {
-    "question": "What is a bacterial 'flagellum'?",
-    "options": {
-      "A": "A whip-like hollow filament used for motility.",
-      "B": "A short, rigid tube used for adherence.",
-      "C": "A storage granule.",
-      "D": "The main chromosome."
-    },
-    "answer": "A"
-  },
-  "page_97_2": {
-    "question": "Chemically, what is the flagellum made of?",
-    "options": {
-      "A": "Repeated protein units known as 'flagellin'.",
-      "B": "Repeated protein units known as 'pilin'.",
-      "C": "Peptidoglycan.",
-      "D": "Lipopolysaccharide."
-    },
-    "answer": "A"
-  },
-  "page_97_3": {
-    "question": "Where is the flagellum anchored?",
-    "options": {
-      "A": "It floats freely in the cytoplasm.",
-      "B": "It is anchored in the cell envelope (cytoplasmic membrane, cell wall, and outer membrane in Gram-negatives).",
-      "C": "It is anchored to the nucleoid.",
-      "D": "It is anchored to the ribosomes."
-    },
-    "answer": "B"
-  },
-  "page_97_4": {
-    "question": "What structure anchors the flagellum to the cell envelope?",
-    "options": {
-      "A": "A special basal body having ring structures.",
-      "B": "A hook structure.",
-      "C": "The flagellum shaft.",
-      "D": "Pili."
-    },
-    "answer": "A"
-  },
-  "page_97_5": {
-    "question": "How does the flagellum get energy for movement?",
-    "options": {
-      "A": "It is a passive process and requires no energy.",
-      "B": "It is an energy-requiring process, obtained by hydrolysis of ATP.",
-      "C": "It gets energy from sunlight.",
-      "D": "It gets energy from the nucleus."
-    },
-    "answer": "B"
-  },
-  "page_98": {
-    "question": "What is 'tumbling motility'?",
-    "options": {
-      "A": "Moving in one direction, stopping and oscillating, then moving in another direction.",
-      "B": "Moving in a single, straight line.",
-      "C": "Moving in a perfect circle.",
-      "D": "Gliding slowly along a surface."
-    },
-    "answer": "A"
-  },
-  "page_98_2": {
-    "question": "Flagellated bacteria usually move across a gradient of what?",
-    "options": {
-      "A": "A chemo-attracting substance (a nutrient).",
-      "B": "Sunlight.",
-      "C": "Oxygen.",
-      "D": "Water."
-    },
-    "answer": "A"
-  },
-  "page_98_3": {
-    "question": "Why must motility be observed on young, actively dividing bacterial cultures?",
-    "options": {
-      "A": "Because aged cultures are too small to see.",
-      "B": "Because flagella are delicate and may disintegrate in aged cultures.",
-      "C": "Because young cultures have more ATP.",
-      "D": "Because aged cultures move too fast."
-    },
-    "answer": "B"
-  },
-  "page_99": {
-    "question": "According to the diagram, what are the three main parts of a flagellum?",
-    "options": {
-      "A": "Filament, Hook, and Basal body.",
-      "B": "Filament, Cap, and Hook.",
-      "C": "Basal body, Rings, and Shaft.",
-      "D": "Motor, Hook, and Filament."
-    },
-    "answer": "A"
-  },
-  "page_99_2": {
-    "question": "Which part of the flagellum is embedded in the cell membrane/envelope?",
-    "options": {
-      "A": "Filament",
-      "B": "Hook",
-      "C": "Basal body",
-      "D": "Filament cap"
-    },
-    "answer": "C"
-  },
-  "page_99_3": {
-    "question": "Which part is the long, whip-like structure that extends outwards?",
-    "options": {
-      "A": "Filament",
-      "B": "Hook",
-      "C": "Basal body",
-      "D": "Rings"
-    },
-    "answer": "A"
-  },
-  "page_99_4": {
-    "question": "What part connects the Filament to the Basal body?",
-    "options": {
-      "A": "Filament cap",
-      "B": "Hook",
-      "C": "Rings",
-      "D": "The membrane itself"
-    },
-    "answer": "B"
-  },
-  "page_100": {
-    "question": "What is unique about 'Gliding Bacteria'?",
-    "options": {
-      "A": "They are motile bacteria that do not have any flagella or other motility structures.",
-      "B": "They have the most flagella of any bacteria.",
-      "C": "They are not motile.",
-      "D": "They only move by tumbling."
-    },
-    "answer": "A"
-  },
-  "page_100_2": {
-    "question": "Is the mechanism for gliding motility clear?",
-    "options": {
-      "A": "Yes, it is fully understood.",
-      "B": "No, the mechanism is unclear.",
-      "C": "Yes, it is caused by flagella.",
-      "D": "Yes, it is caused by pili."
-    },
-    "answer": "B"
-  },
-  "page_100_3": {
-    "question": "What is one hypothesis to explain gliding motility?",
-    "options": {
-      "A": "Periodical secretion and re-absorption of hydrogen cations across cell membranes.",
-      "B": "The use of very small, invisible flagella.",
-      "C": "The use of pili to pull the cell.",
-      "D": "The cell simply floats on water currents."
-    },
-    "answer": "A"
-  },
-  "page_100_4": {
-    "question": "What is a second hypothesis to explain gliding motility?",
-    "options": {
-      "A": "The use of pili.",
-      "B": "Tumbling motility.",
-      "C": "Secretion of a gel material that creates mechanical movement when it contracts and swells.",
-      "D": "Repulsion from the cell's own negative charge."
-    },
-    "answer": "C"
-  },
-  "page_101": {
-    "question": "What is another name for Pili?",
-    "options": {
-      "A": "Fimbriae",
-      "B": "Flagella",
-      "C": "Cilia",
-      "D": "Endospores"
-    },
-    "answer": "A"
-  },
-  "page_101_2": {
-    "question": "Pili are made of repeating units of a protein called...",
-    "options": {
-      "A": "Flagellin",
-      "B": "Pilin",
-      "C": "Peptidoglycan",
-      "D": "Actin"
-    },
-    "answer": "B"
-  },
-  "page_101_3": {
-    "question": "What is the function of the short type of pili?",
-    "options": {
-      "A": "It serves as an adherence mechanism to surfaces.",
-      "B": "It is used for sexual conjugation.",
-      "C": "It is used for motility.",
-      "D": "It stores genetic material."
-    },
-    "answer": "A"
-  },
-  "page_101_4": {
-    "question": "The second, long, single hollow tube type of pilus is used for what process?",
-    "options": {
-      "A": "Adherence to surfaces",
-      "B": "Sexual conjugation (transfer of genetic material)",
-      "C": "Motility",
-      "D": "Protection from phagocytosis"
-    },
-    "answer": "B"
-  },
-  "page_103": {
-    "question": "What are 'food storage granules' (inclusions)?",
-    "options": {
-      "A": "Insoluble, polymeric granules of essential nutrient molecules.",
-      "B": "The main chromosome of the bacterium.",
-      "C": "Motility structures.",
-      "D": "Plasmids."
-    },
-    "answer": "A"
-  },
-  "page_103_2": {
-    "question": "Which of the following is listed as a frequently stored food granule in bacteria?",
-    "options": {
-      "A": "Volutin (Poly-hydroxy butyrate)",
-      "B": "Pilin",
-      "C": "Flagellin",
-      "D": "Mycolic acid"
-    },
-    "answer": "A"
-  },
-  "page_103_3": {
-    "question": "Which storage material is widely distributed and found *only* in bacteria?",
-    "options": {
-      "A": "Glycogen",
-      "B": "Starch",
-      "C": "Poly-hydroxy butyrate",
-      "D": "Cellulose"
-    },
-    "answer": "C"
-  },
-  "page_103_4": {
-    "question": "Which bacterium is given as an example that stores coarse volutin granules in excess?",
-    "options": {
-      "A": "Escherichia coli",
-      "B": "Corynebacterium diphtheriae",
-      "C": "Staphylococcus aureus",
-      "D": "Bacillus anthracis"
-    },
-    "answer": "B"
-  },
-  "page_104": {
-    "question": "Under what conditions do bacterial endospores appear?",
-    "options": {
-      "A": "Under favorable growth conditions.",
-      "B": "Under unfavorable growth conditions, especially nutrient depletion.",
-      "C": "During sexual conjugation.",
-      "D": "When the cell is actively dividing."
-    },
-    "answer": "B"
-  },
-  "page_104_2": {
-    "question": "What substance, not found in vegetative cells, do endospores contain 5-15% of?",
-    "options": {
-      "A": "Mycolic acid",
-      "B": "Peptidoglycan",
-      "C": "Dipicolinic acid",
-      "D": "Pilin"
-    },
-    "answer": "C"
-  },
-  "page_104_3": {
-    "question": "Dipicolinic acid is a calcium chelator and is thought to play a role in what?",
-    "options": {
-      "A": "Conferring heat resistance to endospores.",
-      "B": "Allowing the spore to move.",
-      "C": "Storing genetic material.",
-      "D": "Aiding in cell division."
-    },
-    "answer": "A"
-  },
-  "page_104_4": {
-    "question": "Which of the following is NOT a structural feature of the bacterial endospore?",
-    "options": {
-      "A": "A central core cell.",
-      "B": "A peptidoglycan cortex.",
-      "C": "An outer thick spore coat.",
-      "D": "A flagellum for motility."
-    },
-    "answer": "D"
-  },
-  "page_104_5": {
-    "question": "Why are endospores metabolically inert?",
-    "options": {
-      "A": "Because they are metabolically inert.",
-      "B": "Because they are quite dehydrated (contain only about 15% water).",
-      "C": "Because they contain dipicolinic acid.",
-      "D": "Because they have a thick spore coat."
-    },
-    "answer": "B"
-  },
-  "page_105": {
-    "question": "Endospores are the most resistant life forms detected and are resistant to...",
-    "options": {
-      "A": "Dryness, heat, chemical agents and destructive radiation.",
-      "B": "Only dryness and heat.",
-      "C": "Only chemical agents.",
-      "D": "Only radiation."
-    },
-    "answer": "A"
-  },
-  "page_105_2": {
-    "question": "Most spore-forming bacteria are Gram positive bacilli, such as which genus?",
-    "options": {
-      "A": "Staphylococcus",
-      "B": "Streptococcus",
-      "C": "Escherichia",
-      "D": "Bacillus and Clostridium"
-    },
-    "answer": "D"
-  },
-  "page_105_3": {
-    "question": "What is the main function of bacterial endospores (unlike fungal spores)?",
-    "options": {
-      "A": "Reproduction",
-      "B": "Protection against dryness and other harsh conditions (survival).",
-      "C": "Motility",
-      "D": "Adherence"
-    },
-    "answer": "B"
-  },
-  "page_105_4": {
-    "question": "What happens to endospores when growth conditions become favorable once more?",
-    "options": {
-      "A": "They die.",
-      "B": "They form a new, stronger spore.",
-      "C": "They germinate into the normal vegetative form of the cell.",
-      "D": "They begin conjugation."
-    },
-    "answer": "C"
-  },
-  "page_109_110": {
-    "question": "Which list contains the main chemical elements necessary for cell growth?",
-    "options": {
-      "A": "Carbon, Nitrogen, Hydrogen, Oxygen, Sulfur and Phosphorus.",
-      "B": "Iron, Magnesium, Calcium, and Zinc.",
-      "C": "Helium, Argon, and Neon.",
-      "D": "DNA, RNA, and Proteins."
-    },
-    "answer": "A"
-  },
-  "page_111": {
-    "question": "Microorganisms that use organic compounds as their major carbon source are called...",
-    "options": {
-      "A": "Autotrophs",
-      "B": "Heterotrophs",
-      "C": "Phototrophs",
-      "D": "Chemotrophs"
-    },
-    "answer": "B"
-  },
-  "page_111_2": {
-    "question": "Microorganisms that use CO2 as their major or even sole source of carbon are called...",
-    "options": {
-      "A": "Autotrophs",
-      "B": "Heterotrophs",
-      "C": "Phototrophs",
-      "D": "Chemotrophs"
-    },
-    "answer": "A"
-  },
-  "page_112": {
-    "question": "Nitrogen is an essential part of which biological molecules?",
-    "options": {
-      "A": "Lipids",
-      "B": "Carbohydrates",
-      "C": "Amino acids (that form proteins)",
-      "D": "Water"
-    },
-    "answer": "C"
-  },
-  "page_112_2": {
-    "question": "What is the process called when some bacteria use atmospheric (gaseous) nitrogen for cell synthesis?",
-    "options": {
-      "A": "Denitrification",
-      "B": "Nitrification",
-      "C": "Nitrogen fixation",
-      "D": "Ammonification"
-    },
-    "answer": "C"
-  },
-  "page_113": {
-    "question": "Sulfur is needed for the biosynthesis of which amino acids?",
-    "options": {
-      "A": "Alanine, Glycine, and Valine",
-      "B": "Cysteine, cystine and methionine",
-      "C": "Leucine and Isoleucine",
-      "D": "Only Proline"
-    },
-    "answer": "B"
-  },
-  "page_113_2": {
-    "question": "Phosphorus is essential for the synthesis of which two critical molecules?",
-    "options": {
-      "A": "Nucleic acids and ATP",
-      "B": "Amino acids and proteins",
-      "C": "Carbohydrates and lipids",
-      "D": "Vitamins and minerals"
-    },
-    "answer": "A"
-  },
-  "page_115": {
-    "question": "Organisms that use chemical compounds for energy production are called...",
-    "options": {
-      "A": "Phototrophs",
-      "B": "Chemotrophs",
-      "C": "Autotrophs",
-      "D": "Heterotrophs"
-    },
-    "answer": "B"
-  },
-  "page_115_2": {
-    "question": "Organisms that primarily depend on radiant energy (light) are called...",
-    "options": {
-      "A": "Phototrophs",
-      "B": "Chemotrophs",
-      "C": "Autotrophs",
-      "D": "Heterotrophs"
-    },
-    "answer": "A"
-  },
-  "page_115_3": {
-    "question": "What is a 'Chemoautotroph'?",
-    "options": {
-      "A": "Uses light for energy and CO2 for carbon.",
-      "B": "Uses inorganic substances for energy and CO2 for carbon.",
-      "C": "Uses organic substances for energy and organic compounds for carbon.",
-      "D": "Uses light for energy and organic compounds for carbon."
-    },
-    "answer": "B"
-  },
-  "page_116": {
-    "question": "What is a 'Chemoheterotroph'?",
-    "options": {
-      "A": "Uses light for energy and CO2 for carbon.",
-      "B": "Uses inorganic substances for energy and CO2 for carbon.",
-      "C": "Uses organic substances for energy and organic compounds for carbon.",
-      "D": "Uses light for energy and organic compounds for carbon."
-    },
-    "answer": "C"
-  },
-  "page_116_2": {
-    "question": "Most bacteria, fungi, and protozoa belong to which nutritional class?",
-    "options": {
-      "A": "Chemoautotrophs",
-      "B": "Chemoheterotrophos",
-      "C": "Photoautotrophs",
-      "D": "Photoheterotrophs"
-    },
-    "answer": "B"
-  },
-  "page_116_3": {
-    "question": "What is a 'Photoautotroph'?",
-    "options": {
-      "A": "Uses light for energy and CO2 for carbon.",
-      "B": "Uses inorganic substances for energy and CO2 for carbon.",
-      "C": "Uses organic substances for energy and organic compounds for carbon.",
-      "D": "Uses light for energy and organic compounds for carbon."
-    },
-    "answer": "A"
-  },
-  "page_116_4": {
-    "question": "Algae, cyanobacteria, purple sulfur and green sulfur bacteria belong to which nutritional class?",
-    "options": {
-      "A": "Chemoautotrophs",
-      "B": "Chemoheterotrophos",
-      "C": "Photoautotrophs",
-      "D": "Photoheterotrophs"
-    },
-    "answer": "C"
-  },
-  "page_116_5": {
-    "question": "What is a 'Photoheterotroph'?",
-    "options": {
-      "A": "Uses light for energy and CO2 for carbon.",
-      "B": "Uses inorganic substances for energy and CO2 for carbon.",
-      "C": "Uses organic substances for energy and organic compounds for carbon.",
-      "D": "Uses light for energy and organic compounds for carbon."
-    },
-    "answer": "D"
-  },
-  "page_117": {
-    "question": "Which of the following is NOT one of the four main physical environmental conditions that influence microbes?",
-    "options": {
-      "A": "Temperature",
-      "B": "pH",
-      "C": "Gaseous atmosphere",
-      "D": "Salinity"
-    },
-    "answer": "D"
-  },
-  "page_117_2": {
-    "question": "Microorganisms that grow best at temperatures between 15-20°C are called...",
-    "options": {
-      "A": "Psychrophils",
-      "B": "Mesophils",
-      "C": "Thermophils",
-      "D": "Neutralophils"
-    },
-    "answer": "A"
-  },
-  "page_117_3": {
-    "question": "Microorganisms that grow best at temperatures between 25-40°C are called...",
-    "options": {
-      "A": "Psychrophils",
-      "B": "Mesophils",
-      "C": "Thermophils",
-      "D": "Acidophils"
-    },
-    "answer": "B"
-  },
-  "page_117_4": {
-    "question": "Microorganisms that grow best at temperatures between 40-85°C are called...",
-    "options": {
-      "A": "Psychrophils",
-      "B": "Mesophils",
-      "C": "Thermophils",
-      "D": "Halophils"
-    },
-    "answer": "C"
-  },
-  "page_117_5": {
-    "question": "Organisms like *Pyrococcus* species are notable for growing at temperatures...",
-    "options": {
-      "A": "Below freezing",
-      "B": "At human body temperature",
-      "C": "Above 100°C",
-      "D": "Only at neutral pH"
-    },
-    "answer": "C"
-  },
-  "page_118": {
-    "question": "Most bacteria grow best at a pH around neutrality and are called...",
-    "options": {
-      "A": "Neutraloplills",
-      "B": "Acidophils",
-      "C": "Alkaliphils",
-      "D": "Mesophils"
-    },
-    "answer": "A"
-  },
-  "page_118_2": {
-    "question": "What is the optimum pH for the growth of most molds and yeasts?",
-    "options": {
-      "A": "Lower than that of bacteria (pH 5-6)",
-      "B": "Higher than that of bacteria (pH 8-10)",
-      "C": "The same as bacteria (pH 7)",
-      "D": "They can grow at any pH."
-    },
-    "answer": "A"
-  },
-  "page_118_3": {
-    "question": "What are the two principal gases that affect the growth of microorganisms?",
-    "options": {
-      "A": "Carbon dioxide and oxygen",
-      "B": "Nitrogen and hydrogen",
-      "C": "Methane and sulfur dioxide",
-      "D": "Helium and argon"
-    },
-    "answer": "A"
-  },
-  "page_119": {
-    "question": "Microorganisms that normally require O2 for growth (e.g., in 21% O2) are called...",
-    "options": {
-      "A": "Aerobic microorganisms",
-      "B": "Facultative microorganisms",
-      "C": "Anaerobic microorganisms",
-      "D": "Microaerophils"
-    },
-    "answer": "A"
-  },
-  "page_119_2": {
-    "question": "Microorganisms that can grow in an air atmosphere but can also grow anaerobically are called...",
-    "options": {
-      "A": "Aerobic microorganisms",
-      "B": "Facultative microorganisms",
-      "C": "Anaerobic microorganisms",
-      "D": "Microaerophils"
-    },
-    "answer": "B"
-  },
-  "page_119_3": {
-    "question": "Do facultative microorganisms *require* O2 for growth?",
-    "options": {
-      "A": "Yes, it is essential.",
-      "B": "No, they do not require O2, although they can use it for energy.",
-      "C": "Yes, but only in low concentrations.",
-      "D": "No, O2 is toxic to them."
-    },
-    "answer": "B"
-  },
-  "page_120": {
-    "question": "Microorganisms which may be poisoned by O2 and cannot grow in an air atmosphere are called...",
-    "options": {
-      "A": "Aerobic microorganisms",
-      "B": "Facultative microorganisms",
-      "C": "Anaerobic microorganisms",
-      "D": "Microaerophils"
-    },
-    "answer": "C"
-  },
-  "page_120_2": {
-    "question": "What are 'Strict anaerobes'?",
-    "options": {
-      "A": "Microorganisms that prefer low O2.",
-      "B": "Microorganisms that tolerate O2.",
-      "C": "Microorganisms that are killed by brief exposure to O2.",
-      "D": "Microorganisms that require O2."
-    },
-    "answer": "C"
-  },
-  "page_120_3": {
-    "question": "What causes the toxicity of O2 for strict anaerobes?",
-    "options": {
-      "A": "Toxic molecules produced during O2 reactions, like superoxide radicals and hydrogen peroxide.",
-      "B": "The O2 gas itself physically damaging the cell wall.",
-      "C": "O2 preventing the cell from getting CO2.",
-      "D": "O2 raising the pH of the cytoplasm."
-    },
-    "answer": "A"
-  },
-  "page_121": {
-    "question": "What is the function of the enzyme 'superoxide dismutase'?",
-    "options": {
-      "A": "It rapidly converts superoxide radicals to H2O2.",
-      "B": "It converts H2O2 into molecular oxygen and water.",
-      "C": "It produces superoxide radicals.",
-      "D": "It uses O2 for energy."
-    },
-    "answer": "A"
-  },
-  "page_121_2": {
-    "question": "What is the function of the enzyme 'catalase'?",
-    "options": {
-      "A": "It rapidly converts superoxide radicals to H2O2.",
-      "B": "It converts H2O2 into molecular oxygen and water.",
-      "C": "It produces hydrogen peroxide.",
-      "D": "It is toxic to the cell."
-    },
-    "answer": "B"
-  },
-  "page_122": {
-    "question": "What are 'Microaerophilic microorganisms'?",
-    "options": {
-      "A": "They are killed by any exposure to O2.",
-      "B": "They require the full 21% O2 in air.",
-      "C": "They can use O2 but cannot withstand 21% O2, and grow best at 1-15% O2.",
-      "D": "They do not use O2 at all."
-    },
-    "answer": "C"
-  },
-  "page_122_2": {
-    "question": "Why do microaerophiles have a limited tolerance to O2?",
-    "options": {
-      "A": "Due to a high susceptibility to peroxide radicals and Hydrogen peroxide.",
-      "B": "Because they lack the genes for respiration.",
-      "C": "Because they prefer high levels of CO2.",
-      "D": "Because they are a type of strict anaerobe."
-    },
-    "answer": "A"
-  },
-  "page_124": {
-    "question": "In what type of solution is there no net flow of water into or out of the microbial cell?",
-    "options": {
-      "A": "Isotonic solution",
-      "B": "Hypertonic solution",
-      "C": "Hypotonic solution",
-      "D": "A neutral pH solution"
-    },
-    "answer": "A"
-  },
-  "page_124_2": {
-    "question": "What happens to a cell in a 'hypertonic' environment (higher solute concentration outside)?",
-    "options": {
-      "A": "The cell loses water and growth is inhibited.",
-      "B": "Water flows in and cell rupture occurs.",
-      "C": "There is no net flow of water.",
-      "D": "The cell grows normally."
-    },
-    "answer": "A"
-  },
-  "page_124_3": {
-    "question": "What happens to a cell in a 'hypotonic' environment (much lower solute concentration outside)?",
-    "options": {
-      "A": "The cell loses water and growth is inhibited.",
-      "B": "Water flows in and cell rupture occurs.",
-      "C": "There is no net flow of water.",
-      "D": "The cell is unaffected."
-    },
-    "answer": "B"
-  },
-  "page_126": {
-    "question": "When do cells typically obtain energy through anaerobic respiration or fermentation?",
-    "options": {
-      "A": "If no oxygen is available.",
-      "B": "When oxygen is abundant.",
-      "C": "In the presence of sunlight.",
-      "D": "When nutrients are depleted."
-    },
-    "answer": "A"
-  },
-  "page_126_2": {
-    "question": "How does fermentation compare to aerobic respiration in terms of ATP production?",
-    "options": {
-      "A": "It is not an efficient process and forms far fewer ATP molecules.",
-      "B": "It is much more efficient and forms far more ATP molecules.",
-      "C": "It is equally efficient and forms the same number of ATP molecules.",
-      "D": "It does not produce any ATP."
-    },
-    "answer": "A"
-  },
-  "page_126_3": {
-    "question": "What are the two primary fermentation processes mentioned?",
-    "options": {
-      "A": "Lactic Acid Fermentation and Alcohol Fermentation",
-      "B": "Glycolysis and TCA Cycle",
-      "C": "Oxidative Phosphorylation and Photophosphorylation",
-      "D": "Deamination and Nitrogen Fixation"
-    },
     "answer": "A"
-  },
-  "page_127_128": {
-    "question": "Where is lactic acid fermentation given as an example of occurring?",
-    "options": {
-      "A": "In yeast cells making bread.",
-      "B": "In muscle tissues during rapid and vigorous exercise when O2 is depleted.",
-      "C": "In cyanobacteria during photosynthesis.",
-      "D": "In strict anaerobes."
-    },
-    "answer": "B"
   },
-  "page_128_2": {
-    "question": "In lactic acid fermentation, what molecule (formed during Glycolysis) is converted into lactic acid?",
+  "2_page_5_2": {
+    "question": "What is the main sugar used in syrups?",
     "options": {
-      "A": "Pyruvic acid",
+      "A": "Fructose",
       "B": "Glucose",
-      "C": "Alcohol",
-      "D": "NADH"
-    },
-    "answer": "A"
-  },
-  "page_128_3": {
-    "question": "What is the simple equation for lactic acid fermentation?",
-    "options": {
-      "A": "Glucose → Pyruvic acid → Lactic acid + energy",
-      "B": "Glucose → Pyruvic acid → alcohol + carbon dioxide + energy",
-      "C": "Glucose + Oxygen → CO2 + Water + energy",
-      "D": "Lactic acid → Glucose + energy"
-    },
-    "answer": "A"
-  },
-  "page_129": {
-    "question": "Is the shift to lactic acid fermentation a permanent replacement for aerobic respiration in cells?",
-    "options": {
-      "A": "Yes, cells can live on it permanently.",
-      "B": "No, this shift is only temporary and cells need oxygen for sustained activity.",
-      "C": "Yes, it is more efficient than aerobic respiration.",
-      "D": "No, it does not provide any energy."
-    },
-    "answer": "B"
-  },
-  "page_130": {
-    "question": "What sensation does the build-up of Lactic acid in muscle tissue cause?",
-    "options": {
-      "A": "A cooling, numb sensation.",
-      "B": "A burning, painful sensation.",
-      "C": "A feeling of increased energy.",
-      "D": "No sensation at all."
-    },
-    "answer": "B"
-  },
-  "page_131": {
-    "question": "In which organisms does alcohol fermentation typically occur?",
-    "options": {
-      "A": "In human muscle cells.",
-      "B": "In yeasts and some bacteria.",
-      "C": "In all plants.",
-      "D": "In algae and protozoa."
-    },
-    "answer": "B"
-  },
-  "page_131_2": {
-    "question": "In alcohol fermentation, pyruvic acid is broken down to produce...",
-    "options": {
-      "A": "Alcohol and carbon dioxide",
-      "B": "Lactic acid",
-      "C": "Only alcohol",
-      "D": "Only carbon dioxide"
-    },
-    "answer": "A"
-  },
-  "page_132": {
-    "question": "What is the simple equation for alcohol fermentation?",
-    "options": {
-      "A": "Glucose → Pyruvic acid → Lactic acid + energy",
-      "B": "Glucose → Pyruvic acid → alcohol + carbon dioxide + energy",
-      "C": "Glucose + Oxygen → CO2 + Water + energy",
-      "D": "Alcohol → Glucose + energy"
-    },
-    "answer": "B"
-  },
-  "page_132_2": {
-    "question": "In alcohol fermentation, what molecule is formed when the Pyruvate loses a carbon?",
-    "options": {
-      "A": "Carbon dioxide",
-      "B": "Lactic acid",
-      "C": "Ethyl Alcohol",
-      "D": "NADH"
-    },
-    "answer": "A"
-  },
-  "page_133": {
-    "question": "Which of the following food products is produced using fermentation?",
-    "options": {
-      "A": "Yogurt, Cheese, and Bread",
-      "B": "Sugar",
-      "C": "Flour",
-      "D": "Salt"
-    },
-    "answer": "A"
-  },
-  "page_133_2": {
-    "question": "Which of these is NOT listed as a product of fermentation?",
-    "options": {
-      "A": "Soy Sauce",
-      "B": "Vinegar",
-      "C": "Beer / Wine",
-      "D": "Sugar"
-    },
-    "answer": "D"
-  },
-  "page_136": {
-    "question": "What is the substrate of the Tricarboxylic acid (TCA) cycle (Kreb's cycle)?",
-    "options": {
-      "A": "Acetyl-CoA",
-      "B": "Pyruvate",
-      "C": "Glucose",
-      "D": "Lactic Acid"
-    },
-    "answer": "A"
-  },
-  "page_136_2": {
-    "question": "Acetyl-CoA arises from the catabolism of which molecules?",
-    "options": {
-      "A": "Only carbohydrates",
-      "B": "Only lipids",
-      "C": "Only amino acids",
-      "D": "Carbohydrates, lipids and amino acids"
-    },
-    "answer": "D"
-  },
-  "page_136_3": {
-    "question": "Acetyl-CoA is an energy-rich molecule composed of coenzyme A and what?",
-    "options": {
-      "A": "Acetic acid",
-      "B": "Lactic acid",
-      "C": "Pyruvic acid",
-      "D": "Citric acid"
-    },
-    "answer": "A"
-  },
-  "page_138": {
-    "question": "For each *one* acetyl-CoA molecule oxidized, the TCA cycle generates...",
-    "options": {
-      "A": "2 CO2s, 3 NADHs, 1 FADH2, 1 GTP",
-      "B": "1 CO2, 2 NADHs, 2 FADH2, 2 GTP",
-      "C": "6 CO2s, 10 NADHs, 2 FADH2, 4 ATP",
-      "D": "1 Glucose, 2 Pyruvate"
-    },
-    "answer": "A"
-  },
-  "page_138_2": {
-    "question": "When 1 glucose molecule is oxidized by *glycolysis and the TCA cycle*, how many ATP are *directly* synthesized (via substrate-level phosphorylation)?",
-    "options": {
-      "A": "Only 4 ATP",
-      "B": "38 ATP",
-      "C": "2 ATP",
-      "D": "24 ATP"
-    },
-    "answer": "A"
-  },
-  "page_138_3": {
-    "question": "Where does *most* of the ATP generated from the oxidation of glucose come from?",
-    "options": {
-      "A": "Directly from glycolysis",
-      "B": "Directly from the TCA cycle",
-      "C": "From the oxidation of NADH and FADH2 in the electron transport chain",
-      "D": "From fermentation"
-    },
-    "answer": "C"
-  },
-  "page_139": {
-    "question": "The Electron Transport Chain (ETC) transfers electrons from donors (like NADH) to acceptors such as...",
-    "options": {
-      "A": "O2 (Oxygen)",
-      "B": "CO2 (Carbon Dioxide)",
-      "C": "Glucose",
-      "D": "Water"
-    },
-    "answer": "A"
-  },
-  "page_139_2": {
-    "question": "Where are the ETC carriers located in *bacteria*?",
-    "options": {
-      "A": "In the inner membrane of the mitochondria",
-      "B": "In the bacterial plasma membrane",
-      "C": "In the cell wall",
-      "D": "In the cytoplasm"
-    },
-    "answer": "B"
-  },
-  "page_139_3": {
-    "question": "Where are the ETC carriers located in *eukaryotes*?",
-    "options": {
-      "A": "In the inner membrane of the mitochondria",
-      "B": "In the bacterial plasma membrane",
-      "C": "In the cell wall",
-      "D": "In the cytoplasm"
-    },
-    "answer": "A"
-  },
-  "page_139_4": {
-    "question": "What is 'oxidative phosphorylation'?",
-    "options": {
-      "A": "The process by which energy from electron transport is used to make ATP.",
-      "B": "The process of breaking down glucose into pyruvate.",
-      "C": "The process of using light energy to make ATP.",
-      "D": "The process of converting pyruvic acid to lactic acid."
-    },
-    "answer": "A"
-  },
-  "page_140": {
-    "question": "What is the Total Aerobic Yield of ATP from the aerobic oxidation of one glucose molecule?",
-    "options": {
-      "A": "2 ATP",
-      "B": "4-6 ATP",
-      "C": "36-38 ATP",
-      "D": "100 ATP"
-    },
-    "answer": "C"
-  },
-  "page_140_2": {
-    "question": "How much ATP is generated from the two FADH2 produced during the TCA cycle?",
-    "options": {
-      "A": "2 ATP",
-      "B": "4 ATP",
-      "C": "18 ATP",
-      "D": "6 ATP"
-    },
-    "answer": "B"
-  },
-  "page_140_3": {
-    "question": "How much ATP is generated from the six NADH produced during the TCA cycle?",
-    "options": {
-      "A": "2 ATP",
-      "B": "4 ATP",
-      "C": "18 ATP",
-      "D": "6 ATP"
-    },
-    "answer": "C"
-  },
-  "page_140_4": {
-    "question": "How much ATP is generated from substrate-level phosphorylation (GTP) during the TCA cycle?",
-    "options": {
-      "A": "2 ATP",
-      "B": "4 ATP",
-      "C": "18 ATP",
-      "D": "6 ATP"
-    },
-    "answer": "A"
-  },
-  "page_141": {
-    "question": "How does aerobic respiration compare in effectiveness to anaerobic processes?",
-    "options": {
-      "A": "Aerobic respiration is much more effective.",
-      "B": "Aerobic respiration is much less effective.",
-      "C": "They are equally effective.",
-      "D": "Anaerobic processes are more effective."
-    },
-    "answer": "A"
-  },
-  "page_141_2": {
-    "question": "What is the 'Pasteur effect'?",
-    "options": {
-      "A": "When microbes are moved to aerobic conditions, they *reduce* their rate of sugar catabolism.",
-      "B": "When microbes are moved to aerobic conditions, they *increase* their rate of sugar catabolism.",
-      "C": "The process of killing microbes with heat.",
-      "D": "The process of microbes switching to fermentation."
-    },
-    "answer": "A"
-  },
-  "page_141_3": {
-    "question": "What is the advantage of the Pasteur effect for the microorganism?",
-    "options": {
-      "A": "It can produce alcohol faster.",
-      "B": "It can grow without oxygen.",
-      "C": "Less sugar must be degraded to obtain the same amount of ATP.",
-      "D": "It produces more heat."
-    },
-    "answer": "C"
-  },
-  "page_142": {
-    "question": "What is 'deamination'?",
-    "options": {
-      "A": "The removal of the amino group from an amino acid.",
-      "B": "The addition of an amino group to an amino acid.",
-      "C": "The breakdown of glucose.",
-      "D": "The first step in lipid use."
-    },
-    "answer": "A"
-  },
-  "page_142_2": {
-    "question": "What can happen to the organic acid that results from deamination?",
-    "options": {
-      "A": "It can be converted to pyruvate, acetyl-CoA, or a TCA cycle intermediate and be oxidized.",
-      "B": "It is immediately excreted as a waste product.",
-      "C": "It is used to build the cell wall.",
-      "D": "It becomes toxic to the cell."
-    },
-    "answer": "A"
-  },
-  "page_142_3": {
-    "question": "What effect does the excretion of excess nitrogen (as ammonium ion) from deamination have on the medium?",
-    "options": {
-      "A": "It makes the medium acidic.",
-      "B": "It makes the medium alkaline.",
-      "C": "It makes the medium neutral.",
-      "D": "It has no effect on the medium's pH."
-    },
-    "answer": "B"
-  },
-  "page_143": {
-    "question": "How do most bacteria multiply?",
-    "options": {
-      "A": "By sexual reproduction",
-      "B": "By asexual reproduction",
-      "C": "By forming gametes",
-      "D": "By fusing two parent cells"
-    },
-    "answer": "B"
-  },
-  "page_143_2": {
-    "question": "What is the most common mode of asexual reproduction in most prokaryotes?",
-    "options": {
-      "A": "Transverse binary fission",
-      "B": "Budding",
-      "C": "Fragmentation",
-      "D": "Spore formation"
-    },
-    "answer": "A"
-  },
-  "page_143_3": {
-    "question": "What happens *prior* to cell division in binary fission?",
-    "options": {
-      "A": "The cell contents are halved.",
-      "B": "The DNA is replicated.",
-      "C": "The cell shrinks.",
-      "D": "A septum is formed."
-    },
-    "answer": "B"
-  },
-  "page_144": {
-    "question": "What is the 'septum' in the context of binary fission?",
-    "options": {
-      "A": "A cross wall that is formed to divide the enlarged cell into two.",
-      "B": "A small bud that grows off the parent cell.",
-      "C": "The replicated DNA.",
-      "D": "A storage granule."
-    },
-    "answer": "A"
-  },
-  "page_144_2": {
-    "question": "What happens if daughter cells remain attached after binary fission?",
-    "options": {
-      "A": "They form characteristic pairs, clusters or chains.",
-      "B": "They immediately die.",
-      "C": "They form a single, larger cell.",
-      "D": "They form an endospore."
-    },
-    "answer": "A"
-  },
-  "page_144_3": {
-    "question": "What is 'budding' as a form of prokaryotic reproduction?",
-    "options": {
-      "A": "A small protuberance (bud) grows out at one end of the cell and then separates.",
-      "B": "The cell divides into two equal halves.",
-      "C": "The cell shatters into multiple fragments.",
-      "D": "Two cells fuse their genetic material."
-    },
-    "answer": "A"
-  },
-  "page_145_146": {
-    "question": "If you start with a single bacterium, the increase in population numbers (1 → 2 → 4 → 8 → 16) can be expressed as...",
-    "options": {
-      "A": "2n",
-      "B": "n^2",
-      "C": "2^n",
-      "D": "n+2"
-    },
-    "answer": "C"
-  },
-  "page_147": {
-    "question": "In the exponential growth equation 2^n, what does 'n' refer to?",
-    "options": {
-      "A": "The number of generations",
-      "B": "The total number of cells in the culture (N)",
-      "C": "The starting number of cells",
-      "D": "The time in hours"
-    },
-    "answer": "A"
-  },
-  "page_147_2": {
-    "question": "In the equation N = N0 x 2^n, what does 'N0' represent?",
-    "options": {
-      "A": "The final number of cells",
-      "B": "The number of bacteria inoculated at time zero (initial population)",
-      "C": "The number of generations",
-      "D": "The generation time"
-    },
-    "answer": "B"
-  },
-  "page_148": {
-    "question": "What is the 'generation time'?",
-    "options": {
-      "A": "The time interval required for a cell to divide (or for a population to double).",
-      "B": "The total time a culture grows for.",
-      "C": "The number of generations per hour.",
-      "D": "The time it takes for a culture to die."
-    },
-    "answer": "A"
-  },
-  "page_148_2": {
-    "question": "What is the generation time for *E. coli* in a rich medium?",
-    "options": {
-      "A": "13 hours",
-      "B": "12.5 minutes",
-      "C": "1 minute",
-      "D": "24 hours"
-    },
-    "answer": "B"
-  },
-  "page_148_3": {
-    "question": "What is the generation time for *Mycobacterium tuberculosis*?",
-    "options": {
-      "A": "About 13 hours",
-      "B": "About 12.5 minutes",
-      "C": "About 1 minute",
-      "D": "About 30 seconds"
-    },
-    "answer": "A"
-  },
-  "page_149": {
-    "question": "What is the full equation for the final population (N) starting from an initial population (N0)?",
-    "options": {
-      "A": "N = N0 x 2^n",
-      "B": "N = N0 + 2^n",
-      "C": "N = N0 / 2^n",
-      "D": "N = n x 2"
-    },
-    "answer": "A"
-  },
-  "page_149_2": {
-    "question": "What is the mathematical formula used to calculate the number of generations (n)?",
-    "options": {
-      "A": "n = 3.3 (log10 N - log10 N0)",
-      "B": "n = 0.301 (log10 N + log10 N0)",
-      "C": "n = N / N0",
-      "D": "n = t / g"
-    },
-    "answer": "A"
-  },
-  "page_150": {
-    "question": "How can the generation time (g) be determined?",
-    "options": {
-      "A": "g = t / n (time interval / number of generations)",
-      "B": "g = n / t (number of generations / time interval)",
-      "C": "g = t x n",
-      "D": "g = N / n"
-    },
-    "answer": "A"
-  },
-  "page_150_2": {
-    "question": "What is the 'growth rate' (R)?",
-    "options": {
-      "A": "The number of generations per hour",
-      "B": "The generation time",
-      "C": "The total time of the experiment",
-      "D": "The total number of cells"
-    },
-    "answer": "A"
-  },
-  "page_151_152": {
-    "question": "What is a 'closed system' for growing microorganisms?",
-    "options": {
-      "A": "A system where new nutrients are continuously added.",
-      "B": "A system (like a tube or flask) where no new nutrients are added and no waste products are removed.",
-      "C": "A system open to the air.",
-      "D": "A system where only waste products are removed."
-    },
-    "answer": "B"
-  },
-  "page_152": {
-    "question": "What two factors eventually stop the increase in cell numbers in a closed system?",
-    "options": {
-      "A": "1. The nutrients were used-up, or 2. Enough metabolic waste products accumulate.",
-      "B": "1. The container is too small, or 2. The temperature changes.",
-      "C": "1. The pH changes, or 2. The light source is removed.",
-      "D": "1. The cells run out of space, or 2. The cells forget how to divide."
-    },
-    "answer": "A"
-  },
-  "page_153_154": {
-    "question": "What is the 'Lag phase' of the bacterial growth curve?",
-    "options": {
-      "A": "The phase of maximal growth rate.",
-      "B": "A phase with no increase in cell number, where cells increase in size and synthesize new enzymes.",
-      "C": "A phase where the growth rate is zero due to nutrient exhaustion.",
-      "D": "A phase where the death rate accelerates."
-    },
-    "answer": "B"
-  },
-  "page_154": {
-    "question": "What is the 'Logarithmic phase' (or exponential phase)?",
-    "options": {
-      "A": "A phase with no increase in cell number.",
-      "B": "The phase where the growth rate is constant and maximal.",
-      "C": "The phase where the death rate accelerates.",
-      "D": "The phase where growth rate is zero."
-    },
-    "answer": "B"
-  },
-  "page_154_2": {
-    "question": "In which phase are cells most nearly uniform in terms of chemical composition and metabolic activities?",
-    "options": {
-      "A": "Lag phase",
-      "B": "Logarithmic phase",
-      "C": "Stationary phase",
-      "D": "Decline (death) phase"
-    },
-    "answer": "B"
-  },
-  "page_155": {
-    "question": "What is the 'Stationary phase'?",
-    "options": {
-      "A": "The growth rate is zero due to accumulation of toxic products and/or exhaustion of nutrients.",
-      "B": "The growth rate is maximal.",
-      "C": "There is no increase in cell number, but cells are adapting.",
-      "D": "The death rate accelerates."
-    },
-    "answer": "A"
-  },
-  "page_155_2": {
-    "question": "What happens in the 'Decline (death) phase'?",
-    "options": {
-      "A": "The growth rate is maximal.",
-      "B": "The number of viable cells decreases exponentially due to further waste accumulation and nutrient depletion.",
-      "C": "The growth rate is zero, with some cells dying and others dividing.",
-      "D": "Cells are adapting to the new environment."
-    },
-    "answer": "B"
-  },
-  "page_156": {
-    "question": "Why is cellular *growth* (increase in size) not a good measure for bacterial growth?",
-    "options": {
-      "A": "Because variation in cell size during growth stages is limited.",
-      "B": "Because bacterial cells do not grow in size.",
-      "C": "Because it is too hard to measure.",
-      "D": "Because cells only grow in the lag phase."
-    },
-    "answer": "A"
-  },
-  "page_156_2": {
-    "question": "Bacterial growth is more conveniently measured in terms of...",
-    "options": {
-      "A": "Increase of cell size.",
-      "B": "Increase of number of cells or weight of cell mass.",
-      "C": "The color of the culture.",
-      "D": "The amount of nutrients used."
-    },
-    "answer": "B"
-  },
-  "page_157": {
-    "question": "What is the 'BREED SLIDE METHOD'?",
-    "options": {
-      "A": "A method that counts only living cells.",
-      "B": "A total count method based on counting cells in a stained smear of a known volume over a known area.",
-      "C": "A method that uses an electronic counter.",
-      "D": "A method that measures the dry weight of cells."
-    },
-    "answer": "B"
-  },
-  "page_157_2": {
-    "question": "To calculate the number of cells in the original culture using the Breed slide method, what must be known?",
-    "options": {
-      "A": "The area of the microscope field.",
-      "B": "The weight of the cells.",
-      "C": "The turbidity of the culture.",
-      "D": "The type of stain used."
-    },
-    "answer": "A"
-  },
-  "page_158": {
-    "question": "What do 'COUNTING CHAMBERS' (like a Petroff-Hauser counter) measure?",
-    "options": {
-      "A": "Only the number of living cells.",
-      "B": "The total number of cells (live and dead) by direct microscopic counting.",
-      "C": "The cell mass.",
-      "D": "The turbidity of the suspension."
-    },
-    "answer": "B"
-  },
-  "page_158_2": {
-    "question": "What are the grids on a counting chamber divided into?",
-    "options": {
-      "A": "Circles of different sizes.",
-      "B": "Squares of known area that receive a known volume.",
-      "C": "Sections based on cell type.",
-      "D": "Sections for live and dead cells."
-    },
-    "answer": "B"
-  },
-  "page_160": {
-    "question": "What is a 'Coulter counter'?",
-    "options": {
-      "A": "A special counting slide.",
-      "B": "A device that measures turbidity.",
-      "C": "A device capable of counting particles (cells) in terms of electric impulses.",
-      "D": "A method for weighing cell mass."
-    },
-    "answer": "C"
-  },
-  "page_160_2": {
-    "question": "How does a Coulter counter detect a bacterial cell?",
-    "options": {
-      "A": "It stains the cell and takes a picture.",
-      "B": "It detects a drop in voltage across a slit (aperture) as the cell passes through.",
-      "C": "It weighs the cell.",
-      "D": "It measures the light scattered by the cell."
-    },
-    "answer": "B"
-  },
-  "page_162": {
-    "question": "What do 'VIABLE COUNT METHODS' determine?",
-    "options": {
-      "A": "The total number of cells (live and dead).",
-      "B": "The number of living bacterial cells.",
-      "C": "The dry weight of the bacteria.",
-      "D": "The turbidity of the culture."
-    },
-    "answer": "B"
-  },
-  "page_162_2": {
-    "question": "The viable count technique is based on what assumption?",
-    "options": {
-      "A": "That each living bacterial cell can give rise to a single colony.",
-      "B": "That 100 cells will form one colony.",
-      "C": "That dead cells can also form colonies.",
-      "D": "That all cells in the culture are alive."
-    },
-    "answer": "A"
-  },
-  "page_162_3": {
-    "question": "What two techniques are used for viable count determination?",
-    "options": {
-      "A": "Breed slide and counting chamber.",
-      "B": "The spread plate technique and the pour plate technique.",
-      "C": "Coulter counter and turbidimetry.",
-      "D": "Simple stain and Gram stain."
-    },
-    "answer": "B"
-  },
-  "page_162_4": {
-    "question": "Why are suitable ten-fold dilutions used in these techniques?",
-    "options": {
-      "A": "Because bacteria grow in exceedingly high numbers.",
-      "B": "To kill the bacteria.",
-      "C": "To make the bacteria larger.",
-      "D": "To save on growth medium."
-    },
-    "answer": "A"
-  },
-  "page_163": {
-    "question": "Why is it more appropriate to express the result of a viable count as 'colony-forming units' (CFUs)?",
-    "options": {
-      "A": "Because some bacteria form clumps of two or more cells that still give rise to a single colony.",
-      "B": "Because 'CFU' is a shorter term than 'cells'.",
-      "C": "Because dead cells can sometimes form colonies.",
-      "D": "Because the exact number is never known."
-    },
-    "answer": "A"
-  },
-  "page_165": {
-    "question": "What is the key difference between 'The pour plate method' and 'The spread plate method'?",
-    "options": {
-      "A": "Pour plate inoculates 0.1 ml; Spread plate inoculates 1.0 ml.",
-      "B": "In pour plate, melted agar is added *after* inoculum and colonies grow *on and in* the medium. In spread plate, inoculum is spread *on top* of solid medium.",
-      "C": "In spread plate, melted agar is added *after* inoculum. In pour plate, inoculum is spread *on top* of solid medium.",
-      "D": "There is no difference, the terms are interchangeable."
-    },
-    "answer": "B"
-  },
-  "page_165_2": {
-    "question": "In the pour plate method, where do colonies grow?",
-    "options": {
-      "A": "Only on the surface of the medium.",
-      "B": "Only on the bottom of the plate.",
-      "C": "Grow on and in the solidified medium.",
-      "D": "In the air above the medium."
-    },
-    "answer": "C"
-  },
-  "page_165_3": {
-    "question": "In the spread plate method, where do colonies grow?",
-    "options": {
-      "A": "Only on the surface of the medium.",
-      "B": "Grow on and in the solidified medium.",
-      "C": "Only on the bottom of the plate.",
-      "D": "In the air above the medium."
-    },
-    "answer": "A"
-  },
-  "page_166": {
-    "question": "According to the FDA Bacteriological Analytical Manual, what is the statistically valid range for counting colonies on a plate?",
-    "options": {
-      "A": "1-10 colonies",
-      "B": "10-100 colonies",
-      "C": "25 - 250 colonies",
-      "D": "Over 300 colonies"
-    },
-    "answer": "C"
-  },
-  "page_167": {
-    "question": "What does the 'DRY WEIGHT METHODS' measure?",
-    "options": {
-      "A": "The number of living cells.",
-      "B": "The total number of cells.",
-      "C": "The cell mass (by weighing oven-dried or freeze-dried bacteria).",
-      "D": "The turbidity of the culture."
-    },
-    "answer": "C"
-  },
-  "page_167_2": {
-    "question": "When is the dry weight method suitable?",
-    "options": {
-      "A": "Only when a good quantity of bacterial growth can be obtained.",
-      "B": "For very small, dilute cultures.",
-      "C": "For all types of cultures.",
-      "D": "When bacteria are actively storing heavy reserve materials."
-    },
-    "answer": "A"
-  },
-  "page_167_3": {
-    "question": "When can inaccurate results be obtained with the dry weight method?",
-    "options": {
-      "A": "If the bacteria are dead.",
-      "B": "If the bacteria are Gram-negative.",
-      "C": "If the bacteria are actively storing heavy reserve materials.",
-      "D": "If the bacteria are in the log phase."
-    },
-    "answer": "C"
-  },
-  "page_168": {
-    "question": "In 'TURBIDIMETRIC METHODS', what is the turbidity (cloudiness) of a bacterial suspension an index for?",
-    "options": {
-      "A": "The mass of the bacterial population.",
-      "B": "The type of bacteria.",
-      "C": "The age of the bacteria.",
-      "D": "The pH of the culture."
-    },
-    "answer": "A"
-  },
-  "page_168_2": {
-    "question": "How is the amount of light absorbed by a cell suspension measured?",
-    "options": {
-      "A": "On a colorimeter, expressed as absorbance (A) or optical density (O.D.).",
-      "B": "On a scale, expressed in grams.",
-      "C": "With a ruler, expressed in millimeters.",
-      "D": "By eye, expressed as 'cloudy' or 'clear'."
-    },
-    "answer": "A"
-  },
-  "page_168_3": {
-    "question": "Are O.D. values a direct measure of cell number or cell mass?",
-    "options": {
-      "A": "Yes, they are a direct measure.",
-      "B": "No, they are an indirect measure.",
-      "C": "They are a direct measure of cell number, but not cell mass.",
-      "D": "They are a direct measure of cell mass, but not cell number."
-    },
-    "answer": "B"
-  },
-  "page_168_4": {
-    "question": "How can O.D. values be converted to cell numbers or cell mass?",
-    "options": {
-      "A": "They cannot be converted.",
-      "B": "By constructing a standard calibration curve.",
-      "C": "By multiplying by the pH.",
-      "D": "By dividing by the temperature."
-    },
-    "answer": "B"
-  },
-  "page_169": {
-    "question": "What are the clear advantages of turbidimetric methods?",
-    "options": {
-      "A": "They are both rapid and reproducible.",
-      "B": "They count only live cells.",
-      "C": "They are not affected by growth conditions.",
-      "D": "They directly measure cell mass."
-    },
-    "answer": "A"
-  },
-  "page_172": {
-    "question": "Culture media must include a source of C, N, P, S, H, and O. How are micronutrients (trace elements) usually present?",
-    "options": {
-      "A": "They must be added in large, pure quantities.",
-      "B": "They are usually present as trace contaminants in water, on glassware, or in chemicals.",
-      "C": "They are not needed for bacterial growth.",
-      "D": "They are produced by the bacteria themselves."
-    },
-    "answer": "B"
-  },
-  "page_172_2": {
-    "question": "What are liquid media good for?",
-    "options": {
-      "A": "Separating different organisms from a mixed culture.",
-      "B": "Growing quantities of microbes needed for analysis or experiments.",
-      "C": "Observing colony morphology.",
-      "D": "Creating an inert gelling surface."
-    },
-    "answer": "B"
-  },
-  "page_172_3": {
-    "question": "How are solid media usually made?",
-    "options": {
-      "A": "By adding agar.",
-      "B": "By freezing the liquid media.",
-      "C": "By adding high concentrations of salt.",
-      "D": "By removing all the water."
-    },
-    "answer": "A"
-  },
-  "page_172_4": {
-    "question": "Why is agar a good gelling medium for microbial growth?",
-    "options": {
-      "A": "Because very few microbes can degrade it, so it acts as an inert gelling medium.",
-      "B": "Because it is the primary source of Carbon for most microbes.",
-      "C": "Because it melts at a low temperature (40°C).",
-      "D": "Because it is a liquid at room temperature."
-    },
-    "answer": "A"
-  },
-  "page_172_5": {
-    "question": "At what temperature does agar melt, and at what temperature does it remain liquid until?",
-    "options": {
-      "A": "Melts at 40°C, remains liquid until 80°C.",
-      "B": "Melts at 100°C, remains liquid until 50°C.",
-      "C": "Melts at 80-90°C, remains liquid until 40-42°C.",
-      "D": "Melts at 50°C, remains liquid until 10°C."
-    },
-    "answer": "C"
-  },
-  "page_173": {
-    "question": "Table 6.2 shows a 'Chemically Defined Medium'. What is the carbon source in this medium for *E. coli*?",
-    "options": {
-      "A": "Glucose (5.0 g)",
-      "B": "Ammonium phosphate, monobasic (1.0 g)",
-      "C": "Sodium chloride (NaCl) (5.0 g)",
-      "D": "Magnesium sulfate (MgSO4. 7H2O) (0.2 g)"
-    },
-    "answer": "A"
-  },
-  "page_173_2": {
-    "question": "What is the nitrogen source in this chemically defined medium?",
-    "options": {
-      "A": "Glucose",
-      "B": "Ammonium phosphate, monobasic (NH4H2PO4)",
-      "C": "Sodium chloride (NaCl)",
-      "D": "Potassium phosphate, dibasic (K2HPO4)"
-    },
-    "answer": "B"
-  },
-  "page_174": {
-    "question": "Table 6.4 shows a 'Complex Medium' (Nutrient Agar). What is 'Peptone'?",
-    "options": {
-      "A": "A gelling agent.",
-      "B": "A pure chemical.",
-      "C": "Partially digested protein.",
-      "D": "A sugar."
-    },
-    "answer": "C"
-  },
-  "page_174_2": {
-    "question": "What are the three main nutrient sources in Nutrient Agar?",
-    "options": {
-      "A": "Peptone, Beef extract, and Sodium chloride",
-      "B": "Peptone, Beef extract, and Agar",
-      "C": "Glucose, Ammonium phosphate, and Water",
-      "D": "Agar, Water, and Sodium chloride"
-    },
-    "answer": "A"
-  },
-  "page_175": {
-    "question": "What is the difference between 'Enrichment culture' and 'Selective medium'?",
-    "options": {
-      "A": "Enrichment culture suppresses non-enriched microbes without selective poisons; it's typically a broth.",
-      "B": "Selective medium suppresses non-enriched microbes without poisons; it's typically a broth.",
-      "C": "Enrichment culture is a solid medium; Selective medium is a liquid medium.",
-      "D": "There is no difference."
-    },
-    "answer": "A"
-  },
-  "page_175_2": {
-    "question": "What is the purpose of an enrichment culture?",
-    "options": {
-      "A": "To kill all microorganisms.",
-      "B": "To increase the relative concentration of *certain* microorganisms prior to plating.",
-      "C": "To see colony morphology.",
-      "D": "To grow *all* microorganisms equally."
-    },
-    "answer": "B"
-  },
-  "page_175_3": {
-    "question": "What is a 'Complex Media'?",
-    "options": {
-      "A": "A medium where the exact chemical composition is known.",
-      "B": "A medium where the composition is not completely known, often made from organic materials like tryptone or yeast extract.",
-      "C": "A medium that suppresses the growth of some microbes.",
-      "D": "A medium that allows all microbes to look different."
-    },
-    "answer": "B"
-  },
-  "page_175_4": {
-    "question": "What are 'tryptone' and 'yeast extract'?",
-    "options": {
-      "A": "Pure sugars.",
-      "B": "Inexpensive organic materials (digested protein, brewing waste) used in complex media.",
-      "C": "Selective poisons.",
-      "D": "Gelling agents."
-    },
-    "answer": "B"
-  },
-  "page_176": {
-    "question": "What is a 'Selective Medium'?",
-    "options": {
-      "A": "It is designed to suppress the growth of some microorganisms while allowing the growth of others.",
-      "B": "It is designed to allow all microorganisms to grow, but with different appearances.",
-      "C": "It is a liquid broth used to increase the concentration of all microbes.",
-      "D": "It is a medium where the exact chemical composition is known."
-    },
-    "answer": "A"
-  },
-  "page_176_2": {
-    "question": "Why is a solid medium typically used with selective media?",
-    "options": {
-      "A": "So that individual colonies may be isolated.",
-      "B": "Because selective agents only work in agar.",
-      "C": "Because liquid media is too expensive.",
-      "D": "To suppress all growth."
-    },
-    "answer": "A"
-  },
-  "page_176_3": {
-    "question": "Which medium 'selects against gram-positives' (i.e., allows Gram-negatives to grow)?",
-    "options": {
-      "A": "Mannitol salts agar",
-      "B": "MacConkey agar",
-      "C": "Phenylethyl alcohol agar",
-      "D": "Blood agar"
-    },
-    "answer": "B"
-  },
-  "page_176_4": {
-    "question": "Which medium 'selects against gram-negatives' (i.e., allows Gram-positives to grow)?",
-    "options": {
-      "A": "Mannitol salts agar",
-      "B": "MacConkey agar",
-      "C": "Eosin-methylene blue agar",
-      "D": "Phenylethyl alcohol agar"
-    },
-    "answer": "D"
-  },
-  "page_176_5": {
-    "question": "Mannitol salts agar selects against non-skin flora. What does this imply it selects *for*?",
-    "options": {
-      "A": "Gram-negative bacteria",
-      "B": "Skin flora (like *Staphylococcus*), which can tolerate high salt.",
-      "C": "All bacteria",
-      "D": "Fungi"
-    },
-    "answer": "B"
-  },
-  "page_177": {
-    "question": "What is a 'Differential Medium'?",
-    "options": {
-      "A": "A medium that suppresses the growth of some microorganisms.",
-      "B": "A medium that allows growth of more than one microbe but with morphologically distinguishable colonies.",
-      "C": "A medium that only allows one type of microbe to grow.",
-      "D": "A medium where the composition is unknown."
-    },
-    "answer": "B"
-  },
-  "page_177_2": {
-    "question": "Blood agar is a differential medium used to distinguish microbes based on what?",
-    "options": {
-      "A": "Mannitol fermentation",
-      "B": "Lactose fermentation",
-      "C": "Various kinds of hemolysis (breakdown of red blood cells).",
-      "D": "Gram stain reaction."
-    },
-    "answer": "C"
-  },
-  "page_177_3": {
-    "question": "MacConkey agar is differential for what?",
-    "options": {
-      "A": "Mannitol fermentation (yellow)",
-      "B": "Lactose fermentation (yellow)",
-      "C": "Hemolysis",
-      "D": "Salt tolerance"
-    },
-    "answer": "B"
-  },
-  "page_177_4": {
-    "question": "Mannitol salts agar is differential for what?",
-    "options": {
-      "A": "Mannitol fermentation (yellow)",
-      "B": "Lactose fermentation (yellow)",
-      "C": "Hemolysis",
-      "D": "Gram stain reaction"
-    },
-    "answer": "A"
-  },
-  "page_178": {
-    "question": "The image of the Mannitol Salts Agar plate shows it is differential. *Staphylococcus aureus* turns the medium yellow, what does this indicate?",
-    "options": {
-      "A": "It ferments mannitol.",
-      "B": "It does not ferment mannitol.",
-      "C": "It is Gram-negative.",
-      "D": "It is Gram-positive."
-    },
-    "answer": "A"
-  },
-  "page_178_2": {
-    "question": "*Staphylococcus epidermidis* grows on the plate but does not change the color. What does this indicate?",
-    "options": {
-      "A": "It ferments mannitol.",
-      "B": "It does not ferment mannitol (but is salt-tolerant).",
-      "C": "It cannot grow on the plate.",
-      "D": "It is Gram-negative."
-    },
-    "answer": "B"
-  },
-  "page_179": {
-    "question": "The image shows a Blood Agar plate. What does the clearing around the bacterial colonies (labeled 'Hemolysis') indicate?",
-    "options": {
-      "A": "The bacteria are digesting the agar.",
-      "B": "The bacteria are lysing (destroying) the red blood cells in the medium.",
-      "C": "The bacteria are fermenting lactose.",
-      "D": "The bacteria are salt-tolerant."
-    },
-    "answer": "B"
-  },
-  "page_180": {
-    "question": "How does the chromosome of a prokaryote (bacterium) differ from a eukaryote?",
-    "options": {
-      "A": "The prokaryotic chromosome is linear and has a nuclear membrane.",
-      "B": "The prokaryotic chromosome consists of a single, circular, double-stranded DNA molecule.",
-      "C": "The prokaryotic chromosome is diploid.",
-      "D": "The prokaryotic chromosome is 10 times longer than a eukaryotic one."
-    },
-    "answer": "B"
-  },
-  "page_180_2": {
-    "question": "What does it mean that the prokaryotic chromosome is 'naked'?",
-    "options": {
-      "A": "It is lacking the nuclear membrane found in eukaryotic cells.",
-      "B": "It is not made of DNA.",
-      "C": "It is not coiled or twisted.",
-      "D": "It does not contain any genes."
-    },
-    "answer": "A"
-  },
-  "page_181": {
-    "question": "What are 'plasmids' in a bacterial cell?",
-    "options": {
-      "A": "The main chromosome.",
-      "B": "Double-stranded DNA molecules that are much smaller than the chromosome and can replicate independently.",
-      "C": "Ribosomes.",
-      "D": "The nuclear membrane."
-    },
-    "answer": "B"
-  },
-  "page_181_2": {
-    "question": "What shape are most plasmids?",
-    "options": {
-      "A": "Circular DNA molecules",
-      "B": "Linear DNA molecules",
-      "C": "Single-stranded DNA molecules",
-      "D": "RNA molecules"
-    },
-    "answer": "A"
-  },
-  "page_182": {
-    "question": "Which of the following is a way that chromosomes of *eukaryotic* microorganisms (fungi, algae) differ from bacterial chromosomes?",
-    "options": {
-      "A": "Each chromosome is linear rather than circular.",
-      "B": "The DNA molecules are at least 10 times shorter.",
-      "C": "There is only one chromosome per cell (haploid).",
-      "D": "They are naked and lack a nuclear membrane."
-    },
-    "answer": "A"
-  },
-  "page_182_2": {
-    "question": "Most eukaryotic cells are...",
-    "options": {
-      "A": "Haploid (one copy of each chromosome)",
-      "B": "Diploid (two copies of each chromosome)",
-      "C": "Circular",
-      "D": "Naked"
-    },
-    "answer": "B"
-  },
-  "page_184": {
-    "question": "What are DNA and RNA collectively called?",
-    "options": {
-      "A": "Nucleic acids",
-      "B": "Proteins",
-      "C": "Lipids",
-      "D": "Carbohydrates"
-    },
-    "answer": "A"
-  },
-  "page_184_2": {
-    "question": "What is the function of DNA?",
-    "options": {
-      "A": "It contains the hereditary information of a cell.",
-      "B": "It is usually involved in deciphering information and carrying out instructions.",
-      "C": "It is the main structural component of the cell wall.",
-      "D": "It is an enzyme."
-    },
-    "answer": "A"
-  },
-  "page_184_3": {
-    "question": "What is the function of RNA?",
-    "options": {
-      "A": "It contains the permanent hereditary information.",
-      "B": "It is usually involved in deciphering the information in DNA and carrying out its instructions.",
-      "C": "It is the main energy currency of the cell.",
-      "D": "It forms the cell membrane."
-    },
-    "answer": "B"
-  },
-  "page_185": {
-    "question": "What are the building units of each DNA molecule called?",
-    "options": {
-      "A": "Nucleotides",
-      "B": "Amino acids",
-      "C": "Fatty acids",
-      "D": "Monosaccharides"
-    },
-    "answer": "A"
-  },
-  "page_185_2": {
-    "question": "What are the three parts of a nucleotide?",
-    "options": {
-      "A": "A nitrogenous base, the pentose sugar deoxyribose, and one phosphate group.",
-      "B": "A nitrogenous base, an amino acid, and a phosphate group.",
-      "C": "A sugar, a lipid, and a phosphate group.",
-      "D": "A purine, a pyrimidine, and a sugar."
-    },
-    "answer": "A"
-  },
-  "page_187": {
-    "question": "What are the four nitrogenous bases that occur in DNA?",
-    "options": {
-      "A": "Adenine (A), Guanine (G), Cytosine (C), and Uracil (U)",
-      "B": "Adenine (A), Guanine (G), Cytosine (C), and Thymine (T)",
-      "C": "Adenine (A), Uracil (U), Cytosine (C), and Thymine (T)",
-      "D": "Guanine (G), Uracil (U), Cytosine (C), and Thymine (T)"
-    },
-    "answer": "B"
-  },
-  "page_187_2": {
-    "question": "Which two bases are 'purine bases'?",
-    "options": {
-      "A": "Cytosine (C) and Thymine (T)",
-      "B": "Adenine (A) and Guanine (G)",
-      "C": "Adenine (A) and Thymine (T)",
-      "D": "Guanine (G) and Cytosine (C)"
-    },
-    "answer": "B"
-  },
-  "page_187_3": {
-    "question": "Which two bases are 'pyrimidine bases'?",
-    "options": {
-      "A": "Cytosine (C) and Thymine (T)",
-      "B": "Adenine (A) and Guanine (G)",
-      "C": "Adenine (A) and Cytosine (C)",
-      "D": "Guanine (G) and Thymine (T)"
-    },
-    "answer": "A"
-  },
-  "page_187_4": {
-    "question": "What forms the 'backbone' of a single strand of DNA?",
-    "options": {
-      "A": "The alternating deoxyribose (sugar) and phosphates.",
-      "B": "The purines and pyrimidines.",
-      "C": "Only the deoxyribose sugars.",
-      "D": "Only the phosphate groups."
-    },
-    "answer": "A"
-  },
-  "page_188": {
-    "question": "How are the two DNA strands cross-linked to form double-stranded DNA?",
-    "options": {
-      "A": "By covalent bonds between the sugars.",
-      "B": "By hydrogen bonds that link the bases on one strand with those on the other.",
-      "C": "By phosphodiester bonds between the bases.",
-      "D": "By peptide bonds."
-    },
-    "answer": "B"
-  },
-  "page_188_2": {
-    "question": "Two bases attached in this manner are called a...",
-    "options": {
-      "A": "Nucleotide",
-      "B": "Backbone",
-      "C": "Complementary base pair",
-      "D": "Double helix"
-    },
-    "answer": "C"
-  },
-  "page_189": {
-    "question": "What are the only two kinds of complementary base pairs found in double-stranded DNA?",
-    "options": {
-      "A": "A linked to G, and C linked to T",
-      "B": "A linked to C, and G linked to T",
-      "C": "A linked to A, T to T, C to C, and G to G",
-      "D": "Adenine (A) linked to Thymine (T), and Guanine (G) linked to Cytosine (C)"
-    },
-    "answer": "D"
-  },
-  "page_189_2": {
-    "question": "How many hydrogen bonds link Guanine (G) and Cytosine (C)?",
-    "options": {
-      "A": "One",
-      "B": "Two",
-      "C": "Three",
-      "D": "Four"
-    },
-    "answer": "C"
-  },
-  "page_189_3": {
-    "question": "How many hydrogen bonds link Adenine (A) and Thymine (T)?",
-    "options": {
-      "A": "One",
-      "B": "Two",
-      "C": "Three",
-      "D": "Four"
-    },
-    "answer": "B"
-  },
-  "page_189_4": {
-    "question": "What is the A:T ratio or G:C ratio in double-stranded DNA?",
-    "options": {
-      "A": "Always 1:1",
-      "B": "Always 2:1",
-      "C": "Always 1:2",
-      "D": "It varies."
-    },
-    "answer": "A"
-  },
-  "page_189_5": {
-    "question": "What is the shape of a double-stranded DNA molecule?",
-    "options": {
-      "A": "A single straight line.",
-      "B": "A 'double helix' (two strands wound around each other).",
-      "C": "A sphere.",
-      "D": "A 'cloverleaf-like' structure."
-    },
-    "answer": "B"
-  },
-  "page_191": {
-    "question": "What is the sugar component of RNA?",
-    "options": {
-      "A": "Deoxyribose",
-      "B": "Ribose",
-      "C": "Glucose",
+      "C": "Sorbitol",
       "D": "Sucrose"
     },
-    "answer": "B"
+    "answer": "D"
   },
-  "page_191_2": {
-    "question": "Instead of the pyrimidine Thymine (T), RNA contains which pyrimidine?",
+  "2_page_5_3": {
+    "question": "Which substance is NOT listed as another substance that can be used to prepare syrups?",
     "options": {
-      "A": "Adenine (A)",
-      "B": "Guanine (G)",
-      "C": "Cytosine (C)",
-      "D": "Uracil (U)"
+      "A": "Sorbitol",
+      "B": "Glycerol",
+      "C": "Propylene glycol",
+      "D": "Methyl paraben"
     },
     "answer": "D"
   },
-  "page_191_3": {
-    "question": "Unlike double-stranded DNA, RNA is typically...",
+  "2_page_5_4": {
+    "question": "What are the two main uses of syrup listed?",
     "options": {
-      "A": "Single-stranded",
-      "B": "Double-stranded",
-      "C": "Triple-stranded",
-      "D": "A helix"
-    },
-    "answer": "A"
-  },
-  "page_191_4": {
-    "question": "What is the ratio of A to U or G to C in RNA molecules?",
-    "options": {
-      "A": "It is always 1:1, just like in DNA.",
-      "B": "It can vary and is not necessarily 1:1.",
-      "C": "It is always 2:1.",
-      "D": "It is always 1:2."
+      "A": "Medicinal agent and preservative",
+      "B": "Sweetening agent and a vehicle",
+      "C": "Viscosity modifier and colorant",
+      "D": "Emollient and lubricant"
     },
     "answer": "B"
   },
-  "page_192": {
-    "question": "Which of the following is NOT one of the three major types of RNA?",
+  "2_page_5_5": {
+    "question": "What is the concentration of 'Syrup USP'?",
     "options": {
-      "A": "Messenger RNA (mRNA)",
-      "B": "Transfer RNA (tRNA)",
-      "C": "Ribosomal RNA (rRNA)",
-      "D": "Hereditary RNA (hRNA)"
+      "A": "85% w/v or ~85% w/w",
+      "B": "60% w/v",
+      "C": "<85% w/v",
+      "D": ">85% w/w"
+    },
+    "answer": "A"
+  },
+  "2_page_5_6": {
+    "question": "What happens if the sucrose concentration in syrup is LESS than 85% (Dilute syrup)?",
+    "options": {
+      "A": "Crystallization of sugar",
+      "B": "Growth of microorganism",
+      "C": "Inversion of sugar",
+      "D": "It becomes non-nutritive"
+    },
+    "answer": "B"
+  },
+  "2_page_5_7": {
+    "question": "What happens if the sucrose concentration in syrup is GREATER than 85% (Concentrated)?",
+    "options": {
+      "A": "Crystallization of sugar",
+      "B": "Growth of microorganism",
+      "C": "It becomes a medicated syrup",
+      "D": "It requires a preservative"
+    },
+    "answer": "A"
+  },
+  "2_page_6": {
+    "question": "Which of the following is NOT listed as a component of syrup on the diagram?",
+    "options": {
+      "A": "Sweetening Agent",
+      "B": "Antimicrobial Preservatives",
+      "C": "Colorants",
+      "D": "Gelling Agent"
     },
     "answer": "D"
   },
-  "page_192_2": {
-    "question": "What is 'DNA replication'?",
+  "2_page_6_2": {
+    "question": "What component is responsible for modifying the 'body' of the syrup?",
     "options": {
-      "A": "The process that copies the nucleotide sequence of a parent DNA molecule into two daughter DNA molecules.",
-      "B": "The process of using DNA to make RNA.",
-      "C": "The process of using RNA to make protein.",
-      "D": "The process of a cell dividing."
-    },
-    "answer": "A"
-  },
-  "page_193": {
-    "question": "What are the three general steps of DNA replication in bacteria?",
-    "options": {
-      "A": "1. uncoiling of the helix, 2. strand separation, 3. synthesis of two new strands by complementary base pairing",
-      "B": "1. transcription, 2. translation, 3. protein synthesis",
-      "C": "1. initiation, 2. elongation, 3. termination",
-      "D": "1. lag phase, 2. log phase, 3. stationary phase"
-    },
-    "answer": "A"
-  },
-  "page_193_2": {
-    "question": "Where does replication begin in the DNA?",
-    "options": {
-      "A": "At a random site",
-      "B": "At the origin of replication (ori)",
-      "C": "At the end of the chromosome",
-      "D": "At the promoter region"
-    },
-    "answer": "B"
-  },
-  "page_194": {
-    "question": "In what direction does DNA replication proceed from the origin in circular bacterial DNA?",
-    "options": {
-      "A": "It is bidirectional (occurs in both directions).",
-      "B": "It is unidirectional (occurs in only one direction).",
-      "C": "It starts at the origin and goes to the end.",
-      "D": "It starts at the end and goes to the origin."
-    },
-    "answer": "A"
-  },
-  "page_1s95": {
-    "question": "What is the name of the unwinding enzymes that cause the two parent DNA strands to separate?",
-    "options": {
-      "A": "DNA helicases",
-      "B": "DNA polymerases",
-      "C": "DNA ligases",
-      "D": "Gyrases"
-    },
-    "answer": "A"
-  },
-  "page_195_2": {
-    "question": "What are the 'Y'-shaped structures formed by the separated strands, which are the actual site of DNA copying?",
-    "options": {
-      "A": "Origins of replication",
-      "B": "Replication forks",
-      "C": "Plasmids",
-      "D": "Helices"
-    },
-    "answer": "B"
-  },
-  "page_197": {
-    "question": "Why is DNA replication called 'semiconservative replication'?",
-    "options": {
-      "A": "Because each daughter molecule contains one strand from the parent and one newly synthesized strand.",
-      "B": "Because it only copies half of the DNA.",
-      "C": "Because it is a very slow process.",
-      "D": "Because both daughter molecules are made of entirely new DNA."
-    },
-    "answer": "A"
-  },
-  "page_197_2": {
-    "question": "What enzyme unwinds the parental strands at the origin of replication?",
-    "options": {
-      "A": "Gyrase",
-      "B": "DNA polymerase",
-      "C": "Helicase",
-      "D": "Ligase"
-    },
-    "answer": "A"
-  },
-  "page_198": {
-    "question": "As the two parental strands separate, each strand serves as the '________' for the construction of a new strand.",
-    "options": {
-      "A": "Template",
-      "B": "Origin",
-      "C": "Fork",
-      "D": "Enzyme"
-    },
-    "answer": "A"
-  },
-  "page_198_2": {
-    "question": "On the new strand, Adenine (A) on the parental strand pairs with...",
-    "options": {
-      "A": "Thymine (T)",
-      "B": "Guanine (G)",
-      "C": "Cytosine (C)",
-      "D": "Adenine (A)"
-    },
-    "answer": "A"
-  },
-  "page_198_3": {
-    "question": "On the new strand, Guanine (G) on the parental strand pairs with...",
-    "options": {
-      "A": "Thymine (T)",
-      "B": "Guanine (G)",
-      "C": "Cytosine (C)",
-      "D": "Adenine (A)"
+      "A": "Sweetening Agent",
+      "B": "Colorants",
+      "C": "Viscosity modifier",
+      "D": "Flavorings"
     },
     "answer": "C"
   },
-  "page_199": {
-    "question": "What enzyme ensures complementary base pairing by adding the correct nucleotides to the new strand?",
+  "2_page_6_3": {
+    "question": "What is listed in parentheses next to 'Sweetening Agent'?",
     "options": {
-      "A": "Gyrase",
-      "B": "Helicase",
-      "C": "DNA polymerase",
-      "D": "RNA polymerase"
+      "A": "(sugar and sugar substitute)",
+      "B": "(preservatives)",
+      "C": "(colorants)",
+      "D": "(viscosity modifier)"
+    },
+    "answer": "A"
+  },
+  "2_page_6_4": {
+    "question": "Flavorings, Colorants, and Viscosity modifiers are all listed as components of what?",
+    "options": {
+      "A": "Syrup",
+      "B": "Mucilage",
+      "C": "Honey",
+      "D": "Jellies"
+    },
+    "answer": "A"
+  },
+  "2_page_7": {
+    "question": "How many types of syrups are listed on page 7?",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7"
     },
     "answer": "C"
   },
-  "page_200": {
-    "question": "Each nucleotide molecule has two ends. What are they called?",
+  "2_page_7_2": {
+    "question": "Which of the following is NOT listed as a type of syrup?",
     "options": {
-      "A": "The 3' end (deoxyribose) and the 5' end (phosphate).",
-      "B": "The 5' end (deoxyribose) and the 3' end (phosphate).",
-      "C": "The A end and the T end.",
-      "D": "The purine end and the pyrimidine end."
-    },
-    "answer": "A"
-  },
-  "page_200_2": {
-    "question": "If the nucleotides on the parental strand are arranged in the 5' -> 3' direction, those on the new complementary strand will be arranged in what direction?",
-    "options": {
-      "A": "5' -> 3' (parallel)",
-      "B": "3' -> 5' (antiparallel)",
-      "C": "In a random direction.",
-      "D": "In a 3' -> 3' direction."
-    },
-    "answer": "B"
-  },
-  "page_205_206": {
-    "question": "What is a 'gene'?",
-    "options": {
-      "A": "A segment of DNA that contains the nucleotide sequence for making a particular protein.",
-      "B": "A molecule of mRNA.",
-      "C": "A ribosome.",
-      "D": "A plasmid."
-    },
-    "answer": "A"
-  },
-  "page_206": {
-    "question": "What is the process called when information in a gene (DNA) is copied to a molecule of mRNA?",
-    "options": {
-      "A": "Replication",
-      "B": "Translation",
-      "C": "Transcription",
-      "D": "Mutation"
+      "A": "Simple syrup",
+      "B": "Medicated syrup",
+      "C": "Honey-Based Syrup",
+      "D": "Artificial Syrup"
     },
     "answer": "C"
   },
-  "page_206_2": {
-    "question": "What carries the transcribed information from the DNA to the ribosomes?",
+  "2_page_7_3": {
+    "question": "What is another name for 'Artificial Syrup'?",
     "options": {
-      "A": "mRNA",
-      "B": "tRNA",
-      "C": "rRNA",
-      "D": "DNA polymerase"
+      "A": "Non-Nutritive Syrup",
+      "B": "Sorbitol-Based Syrup",
+      "C": "Inverted Sugar Syrup",
+      "D": "Simple Syrup"
     },
     "answer": "A"
   },
-  "page_206_3": {
-    "question": "What is 'translation'?",
+  "2_page_7_4": {
+    "question": "'Inverted sugar syrup' and 'Sorbitol-Based Syrups' are listed as types of:",
     "options": {
-      "A": "The process where DNA is copied to mRNA.",
-      "B": "The process where the information in mRNA is used to synthesize the corresponding protein.",
-      "C": "The process where DNA is replicated.",
-      "D": "The process where the cell divides."
-    },
-    "answer": "B"
-  },
-  "page_208": {
-    "question": "In transcription, does the enzyme copy both strands of the DNA?",
-    "options": {
-      "A": "Yes, both strands are copied.",
-      "B": "No, transcription involves only one of the two DNA strands (the coding or sense strand).",
-      "C": "It depends on the gene.",
-      "D": "Only the non-coding strand is copied."
-    },
-    "answer": "B"
-  },
-  "page_208_2": {
-    "question": "What enzyme is responsible for transcribing the gene to mRNA?",
-    "options": {
-      "A": "DNA-dependent DNA-polymerase",
-      "B": "DNA-dependent RNA-polymerase",
-      "C": "RNA-dependent DNA-polymerase (Reverse Transcriptase)",
-      "D": "Helicase"
-    },
-    "answer": "B"
-  },
-  "page_208_3": {
-    "question": "Where does RNA polymerase first bind on the DNA?",
-    "options": {
-      "A": "To the 'promoter' region.",
-      "B": "To the 'terminator' region.",
-      "C": "To the start codon.",
-      "D": "To the coding strand."
+      "A": "Syrups",
+      "B": "Honeys",
+      "C": "Mucilages",
+      "D": "Jellies"
     },
     "answer": "A"
   },
-  "page_208_4": {
-    "question": "After binding, RNA polymerase recognizes a '________' which is close to the binding site, and RNA synthesis begins.",
+  "2_page_8": {
+    "question": "What are the only two components of 'Simple syrup'?",
     "options": {
-      "A": "Termination sequence",
-      "B": "Transcription start site",
-      "C": "Replication origin",
-      "D": "Stop codon"
-    },
-    "answer": "B"
-  },
-  "page_209": {
-    "question": "In which direction does RNA-polymerase move along the DNA during transcription?",
-    "options": {
-      "A": "3' -> 5' direction",
-      "B": "5' -> 3' direction",
-      "C": "Both directions simultaneously.",
-      "D": "It does not move."
-    },
-    "answer": "B"
-  },
-  "page_209_2": {
-    "question": "What happens when RNA-polymerase reaches a 'termination sequence'?",
-    "options": {
-      "A": "Both the newly synthesized RNA and the RNA polymerase are released.",
-      "B": "DNA replication begins.",
-      "C": "Translation begins immediately.",
-      "D": "The RNA polymerase moves back to the promoter."
+      "A": "Purified water + sucrose",
+      "B": "Purified water + sorbitol",
+      "C": "Sucrose + medicinal substance",
+      "D": "Water + flavoring"
     },
     "answer": "A"
   },
-  "page_209_3": {
-    "question": "The newly synthesized mRNA strand is ________ to the segment of DNA being transcribed.",
+  "2_page_8_2": {
+    "question": "What is the key component of a 'Medicated syrup'?",
     "options": {
-      "A": "Identical",
-      "B": "Complementary",
-      "C": "Unrelated",
-      "D": "Antiparallel"
-    },
-    "answer": "B"
-  },
-  "page_209_4": {
-    "question": "If a deoxyribonucleotide on the DNA strand contains adenine (A), the corresponding ribonucleotide on the RNA strand will contain...",
-    "options": {
-      "A": "Thymine (T)",
-      "B": "Uracil (U)",
-      "C": "Cytosine (C)",
-      "D": "Guanine (G)"
-    },
-    "answer": "B"
-  },
-  "page_214": {
-    "question": "The 'words' of the genetic messages carried by mRNA are written in a chemical language called the...",
-    "options": {
-      "A": "Genetic code",
-      "B": "Transcription code",
-      "C": "Replication code",
-      "D": "Amino code"
+      "A": "It contains a medicinal substance",
+      "B": "It contains only sucrose",
+      "C": "It contains artificial sweeteners",
+      "D": "It contains flavorings"
     },
     "answer": "A"
   },
-  "page_214_2": {
-    "question": "The genetic code is based upon units called 'mRNA codons'. How many bases make up one codon?",
+  "2_page_8_3": {
+    "question": "What example is given for a 'Medicated syrup'?",
     "options": {
-      "A": "One",
-      "B": "Two",
-      "C": "Three",
-      "D": "Four"
+      "A": "Ephedrine sulphate syrup",
+      "B": "Cocoa syrup",
+      "C": "Orange syrup",
+      "D": "Dlabstic Simple Syrup"
+    },
+    "answer": "A"
+  },
+  "2_page_8_4": {
+    "question": "What is the purpose of Ephedrine sulphate syrup?",
+    "options": {
+      "A": "Treatment of cough",
+      "B": "Sweetening agent",
+      "C": "Flavoring",
+      "D": "For diabetic patients"
+    },
+    "answer": "A"
+  },
+  "2_page_8_5": {
+    "question": "'Flavored syrup' is also known as:",
+    "options": {
+      "A": "non-medicated",
+      "B": "medicated",
+      "C": "artificial",
+      "D": "simple"
+    },
+    "answer": "A"
+  },
+  "2_page_8_6": {
+    "question": "Which of the following is given as an example of a 'Flavored syrup'?",
+    "options": {
+      "A": "Ephedrine sulphate syrup",
+      "B": "Raspberry syrup",
+      "C": "Sorbitol-based syrup",
+      "D": "Inverted sugar syrup"
+    },
+    "answer": "B"
+  },
+  "2_page_8_7": {
+    "question": "Cocoa syrup and Orange syrup are examples of what type of syrup?",
+    "options": {
+      "A": "Simple syrup",
+      "B": "Medicated syrup",
+      "C": "Flavored syrup",
+      "D": "Artificial syrup"
     },
     "answer": "C"
   },
-  "page_214_3": {
-    "question": "During translation, what does each mRNA codon tell a ribosome?",
+  "2_page_9": {
+    "question": "What two components make up 'Inverted sugar syrup'?",
     "options": {
-      "A": "Which DNA base to add.",
-      "B": "Which RNA base to add.",
-      "C": "Which of the 20 different amino acids is to be added.",
-      "D": "When to stop replication."
-    },
-    "answer": "C"
-  },
-  "page_215": {
-    "question": "What is the significance of the codon AUG?",
-    "options": {
-      "A": "It codes for methionine and is also a 'start codon'.",
-      "B": "It is a 'stop codon'.",
-      "C": "It codes for alanine.",
-      "D": "It is not a valid codon."
-    },
-    "answer": "A"
-  },
-  "page_215_2": {
-    "question": "What does the 'start codon' indicate?",
-    "options": {
-      "A": "It always appears at the end of the genetic message.",
-      "B": "It always appears at the beginning of the genetic message.",
-      "C": "It signals the end of transcription.",
-      "D": "It signals the start of DNA replication."
+      "A": "Sucrose and water",
+      "B": "Glucose and fructose",
+      "C": "Sorbitol and glycerol",
+      "D": "Sucrose and saccharin"
     },
     "answer": "B"
   },
-  "page_215_3": {
-    "question": "Which amino acid will always be the *initial* amino acid as protein synthesis begins?",
+  "2_page_9_2": {
+    "question": "How is inverted sugar syrup obtained from sucrose?",
     "options": {
-      "A": "Alanine",
-      "B": "Glycine",
-      "C": "Methionine",
-      "D": "Tryptophan"
-    },
-    "answer": "C"
-  },
-  "page_216": {
-    "question": "What are 'nonsense codons'?",
-    "options": {
-      "A": "Codons for which there are no corresponding amino acids, causing termination (stop).",
-      "B": "Codons that code for multiple amino acids.",
-      "C": "The start codon AUG.",
-      "D": "Codons that are spelled incorrectly."
+      "A": "By hydrolysis",
+      "B": "By agitation",
+      "C": "By percolation",
+      "D": "By adding preservatives"
     },
     "answer": "A"
   },
-  "page_216_2": {
-    "question": "Which three codons are nonsense (stop) codons?",
+  "2_page_9_3": {
+    "question": "What is 'hydrolysis'?",
     "options": {
-      "A": "AUG, UGG, CCC",
-      "B": "UAA, UAG and UGA",
-      "C": "UUU, UUC, UUA",
-      "D": "AAA, GGG, CCC"
+      "A": "A reaction where a molecule breaks down by the addition of water",
+      "B": "A reaction where sugar crystallizes",
+      "C": "The process of dissolving sucrose with heat",
+      "D": "The process of adding preservatives"
+    },
+    "answer": "A"
+  },
+  "2_page_9_4": {
+    "question": "What is the correct chemical formula for the hydrolysis of sucrose?",
+    "options": {
+      "A": "$C_{6}H_{12}O_{6} \\rightarrow C_{12}H_{22}O_{11}$",
+      "B": "$C_{12}H_{22}O_{11} + H_{2}O \\rightarrow C_{6}H_{12}O_{6} + C_{6}H_{12}O_{6}$",
+      "C": "$C_{12}H_{22}O_{11} \\rightarrow 2x C_{6}H_{12}O_{6}$",
+      "D": "$H_{2}O + C_{6}H_{12}O_{6} \\rightarrow C_{12}H_{22}O_{11}$"
     },
     "answer": "B"
   },
-  "page_216_3": {
-    "question": "How many possible codons are there (4 bases taken 3 at a time)?",
+  "2_page_9_5": {
+    "question": "At what temperature is the hydrolysis of sucrose typically maintained?",
     "options": {
-      "A": "16 (4^2)",
-      "B": "20",
-      "C": "61",
-      "D": "64 (4^3)"
+      "A": "$0-10^{\\circ}C$",
+      "B": "$20-30^{\\circ}C$",
+      "C": "$50-60^{\\circ}C$",
+      "D": "$90-100^{\\circ}C$"
+    },
+    "answer": "C"
+  },
+  "2_page_9_6": {
+    "question": "The temperature range of $50-60^{\\circ}C$ is equivalent to:",
+    "options": {
+      "A": "$100-110^{\\circ}F$",
+      "B": "$122-140^{\\circ}F$",
+      "C": "$150-160^{\\circ}F$",
+      "D": "$200-212^{\\circ}F$"
+    },
+    "answer": "B"
+  },
+  "2_page_10": {
+    "question": "How is sorbitol described chemically?",
+    "options": {
+      "A": "A hexa-hydric alcohol",
+      "B": "A monosaccharide",
+      "C": "A disaccharide",
+      "D": "A polymer"
+    },
+    "answer": "A"
+  },
+  "2_page_10_2": {
+    "question": "How is sorbitol made?",
+    "options": {
+      "A": "By hydrolysis of sucrose",
+      "B": "By hydrogenation of glucose",
+      "C": "By extracting from acacia",
+      "D": "By mixing cyclamate and saccharin"
+    },
+    "answer": "B"
+  },
+  "2_page_10_3": {
+    "question": "In what form is sorbitol typically used?",
+    "options": {
+      "A": "A 70% w/w aqueous solution",
+      "B": "A 85% w/v solution",
+      "C": "A 60% w/w solution",
+      "D": "A pure crystalline powder"
+    },
+    "answer": "A"
+  },
+  "2_page_10_4": {
+    "question": "When is a preservative required in a sorbitol solution?",
+    "options": {
+      "A": "Always",
+      "B": "When concentration is > 70%",
+      "C": "When concentration is < 60% w/w",
+      "D": "Never, it is self-preserving"
+    },
+    "answer": "C"
+  },
+  "2_page_10_5": {
+    "question": "What is a key dental advantage of sorbitol?",
+    "options": {
+      "A": "It whitens teeth",
+      "B": "It does not contribute to the formation of dental carries",
+      "C": "It strengthens enamel",
+      "D": "It replaces glucose"
+    },
+    "answer": "B"
+  },
+  "2_page_10_6": {
+    "question": "How is sorbitol metabolized in the body?",
+    "options": {
+      "A": "It is converted to glucose",
+      "B": "It is not metabolized",
+      "C": "It is converted to fructose",
+      "D": "It is converted to saccharin"
+    },
+    "answer": "A"
+  },
+  "2_page_10_7": {
+    "question": "Why can sorbitol be used in non-nutritive vehicles despite being converted to glucose?",
+    "options": {
+      "A": "It is not rapidly absorbed and causes no significant hyperglycemia",
+      "B": "It has zero calories",
+      "C": "It is 200 times sweeter than sucrose",
+      "D": "It is not irritating to the mouth"
+    },
+    "answer": "A"
+  },
+  "2_page_10_8": {
+    "question": "Which of these is a property of sorbitol?",
+    "options": {
+      "A": "Chemically unstable",
+      "B": "Chemically stable and inert",
+      "C": "Irritating to the mouth",
+      "D": "Supports mold growth at 70% w/w"
+    },
+    "answer": "B"
+  },
+  "2_page_11": {
+    "question": "Artificial syrups are intended for which group of patients?",
+    "options": {
+      "A": "Patients with coughs",
+      "B": "Patients with diabetes mellitus",
+      "C": "Patients with gastrointestinal disorders",
+      "D": "Unconscious patients"
+    },
+    "answer": "B"
+  },
+  "2_page_11_2": {
+    "question": "Why are glycerin and propylene glycol not ideal substitutes in non-nutritive syrups?",
+    "options": {
+      "A": "They are glycogenetic substances",
+      "B": "They cause cancer",
+      "C": "They are not sweet",
+      "D": "They support mold growth"
+    },
+    "answer": "A"
+  },
+  "2_page_11_3": {
+    "question": "What does 'glycogenetic' mean?",
+    "options": {
+      "A": "They are converted into glucose in the body",
+      "B": "They are non-nutritive",
+      "C": "They are 200 times sweeter than sucrose",
+      "D": "They are artificial"
+    },
+    "answer": "A"
+  },
+  "2_page_11_4": {
+    "question": "'Dlabstic Simple Syrup' contained 6% cyclamate sodium and 0.6% of what?",
+    "options": {
+      "A": "Saccharin sodium",
+      "B": "Aspartame",
+      "C": "Sorbitol",
+      "D": "Sucrose"
+    },
+    "answer": "A"
+  },
+  "2_page_11_5": {
+    "question": "Why was cyclamate and saccharin use discontinued or limited?",
+    "options": {
+      "A": "Studies showed cyclamate could produce cancer",
+      "B": "They were not sweet enough",
+      "C": "They were too expensive",
+      "D": "They were glycogenetic"
+    },
+    "answer": "A"
+  },
+  "2_page_11_6": {
+    "question": "What sweetener is mentioned as being used now, which is about 200 times sweeter than sucrose?",
+    "options": {
+      "A": "Sorbitol",
+      "B": "Saccharin",
+      "C": "Cyclamate",
+      "D": "Aspartame (implied)"
     },
     "answer": "D"
   },
-  "page_216_4": {
-    "question": "How many codons correspond to amino acids?",
+  "2_page_11_7": {
+    "question": "Artificial syrups are also known as:",
     "options": {
-      "A": "20",
-      "B": "64",
-      "C": "61 (64 total - 3 stop codons)",
-      "D": "3"
+      "A": "Non-Nutritive Syrup",
+      "B": "Medicated Syrup",
+      "C": "Simple Syrup",
+      "D": "Inverted Sugar Syrup"
+    },
+    "answer": "A"
+  },
+  "2_page_12": {
+    "question": "Which of the following is NOT listed as a method for preparing syrup?",
+    "options": {
+      "A": "Solution with heat",
+      "B": "Agitation without heat",
+      "C": "Percolation",
+      "D": "Hydrolysis"
+    },
+    "answer": "D"
+  },
+  "2_page_12_2": {
+    "question": "What does the choice of the proper preparation method for syrup depend on?",
+    "options": {
+      "A": "The physical and chemical characteristics of the substances",
+      "B": "The cost of the equipment",
+      "C": "The desired color",
+      "D": "The type of preservative used"
+    },
+    "answer": "A"
+  },
+  "2_page_12_3": {
+    "question": "How many methods of syrup preparation are listed on page 12?",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
     },
     "answer": "C"
   },
-  "page_216_5": {
-    "question": "Why is the genetic code described as slightly 'redundant'?",
+  "2_page_13": {
+    "question": "When is the 'Solution with heat' method used?",
     "options": {
-      "A": "Because some amino acids are coded for by more than one codon.",
-      "B": "Because some codons do not code for any amino acid.",
-      "C": "Because the start codon is also an amino acid codon.",
-      "D": "Because it is the same in all organisms."
-    },
-    "answer": "A"
-  },
-  "page_218": {
-    "question": "Decoding the mRNA base sequence into an amino acid sequence is accomplished by tRNA molecules and which set of enzymes?",
-    "options": {
-      "A": "Amino-acyl synthetases",
-      "B": "RNA polymerases",
-      "C": "DNA polymerases",
-      "D": "Ribosomes"
-    },
-    "answer": "A"
-  },
-  "page_218_2": {
-    "question": "What are tRNA molecules?",
-    "options": {
-      "A": "Small, single-stranded nucleic acids (73-93 nucleotides).",
-      "B": "Large, double-stranded DNA molecules.",
-      "C": "Proteins that carry amino acids.",
-      "D": "Components of the ribosome."
-    },
-    "answer": "A"
-  },
-  "page_219": {
-    "question": "What causes the tRNA molecule to fold into a structure with loops and stems (often drawn as a cloverleaf)?",
-    "options": {
-      "A": "Attachment to the ribosome.",
-      "B": "Internal complementary base sequences forming short double-stranded regions.",
-      "C": "The amino acid attached to it.",
-      "D": "Its interaction with mRNA."
+      "A": "When the constituent is volatile or injured by heat",
+      "B": "When the constituent is NOT volatile or injured by heat",
+      "C": "When a slow process is desired",
+      "D": "When using artificial sweeteners"
     },
     "answer": "B"
   },
-  "page_219_2": {
-    "question": "What is the 'Anticodon' on a tRNA molecule?",
+  "2_page_13_2": {
+    "question": "What is the main advantage of the 'Solution with heat' method?",
     "options": {
-      "A": "A sequence of 3 bases that can base-pair with a codon sequence in the mRNA.",
-      "B": "The site where the amino acid attaches.",
-      "C": "The site recognized by the aminoacyl tRNA synthetase.",
-      "D": "The start signal for translation."
-    },
-    "answer": "A"
-  },
-  "page_220": {
-    "question": "Where does the amino acid attach to the tRNA molecule?",
-    "options": {
-      "A": "At the anticodon loop.",
-      "B": "At the 3'-terminus of the tRNA molecule.",
-      "C": "At the 5'-terminus of the tRNA molecule.",
-      "D": "At the recognition region."
+      "A": "It prevents inversion",
+      "B": "It is rapid",
+      "C": "It works for volatile components",
+      "D": "It produces a lighter-colored syrup"
     },
     "answer": "B"
   },
-  "page_220_2": {
-    "question": "What enzyme matches the correct amino acid with the tRNA anticodon?",
+  "2_page_13_3": {
+    "question": "Why is 'excessive heating' of syrups at boiling temperature undesirable?",
     "options": {
-      "A": "A specific aminoacyl tRNA synthetase",
-      "B": "RNA polymerase",
-      "C": "Ribosome",
-      "D": "DNA polymerase"
+      "A": "It causes crystallization",
+      "B": "It causes more or less inversion of sucrose",
+      "C": "It destroys the flavorings",
+      "D": "It makes the syrup less sweet"
+    },
+    "answer": "B"
+  },
+  "2_page_13_4": {
+    "question": "What is an increased tendency associated with the inversion of sucrose from excessive heat?",
+    "options": {
+      "A": "To ferment",
+      "B": "To crystallize",
+      "C": "To lose color",
+      "D": "To become more stable"
     },
     "answer": "A"
   },
-  "page_221": {
-    "question": "What provides the necessary distinction for the aminoacyl tRNA synthetase to recognize the correct tRNA?",
+  "2_page_13_5": {
+    "question": "In the 'Solution with heat' method, what is done after the sucrose is dissolved and heated?",
     "options": {
-      "A": "The anticodon.",
-      "B": "The amino acid attachment site.",
-      "C": "The recognition site (region).",
-      "D": "The length of the tRNA."
+      "A": "It is strained, and sufficient water is added",
+      "B": "It is immediately bottled",
+      "C": "It is agitated for 12 hours",
+      "D": "It is passed through a percolator"
+    },
+    "answer": "A"
+  },
+  "2_page_14": {
+    "question": "Why does heating a syrup make it sweeter and darker?",
+    "options": {
+      "A": "Because levulose is sweeter than sucrose and causes darkening",
+      "B": "Because dextrose is sweeter than sucrose and causes darkening",
+      "C": "Because the heat caramelizes the sugar",
+      "D": "Because water evaporates, concentrating the sugar"
+    },
+    "answer": "A"
+  },
+  "2_page_14_2": {
+    "question": "According to page 14, inversion of sucrose produces what two substances?",
+    "options": {
+      "A": "Dextrose + Levulose",
+      "B": "Sorbitol + Glycerol",
+      "C": "Saccharin + Cyclamate",
+      "D": "Propylene Glycol + Water"
+    },
+    "answer": "A"
+  },
+  "2_page_14_3": {
+    "question": "Which component of invert sugar is sweeter than sucrose and causes darkening?",
+    "options": {
+      "A": "Dextrose",
+      "B": "Levulose",
+      "C": "Sucrose",
+      "D": "The heat itself"
+    },
+    "answer": "B"
+  },
+  "2_page_14_4": {
+    "question": "What is the term for the reaction where sucrose is broken down into dextrose and levulose?",
+    "options": {
+      "A": "Inversion",
+      "B": "Percolation",
+      "C": "Glycogenesis",
+      "D": "Agitation"
+    },
+    "answer": "A"
+  },
+  "2_page_15": {
+    "question": "When is the 'Agitation without heat' method used?",
+    "options": {
+      "A": "When the component is NOT volatile",
+      "B": "When heat would cause the loss of a volatile constituent",
+      "C": "When inversion of sucrose is desired",
+      "D": "When a rapid process is needed"
+    },
+    "answer": "B"
+  },
+  "2_page_15_2": {
+    "question": "Besides protecting volatile components, what is the other reason to use 'Agitation without heat'?",
+    "options": {
+      "A": "To avoid the heat-induced conversion of sucrose",
+      "B": "To encourage heat-induced conversion",
+      "C": "To make the syrup darker",
+      "D": "To dissolve the sugar faster"
+    },
+    "answer": "A"
+  },
+  "2_page_15_3": {
+    "question": "What size bottle is recommended for the 'Agitation without heat' method?",
+    "options": {
+      "A": "Exactly the size required",
+      "B": "About twice the size required",
+      "C": "Half the size required",
+      "D": "A glass percolator"
+    },
+    "answer": "B"
+  },
+  "2_page_15_4": {
+    "question": "Why is a bottle twice the size required used?",
+    "options": {
+      "A": "To permit active agitation and rapid solution",
+      "B": "To prevent contamination",
+      "C": "To allow for heating",
+      "D": "To prevent crystallization"
+    },
+    "answer": "A"
+  },
+  "2_page_15_5": {
+    "question": "What is important about the bottle during the 'Agitation without heat' process?",
+    "options": {
+      "A": "Stoppering the bottle",
+      "B": "Leaving the bottle open",
+      "C": "Heating the bottle",
+      "D": "Cooling the bottle"
+    },
+    "answer": "A"
+  },
+  "2_page_16": {
+    "question": "What is the 'Percolation' method of preparing syrup?",
+    "options": {
+      "A": "Vigorously shaking sucrose in a bottle",
+      "B": "Heating sucrose and water",
+      "C": "Passing an aqueous solution slowly through a bed of sucrose",
+      "D": "Using hydrolysis to create invert sugar"
     },
     "answer": "C"
   },
-  "page_221_2": {
-    "question": "When an amino acid becomes attached to a tRNA molecule, the tRNA is said to be...",
+  "2_page_16_2": {
+    "question": "What kind of sugar MUST be used for percolation?",
     "options": {
-      "A": "Acylated (or charged)",
-      "B": "Translated",
-      "C": "Transcribed",
-      "D": "Replicated"
+      "A": "A coarse granular sugar",
+      "B": "A fine powder sugar",
+      "C": "Levulose",
+      "D": "Sorbitol"
     },
     "answer": "A"
   },
-  "page_223": {
-    "question": "What are the three stages of protein synthesis (translation)?",
+  "2_page_16_3": {
+    "question": "What happens if fine sugar is used in percolation?",
     "options": {
-      "A": "Initiation, Elongation, and Termination",
-      "B": "Replication, Transcription, and Translation",
-      "C": "Binding, Pairing, and Releasing",
-      "D": "Lag, Log, and Stationary"
-    },
-    "answer": "A"
-  },
-  "page_223_2": {
-    "question": "Which of the following is a main feature of the 'initiation' step?",
-    "options": {
-      "A": "Binding of ribosomes to the mRNA.",
-      "B": "Joining together two amino acids by peptide bond formation.",
-      "C": "Dissociation of the completed protein.",
-      "D": "Movement of the mRNA along the ribosome."
-    },
-    "answer": "A"
-  },
-  "page_223_3": {
-    "question": "Recognition of the initiation codon occurs during which stage?",
-    "options": {
-      "A": "Initiation",
-      "B": "Elongation",
-      "C": "Termination",
-      "D": "Transcription"
-    },
-    "answer": "A"
-  },
-  "page_224": {
-    "question": "Joining together amino acids by peptide bond formation occurs during which stage?",
-    "options": {
-      "A": "Initiation",
-      "B": "Elongation",
-      "C": "Termination",
-      "D": "Replication"
-    },
-    "answer": "B"
-  },
-  "page_224_2": {
-    "question": "Moving the mRNA and ribosome relative to each other occurs during which stage?",
-    "options": {
-      "A": "Initiation",
-      "B": "Elongation",
-      "C": "Termination",
-      "D": "Transcription"
-    },
-    "answer": "B"
-  },
-  "page_224_3": {
-    "question": "Dissociation of the completed protein and release of ribosomes occurs during which stage?",
-    "options": {
-      "A": "Initiation",
-      "B": "Elongation",
-      "C": "Termination",
-      "D": "Replication"
+      "A": "It will dissolve too quickly",
+      "B": "It will not dissolve",
+      "C": "It will coalesce into a compact mass",
+      "D": "It will cause inversion"
     },
     "answer": "C"
   },
-  "page_226": {
-    "question": "What is the function of ribosomes in protein synthesis?",
+  "2_page_16_4": {
+    "question": "In the percolation method, what is the 'bed' in the percolator made of?",
     "options": {
-      "A": "They bring together mRNA and charged tRNA molecules in the proper orientation for translation.",
-      "B": "They transcribe DNA into mRNA.",
-      "C": "They replicate the DNA.",
-      "D": "They attach amino acids to tRNA."
+      "A": "Crystalline sucrose",
+      "B": "Gums",
+      "C": "Acacia",
+      "D": "Glass beads"
     },
     "answer": "A"
   },
-  "page_226_2": {
-    "question": "What is the size of a bacterial ribosome?",
+  "2_page_17": {
+    "question": "How is Syrup USP (85%w/v) described in terms of preservation?",
     "options": {
-      "A": "70S",
-      "B": "80S",
-      "C": "30S",
-      "D": "50S"
+      "A": "It is self-preserved",
+      "B": "It always requires a preservative",
+      "C": "It is an excellent medium for microorganisms",
+      "D": "It must be stored above 25°C"
     },
     "answer": "A"
   },
-  "page_226_3": {
-    "question": "What are the two subunits of a bacterial ribosome?",
+  "2_page_17_2": {
+    "question": "What kind of sucrose solution is an excellent medium for microorganisms?",
     "options": {
-      "A": "One 30S subunit and one 50S subunit.",
-      "B": "One 40S subunit and one 60S subunit.",
-      "C": "Two 30S subunits.",
-      "D": "Two 50S subunits."
+      "A": "Dilute sucrose solutions",
+      "B": "85% w/v solutions",
+      "C": "Concentrated (>85%) solutions",
+      "D": "Invert sugar solutions"
     },
     "answer": "A"
   },
-  "page_226_4": {
-    "question": "What type of rRNA molecule is found in the 30S subunit?",
+  "2_page_17_3": {
+    "question": "What is the maximum recommended storage temperature for syrups?",
     "options": {
-      "A": "16S rRNA",
-      "B": "23S rRNA",
-      "C": "5S rRNA",
-      "D": "tRNA"
+      "A": "$25^{\\circ}$ C",
+      "B": "$30^{\\circ}$ C",
+      "C": "$50^{\\circ}$ C",
+      "D": "$0^{\\circ}$ C"
     },
     "answer": "A"
   },
-  "page_226_5": {
-    "question": "What types of rRNA molecules are found in the 50S subunit?",
+  "2_page_17_4": {
+    "question": "Which of the following is listed as a preservative that can be added to syrups?",
     "options": {
-      "A": "One 16S rRNA",
-      "B": "One 23S rRNA and one 5S rRNA",
-      "C": "Only 23S rRNA",
-      "D": "Only 5S rRNA"
-    },
-    "answer": "B"
-  },
-  "page_227": {
-    "question": "What is 'polycistronic mRNA'?",
-    "options": {
-      "A": "mRNA molecules in prokaryotes that often contain information for the synthesis of several proteins.",
-      "B": "mRNA molecules that contain information for only one protein.",
-      "C": "mRNA molecules found only in eukaryotes.",
-      "D": "A type of ribosomal RNA."
+      "A": "Methyl paraben (0.1%)",
+      "B": "Aspartame (0.1%)",
+      "C": "Sucrose (0.1-0.2%)",
+      "D": "Levulose (0.1-0.2%)"
     },
     "answer": "A"
   },
-  "page_227_2": {
-    "question": "What kind of proteins do polycistronic mRNA molecules often encode?",
+  "2_page_17_5": {
+    "question": "What is the recommended concentration for Benzoic acid or Sodium benzoate when used as a preservative?",
     "options": {
-      "A": "Random, unrelated proteins.",
-      "B": "Different proteins that are required for a specific metabolic pathway.",
-      "C": "Only structural proteins.",
-      "D": "Only enzymes."
-    },
-    "answer": "B"
-  },
-  "page_228": {
-    "question": "If an mRNA molecule is polycistronic, what might happen after the ribosome encounters the stop codon for the first protein?",
-    "options": {
-      "A": "The ribosome always dissociates completely.",
-      "B": "If the next start codon is close, the ribosome might reform an initiation complex and translate the next protein.",
-      "C": "The ribosome skips the next protein sequence.",
-      "D": "The mRNA is immediately degraded."
-    },
-    "answer": "B"
-  },
-  "page_230": {
-    "question": "What is an 'operon'?",
-    "options": {
-      "A": "A segment of DNA which has several structural genes coding for proteins with closely related functions.",
-      "B": "A single structural gene.",
-      "C": "A repressor protein.",
-      "D": "A type of mRNA."
+      "A": "0.1-0.2%",
+      "B": "0.1%",
+      "C": "0.5%",
+      "D": "1.0%"
     },
     "answer": "A"
   },
-  "page_230_2": {
-    "question": "The proteins coded by the Lac operon are all active in what process?",
+  "2_page_17_6": {
+    "question": "Why is the concentration of sucrose in syrup 'critical'?",
     "options": {
-      "A": "Tryptophan synthesis",
-      "B": "Lactose metabolism",
-      "C": "DNA replication",
-      "D": "Flagellar synthesis"
-    },
-    "answer": "B"
-  },
-  "page_230_3": {
-    "question": "What regulates the expression (transcription and translation) of the structural genes in an operon?",
-    "options": {
-      "A": "A common mechanism, the operator.",
-      "B": "Each gene is regulated independently.",
-      "C": "The promoter only.",
-      "D": "The repressor protein only."
+      "A": "In the control of microorganism's growth",
+      "B": "For the taste",
+      "C": "For the color",
+      "D": "For the inversion process"
     },
     "answer": "A"
   },
-  "page_230_4": {
-    "question": "How does the operator site control the genes inside the operon?",
+  "2_page_18": {
+    "question": "What is the first step (step 1) listed in the text for packaging of syrups?",
     "options": {
-      "A": "By its attachment or detachment to a repressor protein.",
-      "B": "By changing the DNA sequence.",
-      "C": "By binding RNA polymerase directly.",
-      "D": "By coding for the proteins itself."
+      "A": "Bottles are rinsed though Air-jet cleaning",
+      "B": "Filling machines fill the bottles",
+      "C": "Capping is done on bottle",
+      "D": "Details are printed on bottles"
     },
     "answer": "A"
   },
-  "page_230_5": {
-    "question": "The structural genes of an operon are usually transcribed as what type of mRNA?",
+  "2_page_18_2": {
+    "question": "According to the diagram, what step comes immediately after 'Sealing'?",
     "options": {
-      "A": "Monocistronic mRNA",
-      "B": "Polycistronic mRNA",
-      "C": "tRNA",
-      "D": "rRNA"
-    },
-    "answer": "B"
-  },
-  "page_230_6": {
-    "question": "What is a 'structural gene'?",
-    "options": {
-      "A": "Any gene that codes for a specific protein.",
-      "B": "A gene that codes for a repressor protein.",
-      "C": "The operator site.",
-      "D": "The promoter site."
+      "A": "Capping",
+      "B": "Coding",
+      "C": "Labeling",
+      "D": "Filling"
     },
     "answer": "A"
   },
-  "page_231": {
-    "question": "Where is the 'operator site' located?",
+  "2_page_18_3": {
+    "question": "According to the diagram, what step comes immediately before 'Wrapping'?",
     "options": {
-      "A": "It precedes the structural genes and overlaps with the promoter site.",
-      "B": "It is located after the structural genes.",
-      "C": "It is located far away from the operon.",
-      "D": "It is within one of the structural genes."
+      "A": "Coding",
+      "B": "Capping",
+      "C": "Sealing",
+      "D": "Labeling"
+    },
+    "answer": "D"
+  },
+  "2_page_18_4": {
+    "question": "What is step 3 in the packaging description?",
+    "options": {
+      "A": "Filling machines with their automatic piston fill the bottles",
+      "B": "Bottles are rinsed with Air-jet cleaning",
+      "C": "Capping is done",
+      "D": "Details are printed on bottles"
     },
     "answer": "A"
   },
-  "page_231_2": {
-    "question": "What happens when the operator site is blocked by the attachment of the repressor protein?",
+  "2_page_18_5": {
+    "question": "What is bound over the neck of the bottle for secure sealing (step 5)?",
     "options": {
-      "A": "Transcription increases.",
-      "B": "The promoter site is also blocked, preventing RNA polymerase attachment and blocking transcription.",
-      "C": "RNA polymerase binds more tightly.",
-      "D": "The structural genes are translated faster."
-    },
-    "answer": "B"
-  },
-  "page_231_3": {
-    "question": "What is a 'regulator gene'?",
-    "options": {
-      "A": "The structural gene that codes for the synthesis of a repressor protein.",
-      "B": "The operator site.",
-      "C": "The promoter site.",
-      "D": "One of the structural genes within the operon."
+      "A": "Plastic or aluminum capsules",
+      "B": "A paper label",
+      "C": "A barcode",
+      "D": "A rubber stopper"
     },
     "answer": "A"
   },
-  "page_231_4": {
-    "question": "Where is the regulator gene typically located?",
+  "2_page_18_6": {
+    "question": "What information is printed on the bottles in step 6?",
     "options": {
-      "A": "Inside the operon, next to the operator.",
-      "B": "Inside the operon, at the end.",
-      "C": "Outside the operon.",
-      "D": "Within the promoter."
+      "A": "Packaging date & expiry date",
+      "B": "The formula of the syrup",
+      "C": "The name of the capper",
+      "D": "The storage temperature"
+    },
+    "answer": "A"
+  },
+  "2_page_18_7": {
+    "question": "In the diagram, what is the step between 'Capping' and 'Labeling'?",
+    "options": {
+      "A": "Coding",
+      "B": "Filling",
+      "C": "Sealing",
+      "D": "Wrapping"
+    },
+    "answer": "A"
+  },
+  "2_page_19": {
+    "question": "What is the definition of 'Shelf life'?",
+    "options": {
+      "A": "The length of time a product may be stored without becoming unsuitable for use",
+      "B": "The time it takes to package a product",
+      "C": "The time it takes for sugar to invert",
+      "D": "The time a product can be heated"
+    },
+    "answer": "A"
+  },
+  "2_page_19_2": {
+    "question": "What substance provides 'more powerful preserving qualities' and a 'longer shelf life'?",
+    "options": {
+      "A": "Invert sugar",
+      "B": "Sucrose",
+      "C": "Sorbitol",
+      "D": "Preservatives like methyl paraben"
+    },
+    "answer": "A"
+  },
+  "2_page_19_3": {
+    "question": "What is the approximate shelf life of partial inverts?",
+    "options": {
+      "A": "One week",
+      "B": "One month",
+      "C": "Six months",
+      "D": "Six years"
     },
     "answer": "C"
   },
-  "page_233": {
-    "question": "In 'Regulation by Repression', what often regulates biosynthetic reactions?",
+  "2_page_19_4": {
+    "question": "How can crystallized invert sugar solutions be restored to their liquid state?",
     "options": {
-      "A": "The starting substrate.",
-      "B": "The end product of the reactions.",
-      "C": "The temperature.",
-      "D": "The availability of oxygen."
-    },
-    "answer": "B"
-  },
-  "page_233_2": {
-    "question": "When a high concentration of the end product is present, what happens to the genes coding for the enzymes?",
-    "options": {
-      "A": "They are turned on (expressed more).",
-      "B": "They are turned off (repressed).",
-      "C": "They are mutated.",
-      "D": "They are deleted."
-    },
-    "answer": "B"
-  },
-  "page_233_3": {
-    "question": "In this system, what is the end product called when it interacts with the repressor protein?",
-    "options": {
-      "A": "Corepressor",
-      "B": "Inducer",
-      "C": "Operator",
-      "D": "Promoter"
+      "A": "By gently heating",
+      "B": "By vigorous agitation",
+      "C": "By adding more water",
+      "D": "By adding a preservative"
     },
     "answer": "A"
   },
-  "page_233_4": {
-    "question": "What does the corepressor-repressor complex bind to?",
+  "2_page_20": {
+    "question": "How is 'Honey' defined?",
     "options": {
-      "A": "The promoter site",
-      "B": "The operator site",
-      "C": "RNA polymerase",
-      "D": "The structural genes"
-    },
-    "answer": "B"
-  },
-  "page_233_5": {
-    "question": "What happens when the concentration of the end product (corepressor) becomes low?",
-    "options": {
-      "A": "The repressor protein binds more tightly to the operator.",
-      "B": "The repressor protein cannot bind to the operator site, and transcription proceeds.",
-      "C": "Transcription is permanently blocked.",
-      "D": "The operator site is deleted."
-    },
-    "answer": "B"
-  },
-  "page_234": {
-    "question": "What is given as an example of a repressible operon?",
-    "options": {
-      "A": "The tryptophan operon of E. coli.",
-      "B": "The lactose operon of E. coli.",
-      "C": "The flagellar operon of Salmonella.",
-      "D": "The galactose operon of E. coli."
+      "A": "A secretion deposited in the honeycomb of the bee",
+      "B": "A solution of sucrose and water",
+      "C": "An extract from the acacia plant",
+      "D": "A type of non-nutritive sweetener"
     },
     "answer": "A"
   },
-  "page_234_2": {
-    "question": "In the tryptophan operon, when does the repressor protein bind to the operator site?",
+  "2_page_20_2": {
+    "question": "Honey is described as a thick liquid preparation similar to:",
     "options": {
-      "A": "Only when tryptophan concentration is low.",
-      "B": "Only when tryptophan is present in the cell at high concentration.",
-      "C": "It is always bound.",
-      "D": "It never binds."
-    },
-    "answer": "B"
-  },
-  "page_234_3": {
-    "question": "What happens to the tryptophan operon when intracellular tryptophan level is low?",
-    "options": {
-      "A": "The operon is turned off.",
-      "B": "The operon is turned on and enzymes for tryptophan synthesis are produced.",
-      "C": "The repressor protein binds tightly.",
-      "D": "The operator is deleted."
-    },
-    "answer": "B"
-  },
-  "page_237": {
-    "question": "In 'Regulation by Induction', when is an inducible operon switched on?",
-    "options": {
-      "A": "In the presence of the end product.",
-      "B": "In the presence of the substrate of the enzyme(s) coded for by the operon.",
-      "C": "When the repressor protein binds the operator.",
-      "D": "When nutrients are low."
-    },
-    "answer": "B"
-  },
-  "page_237_2": {
-    "question": "When is an inducible operon shut off?",
-    "options": {
-      "A": "In the presence of the substrate.",
-      "B": "In the absence of the substrate.",
-      "C": "When RNA polymerase binds.",
-      "D": "When the end product is low."
-    },
-    "answer": "B"
-  },
-  "page_237_3": {
-    "question": "In an inducible system, how does the repressor protein behave in the *absence* of the substrate?",
-    "options": {
-      "A": "It shuts off transcription by attaching to the operator site.",
-      "B": "It cannot bind the operator site.",
-      "C": "It activates transcription.",
-      "D": "It is not produced."
+      "A": "Syrups",
+      "B": "Mucilage",
+      "C": "Jellies",
+      "D": "Elixirs"
     },
     "answer": "A"
   },
-  "page_238": {
-    "question": "In an inducible system, what happens in the *presence* of the substrate?",
+  "2_page_20_3": {
+    "question": "When was honey most widely used as a sweetening agent?",
     "options": {
-      "A": "The repressor protein binds tightly to the operator.",
-      "B": "The repressor protein fails to bind to the operator site and the operon is turned on.",
-      "C": "Transcription is permanently shut off.",
-      "D": "The substrate binds to the operator."
-    },
-    "answer": "B"
-  },
-  "page_238_2": {
-    "question": "What is the substrate called in this case?",
-    "options": {
-      "A": "A corepressor",
-      "B": "An inducer",
-      "C": "An operator",
-      "D": "A promoter"
-    },
-    "answer": "B"
-  },
-  "page_238_3": {
-    "question": "What is a well-known example of a bacterial inducible operon?",
-    "options": {
-      "A": "The lactose metabolism operon (Lac operon) of E. coli.",
-      "B": "The tryptophan operon of E. coli.",
-      "C": "The flagellar operon of Salmonella.",
-      "D": "The histidine operon of E. coli."
+      "A": "Before sugar was available",
+      "B": "After 2000",
+      "C": "In diabetic patients",
+      "D": "In medicated preparations"
     },
     "answer": "A"
   },
-  "page_238_4": {
-    "question": "The Lac operon consists of an operator, a promoter, and how many adjacent structural genes?",
+  "2_page_21": {
+    "question": "How is 'Mucilage' described?",
     "options": {
-      "A": "One",
-      "B": "Two",
-      "C": "Three",
-      "D": "Five"
+      "A": "Thick, viscid, adhesive liquids",
+      "B": "Sweet, saturated solutions",
+      "C": "Non-aqueous solutions",
+      "D": "Jelly-like preparations"
+    },
+    "answer": "A"
+  },
+  "2_page_21_2": {
+    "question": "How is mucilage produced?",
+    "options": {
+      "A": "By extracting from vegetable substances like acacia or tragacanth",
+      "B": "From the honeycomb of the bee",
+      "C": "By inverting sucrose",
+      "D": "By hydrogenating glucose"
+    },
+    "answer": "A"
+  },
+  "2_page_21_3": {
+    "question": "What is the primary use of mucilage listed?",
+    "options": {
+      "A": "As a suspending agent for insoluble substances",
+      "B": "As a sweetening agent",
+      "C": "As a topical anesthetic",
+      "D": "As a lubricant"
+    },
+    "answer": "A"
+  },
+  "2_page_21_4": {
+    "question": "Why is mucilage a good suspending agent?",
+    "options": {
+      "A": "Its viscosity prevent immediate sedimentation",
+      "B": "It is adhesive",
+      "C": "It is extracted from vegetables",
+      "D": "It decomposes quickly"
+    },
+    "answer": "A"
+  },
+  "2_page_21_5": {
+    "question": "What is a major disadvantage of mucilage?",
+    "options": {
+      "A": "It is liable to decomposition and should be immediately used",
+      "B": "It is not viscid",
+      "C": "It causes sedimentation",
+      "D": "It cannot be extracted"
+    },
+    "answer": "A"
+  },
+  "2_page_21_6": {
+    "question": "What are acacia and tragacanth examples of?",
+    "options": {
+      "A": "Vegetable substances containing mucilaginous principle",
+      "B": "Artificial sweeteners",
+      "C": "Preservatives",
+      "D": "Non-aqueous solvents"
+    },
+    "answer": "A"
+  },
+  "2_page_22": {
+    "question": "How are 'Jellys' defined?",
+    "options": {
+      "A": "Preparations having a jelly-like consistency",
+      "B": "Thick, viscid, adhesive liquids",
+      "C": "Sweet, saturated aqueous solutions",
+      "D": "Non-aqueous solutions"
+    },
+    "answer": "A"
+  },
+  "2_page_22_2": {
+    "question": "Like mucilage, jellies are also prepared from:",
+    "options": {
+      "A": "Gums",
+      "B": "Honey",
+      "C": "Sucrose",
+      "D": "Sorbitol"
+    },
+    "answer": "A"
+  },
+  "2_page_22_3": {
+    "question": "What is a primary use for jellies?",
+    "options": {
+      "A": "As lubricants for surgical gloves and catheters",
+      "B": "As a sweetening agent",
+      "C": "As a suspending agent",
+      "D": "As a vehicle for cough syrup"
+    },
+    "answer": "A"
+  },
+  "2_page_22_4": {
+    "question": "What is Lidocaine HCl Jelly USP used for?",
+    "options": {
+      "A": "As a topical anesthetic",
+      "B": "As a lubricant for surgical gloves",
+      "C": "As a sweetening agent",
+      "D": "As a suspending agent"
+    },
+    "answer": "A"
+  },
+  "2_page_23": {
+    "question": "What is the title shown on page 23?",
+    "options": {
+      "A": "Pharmaceutical Solution, Lecture 3",
+      "B": "Pharmaceutical Solution, Lecture 2",
+      "C": "Non-Aqueous Solutions",
+      "D": "Viscid Aqueous Solutions"
+    },
+    "answer": "A"
+  },
+  "2_page_24": {
+    "question": "What is a 'Non-aqueous solution'?",
+    "options": {
+      "A": "A solution using any solvent other than water",
+      "B": "A solution using only water",
+      "C": "A viscid solution",
+      "D": "A solid preparation"
+    },
+    "answer": "A"
+  },
+  "2_page_24_2": {
+    "question": "What is a key requirement for a non-aqueous solvent?",
+    "options": {
+      "A": "It must not exert pharmacological activity by its own",
+      "B": "It must be viscid",
+      "C": "It must be sweet",
+      "D": "It must be volatile"
+    },
+    "answer": "A"
+  },
+  "2_page_24_3": {
+    "question": "When is a non-aqueous solution used?",
+    "options": {
+      "A": "When the drug is unstable in an aqueous system",
+      "B": "When the drug is highly soluble in water",
+      "C": "When a rapid onset of action is needed",
+      "D": "When the patient is unconscious"
+    },
+    "answer": "A"
+  },
+  "2_page_24_4": {
+    "question": "Non-aqueous solutions are also used when what type of therapy is needed?",
+    "options": {
+      "A": "(I.M) depot therapy",
+      "B": "Oral therapy",
+      "C": "Topical anesthesia",
+      "D": "Nasal irrigation"
+    },
+    "answer": "A"
+  },
+  "2_page_25": {
+    "question": "Which of the following is NOT listed as a desired property of non-aqueous solvents?",
+    "options": {
+      "A": "Non-irritant",
+      "B": "Non-toxic",
+      "C": "Inert",
+      "D": "Pharmacologically active"
+    },
+    "answer": "D"
+  },
+  "2_page_25_2": {
+    "question": "What is a disadvantage of some non-aqueous solvents like acetone and benzene?",
+    "options": {
+      "A": "They are not used for internal products",
+      "B": "They are not inert",
+      "C": "They are too viscous",
+      "D": "They are unstable"
+    },
+    "answer": "A"
+  },
+  "2_page_25_3": {
+    "question": "Which of the following is listed as an example of a non-aqueous solvent?",
+    "options": {
+      "A": "Fixed oils of vegetable origin",
+      "B": "Aromatic water",
+      "C": "Purified water",
+      "D": "Tap water"
+    },
+    "answer": "A"
+  },
+  "2_page_25_4": {
+    "question": "Glycols and glycerol are examples of what type of non-aqueous solvent?",
+    "options": {
+      "A": "Fixed oils",
+      "B": "Alcohols",
+      "C": "Polyhydric Alcohols",
+      "D": "Ethers"
     },
     "answer": "C"
   },
-  "page_241": {
-    "question": "What are 'Transposable elements'?",
+  "2_page_25_5": {
+    "question": "Which of these is NOT listed as an example of a non-aqueous solvent?",
     "options": {
-      "A": "Small DNA sequences (transposons, jumping genes) which can jump from one region to another or invert themselves.",
-      "B": "Plasmids that carry antibiotic resistance.",
-      "C": "Operator sites in an operon.",
-      "D": "Proteins involved in DNA replication."
+      "A": "Liquid paraffin",
+      "B": "Dimethyl sulphoxide (DMSO)",
+      "C": "Xylene",
+      "D": "Sodium benzoate"
+    },
+    "answer": "D"
+  },
+  "2_page_25_6": {
+    "question": "A disadvantage of non-aqueous solvents is that they have 'Limited' use for:",
+    "options": {
+      "A": "Parental products",
+      "B": "Topical products",
+      "C": "Internal products",
+      "D": "Oral products"
     },
     "answer": "A"
   },
-  "page_241_2": {
-    "question": "What are other names for transposable elements?",
+  "2_page_26": {
+    "question": "Which of the following is given as an example of a 'Fixed oil of vegetable origin'?",
     "options": {
-      "A": "Transposons, Insertion Sequences, or Jumping Genes",
-      "B": "Operons, Promoters, or Operators",
-      "C": "Plasmids, Episomes, or Vectors",
-      "D": "Codons, Anticodons, or Genes"
+      "A": "Sesame oil",
+      "B": "Liquid paraffin",
+      "C": "Acetone",
+      "D": "Glycerol"
     },
     "answer": "A"
   },
-  "page_241_3": {
-    "question": "How can the insertion or removal of these sequences affect a gene?",
+  "2_page_26_2": {
+    "question": "What is another name for 'Fixed oil'?",
     "options": {
-      "A": "It alters the process of transcription and gene expression.",
-      "B": "It always destroys the gene.",
-      "C": "It has no effect on the gene.",
-      "D": "It causes the gene to replicate faster."
+      "A": "Non-volatile oil",
+      "B": "Volatile oil",
+      "C": "Mineral oil",
+      "D": "Alcohol"
     },
     "answer": "A"
   },
-  "page_241_4": {
-    "question": "What process in *Salmonella* is regulated by a transposon?",
+  "2_page_26_3": {
+    "question": "What is the main disadvantage of fixed oils?",
     "options": {
-      "A": "Lactose metabolism.",
-      "B": "Tryptophan synthesis.",
-      "C": "The expression of two different types of flagella (H1 and H2).",
-      "D": "Antibiotic resistance."
+      "A": "Unpleasant to be used internally",
+      "B": "They are volatile",
+      "C": "They are not inert",
+      "D": "They are unstable"
+    },
+    "answer": "A"
+  },
+  "2_page_26_4": {
+    "question": "How can the unpleasantness of fixed oils for internal use be overcome?",
+    "options": {
+      "A": "By using them as an emulsion",
+      "B": "By heating them",
+      "C": "By adding sugar",
+      "D": "They cannot be used internally"
+    },
+    "answer": "A"
+  },
+  "2_page_26_5": {
+    "question": "Olive oil, Soya oil, and Castor oil are all examples of:",
+    "options": {
+      "A": "Fixed oil of vegetable origin",
+      "B": "Mineral oils",
+      "C": "Polyhydric alcohols",
+      "D": "Solvents used for internal products"
+    },
+    "answer": "A"
+  },
+  "2_page_27": {
+    "question": "What is another name for 'Liquid Paraffin'?",
+    "options": {
+      "A": "Mineral oil",
+      "B": "Fixed oil",
+      "C": "Vegetable oil",
+      "D": "Olive oil"
+    },
+    "answer": "A"
+  },
+  "2_page_27_2": {
+    "question": "How is liquid paraffin typically used?",
+    "options": {
+      "A": "In topical applications in emulsion form",
+      "B": "Internally as a solvent",
+      "C": "As a preservative",
+      "D": "As a sweetening agent"
+    },
+    "answer": "A"
+  },
+  "2_page_27_3": {
+    "question": "What is the precaution listed for liquid paraffin?",
+    "options": {
+      "A": "It has an emollient cathartic effect when given internally",
+      "B": "It is unstable in aqueous systems",
+      "C": "It is volatile",
+      "D": "It is toxic"
+    },
+    "answer": "A"
+  },
+  "2_page_27_4": {
+    "question": "Why is liquid paraffin (mineral oil) used in topical applications?",
+    "options": {
+      "A": "It is oily in nature",
+      "B": "It is pleasant to be used internally",
+      "C": "It has a cathartic effect",
+      "D": "It is a vegetable oil"
+    },
+    "answer": "A"
+  },
+  "2_page_28": {
+    "question": "What is the 'second most commonly used solvent in pharmacy'?",
+    "options": {
+      "A": "Alcohol",
+      "B": "Water",
+      "C": "Glycerol",
+      "D": "Fixed oils"
+    },
+    "answer": "A"
+  },
+  "2_page_28_2": {
+    "question": "What is the advantage of a 'hydro-alcoholic mixture'?",
+    "options": {
+      "A": "It can dissolve both alcohol-soluble and water-soluble substances",
+      "B": "It has no alcohol content",
+      "C": "It is non-toxic for children",
+      "D": "It is a type of fixed oil"
+    },
+    "answer": "A"
+  },
+  "2_page_28_3": {
+    "question": "Besides being a solvent, what is another use for alcohol in preparations?",
+    "options": {
+      "A": "As an anti-microbial preservative",
+      "B": "As a sweetening agent",
+      "C": "As a viscosity modifier",
+      "D": "As a non-nutritive sweetener"
+    },
+    "answer": "A"
+  },
+  "2_page_28_4": {
+    "question": "What is the FDA recommended alcohol content limit for OTC oral products for children 6-12 years?",
+    "options": {
+      "A": "0.5%",
+      "B": "5%",
+      "C": "10%",
+      "D": "15%"
+    },
+    "answer": "B"
+  },
+  "2_page_28_5": {
+    "question": "What is the FDA recommended alcohol content limit for OTC oral products for children above 12 years?",
+    "options": {
+      "A": "0.5%",
+      "B": "5%",
+      "C": "10%",
+      "D": "15%"
     },
     "answer": "C"
   },
-  "page_242": {
-    "question": "In *Salmonella*, what determines whether H1 or H2 flagella are formed?",
+  "2_page_28_6": {
+    "question": "What is the FDA recommended alcohol content limit for OTC oral products for children (under 6)?",
     "options": {
-      "A": "The orientation (direction) of a transposable sequence in either an H1 or H2 operon.",
-      "B": "The presence of lactose.",
-      "C": "The concentration of tryptophan.",
-      "D": "The temperature."
+      "A": "0.5%",
+      "B": "5%",
+      "C": "10%",
+      "D": "Not mentioned"
     },
     "answer": "A"
   },
-  "page_242_2": {
-    "question": "The H1 operon contains a gene for H1 flagella and a gene for what else?",
+  "2_page_29": {
+    "question": "What is listed as the main advantage of alcohol as a solvent?",
     "options": {
-      "A": "A repressor protein which shuts off the H2 operon.",
-      "B": "A protein that activates the H2 operon.",
-      "C": "An enzyme for lactose metabolism.",
-      "D": "A transposon enzyme."
+      "A": "Its miscibility with water and ability to dissolve water-insoluble ingredients",
+      "B": "Its non-toxic effects",
+      "C": "Its sweet taste",
+      "D": "Its low cost"
     },
     "answer": "A"
   },
-  "page_244": {
-    "question": "What is a 'Phenotype'?",
+  "2_page_29_2": {
+    "question": "What is the main disadvantage of alcohol in pharmaceutical products?",
     "options": {
-      "A": "The observable properties of an organism expressed under specific conditions.",
-      "B": "The total gene content of a cell.",
-      "C": "A permanent change in the DNA sequence.",
-      "D": "A type of transposable element."
+      "A": "Undesired pharmacological and toxic effects",
+      "B": "Poor miscibility with water",
+      "C": "Inability to dissolve flavors",
+      "D": "It is not a preservative"
     },
     "answer": "A"
   },
-  "page_244_2": {
-    "question": "What determines the phenotype?",
+  "2_page_29_3": {
+    "question": "In which patient group is the disadvantage of alcohol particularly noted?",
     "options": {
-      "A": "Only the genetic make up (genotype).",
-      "B": "Only the environment.",
-      "C": "Both the genetic make up (genotype) and the environment.",
-      "D": "Neither the genotype nor the environment."
+      "A": "Children",
+      "B": "Elderly",
+      "C": "Diabetics",
+      "D": "Unconscious patients"
+    },
+    "answer": "A"
+  },
+  "2_page_29_4": {
+    "question": "What water-insoluble ingredients can alcohol dissolve?",
+    "options": {
+      "A": "Insoluble drugs, flavors and preservatives",
+      "B": "Only insoluble drugs",
+      "C": "Only flavors",
+      "D": "Only preservatives"
+    },
+    "answer": "A"
+  },
+  "2_page_30": {
+    "question": "What is 'Diluted alcohol'?",
+    "options": {
+      "A": "A mixture of equal volumes of purified water and alcohol",
+      "B": "Alcohol with < 0.5% concentration",
+      "C": "Isopropyl alcohol",
+      "D": "Glycerol"
+    },
+    "answer": "A"
+  },
+  "2_page_30_2": {
+    "question": "Which type of alcohol is used EXTERNALLY as a rubefacient and germicide?",
+    "options": {
+      "A": "Isopropyl alcohol",
+      "B": "Diluted alcohol",
+      "C": "Glycerol",
+      "D": "Propylene Glycol"
+    },
+    "answer": "A"
+  },
+  "2_page_30_3": {
+    "question": "What defines a 'Polyhydric Alcohol'?",
+    "options": {
+      "A": "It contains more than one -OH group",
+      "B": "It contains two -OH groups",
+      "C": "It contains three -OH groups",
+      "D": "It is a polymer"
+    },
+    "answer": "A"
+  },
+  "2_page_30_4": {
+    "question": "How many hydroxyl groups do 'Glycols' have?",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "1",
+      "D": "Many"
+    },
+    "answer": "A"
+  },
+  "2_page_30_5": {
+    "question": "How many hydroxyl groups does 'Glycerol' have?",
+    "options": {
+      "A": "3",
+      "B": "2",
+      "C": "1",
+      "D": "Many"
+    },
+    "answer": "A"
+  },
+  "2_page_30_6": {
+    "question": "Which of these is a polymer composed of repeating units of the monomer ethylene oxide?",
+    "options": {
+      "A": "Propylene Glycol (PG)",
+      "B": "Polyethylene Glycol (PEG)",
+      "C": "Glycerol",
+      "D": "Isopropyl alcohol"
+    },
+    "answer": "B"
+  },
+  "2_page_30_7": {
+    "question": "When glycerol is used in topical formulations, what is its role?",
+    "options": {
+      "A": "Emollient",
+      "B": "Solvent",
+      "C": "Sweetening agent",
+      "D": "Preservative"
+    },
+    "answer": "A"
+  },
+  "2_page_30_8": {
+    "question": "Which of these is NOT listed as a use for glycerol in ORAL solutions?",
+    "options": {
+      "A": "Solvent",
+      "B": "Sweetening agent",
+      "C": "Preservative",
+      "D": "Emollient"
+    },
+    "answer": "D"
+  },
+  "2_page_30_9": {
+    "question": "When used in parenteral formulations, what is the role of glycerol?",
+    "options": {
+      "A": "Solvent",
+      "B": "Emollient",
+      "C": "Sweetening agent",
+      "D": "Viscosity-increasing agent"
+    },
+    "answer": "A"
+  },
+  "2_page_30_10": {
+    "question": "Propylene Glycol (PG) and Polyethylene Glycol (PEG) are both examples of:",
+    "options": {
+      "A": "Glycols",
+      "B": "Glycerols",
+      "C": "Diluted alcohols",
+      "D": "Fixed oils"
+    },
+    "answer": "A"
+  },
+  "2_page_30_11": {
+    "question": "What is the formula given for Polyethylene Glycol (PEG)?",
+    "options": {
+      "A": "$HO-CH_{2}-OH$",
+      "B": "$H-[O-CH_{2}-CH_{2}]_{n}-OH$",
+      "C": "$C_{12}H_{22}O_{11}$",
+      "D": "It is not listed"
+    },
+    "answer": "B"
+  },
+  "q1": {
+    "question": "According to the classification chart on page 8, 'Elixirs' and 'Tinctures' are examples of what?",
+    "options": {
+      "A": "Aqueous Solutions",
+      "B": "Viscid Aqueous Solutions",
+      "C": "Non-Aqueous Solutions",
+      "D": "Syrups"
     },
     "answer": "C"
   },
-  "page_244_3": {
-    "question": "What is the example given for phenotypic variation in *Serratia marcescens*?",
+  "q2": {
+    "question": "Which of these is classified as a 'Non-Aqueous' solution on the page 8 chart?",
     "options": {
-      "A": "It produces red pigment at room temperature but loses it at 37°C.",
-      "B": "It forms capsules only at 37°C.",
-      "C": "It can only metabolize lactose at room temperature.",
-      "D": "It forms endospores only at 37°C."
-    },
-    "answer": "A"
-  },
-  "page_244_4": {
-    "question": "In phenotypic variation, does the microorganism's underlying genetic makeup change?",
-    "options": {
-      "A": "Yes, it is a permanent genetic change.",
-      "B": "No, the microorganism adapts physiologically under the control of the genotype.",
-      "C": "Sometimes it changes, sometimes it doesn't.",
-      "D": "The genotype is irrelevant to the phenotype."
-    },
-    "answer": "B"
-  },
-  "page_245": {
-    "question": "What is a 'Genotype'?",
-    "options": {
-      "A": "The observable properties of an organism.",
-      "B": "The total gene content of a cell.",
-      "C": "A specific set of environmental conditions.",
-      "D": "A protein produced by a gene."
-    },
-    "answer": "B"
-  },
-  "page_245_2": {
-    "question": "Are all genes on the chromosome expressed (turned on) at the same time?",
-    "options": {
-      "A": "Yes, all genes are always expressed.",
-      "B": "No, many genes are turned on and expressed, while others remain silent until needed.",
-      "C": "Only the genes on plasmids are expressed.",
-      "D": "Genes are only expressed during replication."
-    },
-    "answer": "B"
-  },
-  "page_246": {
-    "question": "What is a 'Mutation'?",
-    "options": {
-      "A": "Any permanent (inheritable) change in the sequence of DNA nucleotides of a gene.",
-      "B": "A temporary change in gene expression due to the environment.",
-      "C": "The transfer of genes between bacteria.",
-      "D": "The normal process of DNA replication."
-    },
-    "answer": "A"
-  },
-  "page_246_2": {
-    "question": "What does the term 'Wild Type Strain' describe?",
-    "options": {
-      "A": "Microbial strains found in nature.",
-      "B": "Microbial strains created in the lab.",
-      "C": "Microbial strains that have lost an essential function.",
-      "D": "Microbial strains that have regained a lost function."
-    },
-    "answer": "A"
-  },
-  "page_246_3": {
-    "question": "What is an 'Auxotroph'?",
-    "options": {
-      "A": "A microbial strain found in nature.",
-      "B": "A microbial strain that lost its ability to synthesize an essential metabolite by mutation.",
-      "C": "A microbial strain that requires oxygen.",
-      "D": "A microbial strain that can fix nitrogen."
-    },
-    "answer": "B"
-  },
-  "page_246_4": {
-    "question": "What must be supplied to an auxotroph for it to be able to multiply?",
-    "options": {
-      "A": "Oxygen",
-      "B": "Light",
-      "C": "The essential metabolite it cannot synthesize.",
-      "D": "Antibiotics"
+      "A": "Mucilage",
+      "B": "Syrups",
+      "C": "Linctus",
+      "D": "Enemas"
     },
     "answer": "C"
   },
-  "page_247": {
-    "question": "What is a 'Prototype' (likely meant Prototroph)?",
+  "q3": {
+    "question": "Which of these is classified as a 'Viscid Aqueous' solution on the page 8 chart?",
     "options": {
-      "A": "An auxotroph which reverses its auxotrophy and restores the ability to synthesize the metabolite.",
-      "B": "A wild type strain.",
-      "C": "A strain that cannot synthesize an essential metabolite.",
-      "D": "A strain used for genetic experiments."
+      "A": "Jellies",
+      "B": "Glycerins",
+      "C": "Collodions",
+      "D": "Spirits"
     },
     "answer": "A"
   },
-  "page_247_2": {
-    "question": "The rate of spontaneous mutation remains relatively constant per...",
+  "q4": {
+    "question": "How are 'Elixirs' defined?",
     "options": {
-      "A": "Cell division",
-      "B": "Cell per unit time",
-      "C": "Generation",
-      "D": "Hour"
-    },
-    "answer": "A"
-  },
-  "page_248": {
-    "question": "Why is the frequency of mutants (total number) in a population *not* the same as the mutation rate?",
-    "options": {
-      "A": "Because frequency is a result of accumulation of mutants over time.",
-      "B": "Because mutation rate cannot be measured.",
-      "C": "Because frequency only counts lethal mutations.",
-      "D": "Because mutation rate is always zero."
-    },
-    "answer": "A"
-  },
-  "page_248_2": {
-    "question": "Is the frequency of mutants in bacterial populations considered relatively low or high?",
-    "options": {
-      "A": "Relatively low, because the mutation rate is low.",
-      "B": "Relatively high, due to the outstanding speed by which bacteria multiply.",
-      "C": "Zero, because bacteria do not mutate.",
-      "D": "It depends on the type of bacteria."
+      "A": "Thick, viscid, adhesive liquids for external use.",
+      "B": "Clear, pleasantly flavored, sweetened hydro-alcoholic liquids for oral administration.",
+      "C": "Sweet concentrated aqueous solutions of sucrose.",
+      "D": "Alcoholic extracts of plant material."
     },
     "answer": "B"
   },
-  "page_249": {
-    "question": "If a bacterial population has a mutation rate of 10^-7 per division and reaches 10^9 cells/ml, what is the frequency of mutants?",
+  "q5": {
+    "question": "What are the main ingredients in elixirs?",
     "options": {
-      "A": "10 mutant cells/ml",
-      "B": "100 mutant cells/ml",
-      "C": "1000 mutant cells/ml",
-      "D": "1 mutant cell/ml"
-    },
-    "answer": "B"
-  },
-  "page_250": {
-    "question": "What are the two main types of mutation occurrence?",
-    "options": {
-      "A": "Spontaneous or induced",
-      "B": "Beneficial or harmful",
-      "C": "Point or frameshift",
-      "D": "Silent or missense"
+      "A": "Ethanol and water",
+      "B": "Sucrose and water",
+      "C": "Pyroxylin and ether",
+      "D": "Gums and water"
     },
     "answer": "A"
   },
-  "page_250_2": {
-    "question": "What causes spontaneous mutation?",
+  "q6": {
+    "question": "Which substance is NOT listed as an additional ingredient often used in elixirs?",
     "options": {
-      "A": "Intentional treatment with chemicals.",
-      "B": "Natural physical agents (heat, radiation) or mistakes by DNA polymerase.",
-      "C": "Insertion of transposons.",
-      "D": "Exposure to antibiotics."
-    },
-    "answer": "B"
-  },
-  "page_250_3": {
-    "question": "What is 'tautomerization'?",
-    "options": {
-      "A": "The spontaneous alteration where DNA bases interconvert between two chemical forms (e.g., keto/enol).",
-      "B": "The insertion of an extra base.",
-      "C": "The deletion of a base.",
-      "D": "The repair of DNA damage."
-    },
-    "answer": "A"
-  },
-  "page_250_4": {
-    "question": "Do the different tautomer forms of bases have the same base-pairing properties?",
-    "options": {
-      "A": "Yes, they pair exactly the same.",
-      "B": "No, they have different base-pairing properties.",
-      "C": "Tautomers cannot base-pair.",
-      "D": "Only the keto form can base-pair."
-    },
-    "answer": "B"
-  },
-  "page_251": {
-    "question": "If Guanine (G) is in the enol form during replication, what base might DNA polymerase add across from it instead of Cytosine (C)?",
-    "options": {
-      "A": "Thymine (T)",
-      "B": "Adenine (A)",
-      "C": "Guanine (G)",
-      "D": "Uracil (U)"
-    },
-    "answer": "A"
-  },
-  "page_251_2": {
-    "question": "The incorrect pairing of G(enol) with T ultimately leads to the replacement of a G-C pair with what?",
-    "options": {
-      "A": "A-T (a transitional mutation)",
-      "B": "T-A (a transversion mutation)",
-      "C": "C-G",
-      "D": "G-C (no change)"
-    },
-    "answer": "A"
-  },
-  "page_252": {
-    "question": "What is the typical rate of spontaneous mutation in a specific gene?",
-    "options": {
-      "A": "Extremely high (10^-1 to 10^-3)",
-      "B": "Extremely low (10^-6 to 10^-10)",
-      "C": "Moderate (10^-3 to 10^-5)",
-      "D": "Zero"
-    },
-    "answer": "B"
-  },
-  "page_252_2": {
-    "question": "What causes 'induced mutation'?",
-    "options": {
-      "A": "Natural background radiation.",
-      "B": "Mistakes during DNA replication.",
-      "C": "Intentional treatment of cells with physical or chemical agents (mutagens).",
-      "D": "Spontaneous tautomerization."
+      "A": "Glycerin",
+      "B": "Propylene glycol",
+      "C": "Acacia",
+      "D": "Syrups"
     },
     "answer": "C"
   },
-  "page_253": {
-    "question": "What is a 'Point Mutation'?",
+  "q7": {
+    "question": "At what alcohol concentration are elixirs usually self-preserving?",
     "options": {
-      "A": "A change of a single base pair (substitution, loss, or gain).",
-      "B": "A change involving a large segment of DNA.",
-      "C": "A mutation caused by heat.",
-      "D": "A mutation that is always lethal."
-    },
-    "answer": "A"
-  },
-  "page_253_2": {
-    "question": "What is a 'Substitution (replacement) Mutation'?",
-    "options": {
-      "A": "The replacement of an original base pair by another.",
-      "B": "The deletion of a base pair.",
-      "C": "The insertion of a base pair.",
-      "D": "A shift in the reading frame."
-    },
-    "answer": "A"
-  },
-  "page_253_3": {
-    "question": "What is 'Transition'?",
-    "options": {
-      "A": "A point mutation where a purine is substituted by a pyrimidine.",
-      "B": "A point mutation where an original purine is substituted by a purine, or a pyrimidine by a pyrimidine.",
-      "C": "The deletion of a base.",
-      "D": "The insertion of a base."
-    },
-    "answer": "B"
-  },
-  "page_253_4": {
-    "question": "What is 'Transversion'?",
-    "options": {
-      "A": "A point mutation where a purine is replaced by a pyrimidine, or a pyrimidine by a purine.",
-      "B": "A point mutation where a purine is replaced by a purine.",
-      "C": "The deletion of multiple bases.",
-      "D": "The insertion of multiple bases."
-    },
-    "answer": "A"
-  },
-  "page_254": {
-    "question": "What is a 'Deletion Mutation'?",
-    "options": {
-      "A": "A base pair (or sequence) is erased at a specific site.",
-      "B": "A new base pair (or sequence) is inserted.",
-      "C": "One base pair is replaced by another.",
-      "D": "A shift in the reading frame."
-    },
-    "answer": "A"
-  },
-  "page_254_2": {
-    "question": "What is an 'Insertion Mutation'?",
-    "options": {
-      "A": "A base pair (or sequence) is erased.",
-      "B": "A new base pair (or sequence) is inserted into the DNA.",
-      "C": "One base pair is replaced by another.",
-      "D": "A silent change in the DNA."
-    },
-    "answer": "B"
-  },
-  "page_254_3": {
-    "question": "Insertion or deletion of bases can lead to what type of mutation?",
-    "options": {
-      "A": "Reading frame shift Mutation",
-      "B": "Silent Mutation",
-      "C": "Transition Mutation",
-      "D": "Transversion Mutation"
-    },
-    "answer": "A"
-  },
-  "page_254_4": {
-    "question": "What happens in a reading frame shift mutation?",
-    "options": {
-      "A": "Only one amino acid is changed.",
-      "B": "There is a complete shift of reading the genetic code in tri-letter blocks from the point of insertion/deletion.",
-      "C": "A stop codon is always created.",
-      "D": "The DNA sequence is unchanged."
-    },
-    "answer": "B"
-  },
-  "page_255": {
-    "question": "What is a 'Silent Mutation'?",
-    "options": {
-      "A": "A mutation where the altered codon codes for the same amino acid, resulting in no change in the protein.",
-      "B": "A mutation that causes a premature stop codon.",
-      "C": "A mutation that changes one amino acid to another.",
-      "D": "A mutation that deletes a gene."
-    },
-    "answer": "A"
-  },
-  "page_255_2": {
-    "question": "Why can silent mutations occur?",
-    "options": {  
-      "A": "Because of the degeneracy (redundancy) of the genetic code.",
-      "B": "Because the DNA repair system corrects them.",
-      "C": "Because they only occur in non-coding DNA.",
-      "D": "Because they are always lethal."
-    },
-    "answer": "A"
-  },
-  "page_255_3": {
-    "question": "A change in which base of a codon is more likely to result in a silent mutation?",
-    "options": {
-      "A": "The first base.",
-      "B": "The second base.",
-      "C": "The third base.",
-      "D": "All are equally likely."
+      "A": "More than 1% to 2%",
+      "B": "More than 5%",
+      "C": "More than 10 to 12%",
+      "D": "More than 25%"
     },
     "answer": "C"
   },
-  "page_255_4": {
-    "question": "What is a 'Non-sense Mutation'?",
+  "q8": {
+    "question": "How are elixirs typically prepared?",
     "options": {
-      "A": "A mutation that changes a codon into a non-sense (stop) codon.",
-      "B": "A mutation that codes for the same amino acid.",
-      "C": "A mutation that changes one amino acid to another.",
-      "D": "A mutation that inserts extra bases."
+      "A": "By simple solution with agitation",
+      "B": "By percolation",
+      "C": "By maceration",
+      "D": "By hydrolysis"
     },
     "answer": "A"
   },
-  "page_255_5": {
-    "question": "What is the result of a non-sense mutation?",
+  "q9": {
+    "question": "Phenobarbital elixir and Theophylline Elixir are given as examples of what?",
     "options": {
-      "A": "A longer protein.",
-      "B": "Pre-mature termination of protein synthesis, usually resulting in a shorter protein.",
-      "C": "No change in the protein.",
-      "D": "A protein with one different amino acid."
+      "A": "Elixirs prepared by simple solution",
+      "B": "Elixirs that are not self-preserving",
+      "C": "Tinctures",
+      "D": "Spirits"
+    },
+    "answer": "A"
+  },
+  "q10": {
+    "question": "According to the table, what is a key difference between syrups and elixirs regarding alcohol?",
+    "options": {
+      "A": "Alcohol is necessary in syrups, but not elixirs.",
+      "B": "Alcohol is not necessary in syrups, but is necessary in elixirs.",
+      "C": "Both require alcohol.",
+      "D": "Neither requires alcohol."
     },
     "answer": "B"
   },
-  "page_256": {
-    "question": "What is a 'Missense Mutation'?",
+  "q11": {
+    "question": "How does the sweetness and viscosity of elixirs compare to syrups?",
     "options": {
-      "A": "A mutation which results in the replacement of an amino acid by another.",
-      "B": "A mutation that results in a stop codon.",
-      "C": "A mutation that results in no change to the amino acid sequence.",
-      "D": "A mutation that shifts the reading frame."
-    },
-    "answer": "A"
-  },
-  "page_256_2": {
-    "question": "What is a 'Lethal Mutation'?",
-    "options": {
-      "A": "A mutation that affects the function of a vital protein, leading to cell death.",
-      "B": "A mutation that has no effect.",
-      "C": "A silent mutation.",
-      "D": "A mutation that can be beneficial."
-    },
-    "answer": "A"
-  },
-  "page_256_3": {
-    "question": "What is a 'Conditional Lethal Mutation'?",
-    "options": {
-      "A": "A mutation that is lethal under all conditions.",
-      "B": "A mutation where the mutant protein is affected only under certain conditions (e.g., temperature-sensitive).",
-      "C": "A silent mutation.",
-      "D": "A beneficial mutation."
+      "A": "Elixirs are sweeter and more viscous.",
+      "B": "Elixirs are less sweet and less viscous.",
+      "C": "Elixirs are sweeter and less viscous.",
+      "D": "Elixirs are less sweet and more viscous."
     },
     "answer": "B"
   },
-  "page_257": {
-    "question": "What is a 'Polar Mutation'?",
+  "q12": {
+    "question": "Which statement about the stability and formulation of syrups vs. elixirs is correct?",
     "options": {
-      "A": "A mutation, e.g., a nonsense codon early in a polycistronic mRNA, that blocks translation of downstream genes.",
-      "B": "A mutation at the poles of the cell.",
-      "C": "A mutation caused by temperature changes.",
-      "D": "A mutation that changes the electrical charge of a protein."
+      "A": "Syrups are more stable and easier to formulate.",
+      "B": "Elixirs are more stable and easier to formulate.",
+      "C": "Syrups are more stable but harder to formulate.",
+      "D": "Elixirs are less stable but easier to formulate."
+    },
+    "answer": "B"
+  },
+  "q13": {
+    "question": "How do syrups and elixirs compare in masking the taste of medicinal agents?",
+    "options": {
+      "A": "Syrups are less effective than elixirs.",
+      "B": "Elixirs are more effective than syrups.",
+      "C": "Syrups are more effective than elixirs.",
+      "D": "They are equally effective."
+    },
+    "answer": "C"
+  },
+  "q14": {
+    "question": "Which preparation is noted as always being a 'clear formulation'?",
+    "options": {
+      "A": "Syrups",
+      "B": "Elixirs",
+      "C": "Both",
+      "D": "Neither"
+    },
+    "answer": "B"
+  },
+  "q15": {
+    "question": "Which preparation can be used for Diabetic patients easily?",
+    "options": {
+      "A": "Sucrose Syrup",
+      "B": "Elixirs",
+      "C": "Both",
+      "D": "Neither"
+    },
+    "answer": "B"
+  },
+  "q16": {
+    "question": "What happens when an aqueous solution is added to an elixir?",
+    "options": {
+      "A": "A partial precipitation of ingredients may occur.",
+      "B": "The elixir becomes sweeter.",
+      "C": "The solution becomes more stable.",
+      "D": "The alcoholic content increases."
     },
     "answer": "A"
   },
+  "q17": {
+    "question": "Why does precipitation occur when water is added to an elixir?",
+    "options": {
+      "A": "Due to the reduced alcoholic content of the final preparation.",
+      "B": "Due to the increased sugar content.",
+      "C": "Because alcohol precipitates water.",
+      "D": "Because the elixir is self-preserving."
+    },
+    "answer": "A"
+  },
+  "q18": {
+    "question": "Alcohol in elixirs precipitates what kind of substances from aqueous solutions?",
+    "options": {
+      "A": "Water-soluble substances like tragacanth and acacia.",
+      "B": "Alcohol-soluble substances like flavors.",
+      "C": "Oily substances.",
+      "D": "Pyroxylin."
+    },
+    "answer": "A"
+  },
+  "q19": {
+    "question": "What is a 'Tincture'?",
+    "options": {
+      "A": "An alcoholic extract of plant or animal material.",
+      "B": "A clear, sweetened hydro-alcoholic liquid.",
+      "C": "A liquid preparation containing pyroxylin.",
+      "D": "A solution of medicinal substances in glycerin."
+    },
+    "answer": "A"
+  },
+  "q20": {
+    "question": "What is the typical ethanol percentage for an alcoholic tincture?",
+    "options": {
+      "A": "At least 10-12%",
+      "B": "At least 25-60%",
+      "C": "Less than 5%",
+      "D": "Exactly 99%"
+    },
+    "answer": "B"
+  },
+  "q21": {
+    "question": "In herbal medicine, what is the 'most common' ethanol percentage for tinctures?",
+    "options": {
+      "A": "25%",
+      "B": "50%",
+      "C": "75%",
+      "D": "90%"
+    },
+    "answer": "A"
+  },
+  "q22": {
+    "question": "What are the three basic solvents used to make tinctures?",
+    "options": {
+      "A": "Alcohol, Glycerin, and Vinegar",
+      "B": "Ethanol, Ether, and Water",
+      "C": "Water, Sorbitol, and Propylene Glycol",
+      "D": "Acetone, Benzene, and Petroleum Ether"
+    },
+    "answer": "A"
+  },
+  "q23": {
+    "question": "Which of the following is NOT a method for preparing tinctures?",
+    "options": {
+      "A": "Maceration",
+      "B": "Percolation",
+      "C": "Simple solution",
+      "D": "Hydrolysis"
+    },
+    "answer": "D"
+  },
+  "q24": {
+    "question": "What is 'Maceration'?",
+    "options": {
+      "A": "Soaking the comminuted drug in a menstruum.",
+      "B": "Slowly passing a solvent through a column of drug.",
+      "C": "Dissolving a chemical by agitation.",
+      "D": "Adding an aqueous solution to an elixir."
+    },
+    "answer": "A"
+  },
+  "q25": {
+    "question": "What is 'Percolation'?",
+    "options": {
+      "A": "Soaking the drug.",
+      "B": "The slow passage of a suitable solvent through a column of drug.",
+      "C": "A chemical reaction or dilution.",
+      "D": "Evaporation of ether and ethanol."
+    },
+    "answer": "B"
+  },
+  "q26": {
+    "question": "In percolation, what is the collected extractive called?",
+    "options": {
+      "A": "The percolate",
+      "B": "The menstruum",
+      "C": "The collodion",
+      "D": "The tincture"
+    },
+    "answer": "A"
+  },
+  "q27": {
+    "question": "Tincture of Iodine is prepared by which method?",
+    "options": {
+      "A": "Maceration",
+      "B": "Percolation",
+      "C": "Simple solution",
+      "D": "Extraction"
+    },
+    "answer": "C"
+  },
+  "q28": {
+    "question": "Tincture of Belladona and Tincture of Digitalis are prepared by which method?",
+    "options": {
+      "A": "Maceration",
+      "B": "Percolation",
+      "C": "Simple solution",
+      "D": "Maceration and Percolation"
+    },
+    "answer": "B"
+  },
+  "q29": {
+    "question": "Tincture of Benzoin is prepared by which method?",
+    "options": {
+      "A": "Maceration",
+      "B": "Percolation",
+      "C": "Simple solution",
+      "D": "Maceration and Simple Solution"
+    },
+    "answer": "A"
+  },
+  "q30": {
+    "question": "How are 'Spirits' defined?",
+    "options": {
+      "A": "A preparation of high alcoholic strength of volatile substances.",
+      "B": "An alcoholic extract of non-volatile plant material.",
+      "C": "A liquid preparation containing pyroxylin in ether.",
+      "D": "A sweetened hydro-alcoholic liquid."
+    },
+    "answer": "A"
+  },
+  "q31": {
+    "question": "What happens when spirits are diluted with aqueous solutions?",
+    "options": {
+      "A": "Turbidity may occur.",
+      "B": "The solution becomes clearer.",
+      "C": "The alcoholic strength increases.",
+      "D": "It becomes self-preserving."
+    },
+    "answer": "A"
+  },
+  "q32": {
+    "question": "The active ingredient in a spirit can be a gas, liquid, or:",
+    "options": {
+      "A": "Solid",
+      "B": "Plasma",
+      "C": "Volatile substance only",
+      "D": "Non-volatile substance only"
+    },
+    "answer": "A"
+  },
+  "q33": {
+    "question": "What is the most common use for spirits?",
+    "options": {
+      "A": "Internally for medicinal value",
+      "B": "By inhalation",
+      "C": "As flavoring agents",
+      "D": "As a solvent"
+    },
+    "answer": "C"
+  },
+  "q34": {
+    "question": "How should spirits be stored?",
+    "options": {
+      "A": "In tight, light-resistant containers and in a cool place.",
+      "B": "In open containers in a warm place.",
+      "C": "In any container, as they are very stable.",
+      "D": "In a refrigerator."
+    },
+    "answer": "A"
+  },
+  "q35": {
+    "question": "What is 'Collodion'?",
+    "options": {
+      "A": "Liquid preparations containing pyroxylin in a mixture of ethyl ether and ethanol.",
+      "B": "A solution of medicinal substances in glycerin.",
+      "C": "An alcoholic extract of plant material.",
+      "D": "A high-alcohol-strength solution of volatile oils."
+    },
+    "answer": "A"
+  },
+  "q36": {
+    "question": "What is 'pyroxylin'?",
+    "options": {
+      "A": "A nitrocellulose",
+      "B": "A volatile oil",
+      "C": "A type of alcohol",
+      "D": "A sugar"
+    },
+    "answer": "A"
+  },
+  "q37": {
+    "question": "What happens when collodion is applied to the skin?",
+    "options": {
+      "A": "The ether and ethanol evaporate, leaving a film of pyroxylin.",
+      "B": "It is absorbed immediately.",
+      "C": "It acts as a counterirritant.",
+      "D": "It dissolves the skin."
+    },
+    "answer": "A"
+  },
+  "q38": {
+    "question": "What is Salicylic Acid Collodion USP used for?",
+    "options": {
+      "A": "As a keratolytic agent for corns and warts.",
+      "B": "As a flavoring agent.",
+      "C": "As a skin protectant.",
+      "D": "As a topical anesthetic."
+    },
+    "answer": "A"
+  },
+  "q39": {
+    "question": "How is collodion made 'flexible'?",
+    "options": {
+      "A": "By the addition of castor oil and camphor.",
+      "B": "By adding more salicylic acid.",
+      "C": "By increasing the ethanol content.",
+      "D": "By adding water."
+    },
+    "answer": "A"
+  },
+  "q40": {
+    "question": "What are 'Liniments'?",
+    "options": {
+      "A": "Solutions or mixtures of various substances in oil, alcoholic solutions of soaps, or emulsions.",
+      "B": "Liquid preparations containing pyroxylin in ether.",
+      "C": "High-alcohol-strength solutions of volatile substances.",
+      "D": "Solutions of medicinal substances in glycerin."
+    },
+    "answer": "A"
+  },
+  "q41": {
+    "question": "How are liniments intended to be used?",
+    "options": {
+      "A": "For external application only, applied with rubbing.",
+      "B": "For oral administration as a flavoring agent.",
+      "C": "Internally for depot therapy.",
+      "D": "As a vehicle for elixirs."
+    },
+    "answer": "A"
+  },
+  "q42": {
+    "question": "What is the effect of 'alcoholic liniments'?",
+    "options": {
+      "A": "Rubefaciant and counterirritant effects.",
+      "B": "Protective coating.",
+      "C": "Keratolytic effect.",
+      "D": "Anesthetic effect."
+    },
+    "answer": "A"
+  },
+  "q43": {
+    "question": "How does the action of 'oily liniments' compare to alcoholic ones?",
+    "options": {
+      "A": "They are milder in action and may be protective.",
+      "B": "They are stronger and have counterirritant effects.",
+      "C": "They are keratolytic.",
+      "D": "They evaporate to leave a film."
+    },
+    "answer": "A"
+  },
+  "q44": {
+    "question": "What is the main precaution for using liniments?",
+    "options": {
+      "A": "Should not be applied to skin that is bruised or broken.",
+      "B": "Should only be used on broken skin.",
+      "C": "Should be diluted with water before use.",
+      "D": "Should be stored in a warm place."
+    },
+    "answer": "A"
+  },
+  "q45": {
+    "question": "What are 'Glycerins' (glycerites)?",
+    "options": {
+      "A": "Solutions of medicinal substances in not less than 50% by weight of glycerin.",
+      "B": "Solutions containing pyroxylin.",
+      "C": "Alcoholic extracts of plant material.",
+      "D": "Solutions in oil or alcoholic solutions of soaps."
+    },
+    "answer": "A"
+  },
+  "q46": {
+    "question": "What is a key physical property of most glycerins?",
+    "options": {
+      "A": "They are extremely viscous.",
+      "B": "They are non-viscous.",
+      "C": "They evaporate quickly.",
+      "D": "They are powders."
+    },
+    "answer": "A"
+  },
+  "q47": {
+    "question": "What is a major advantage of glycerin as a solvent?",
+    "options": {
+      "A": "It forms permanent and concentrated solutions not otherwise obtainable.",
+      "B": "It is non-viscous.",
+      "C": "It has a rubefaciant effect.",
+      "D": "It leaves a film on the skin."
+    },
+    "answer": "A"
+  },
+  "q48": {
+    "question": "What is Antipyrine and Benzocaine Otic Solution USP an example of?",
+    "options": {
+      "A": "A glycerin (glycerite)",
+      "B": "A liniment",
+      "C": "A collodion",
+      "D": "A spirit"
+    },
+    "answer": "A"
+  },
+  "q49": {
+    "question": "What is glycerin alone used for in otic preparations?",
+    "options": {
+      "A": "To aid in the removal of cerumen.",
+      "B": "As a counterirritant.",
+      "C": "As an anesthetic.",
+      "D": "To form a protective film."
+    },
+    "answer": "A"
+  },
+  "q50": {
+    "question": "What property of glycerin allows it to be used as a 'humectant'?",
+    "options": {
+      "A": "Its hygroscopicity",
+      "B": "Its high viscosity",
+      "C": "Its agreeable taste",
+      "D": "Its miscibility with water"
+    },
+    "answer": "A"
+  },
+  "q51": {
+    "question": "Which of these is NOT listed as an advantage of glycerins?",
+    "options": {
+      "A": "Agreeable taste and high viscosity",
+      "B": "Miscible with water and alcohol",
+      "C": "Useful as humectants",
+      "D": "Explodes when triturated with oxidizing agents"
+    },
+    "answer": "D"
+  },
+  "q52": {
+    "question": "What is a major disadvantage (safety hazard) of glycerin?",
+    "options": {
+      "A": "An explosion may occur if triturated with strong oxidizing agents.",
+      "B": "It is contaminated with iron.",
+      "C": "It is not miscible with water.",
+      "D": "It has an unpleasant taste."
+    },
+    "answer": "A"
+  },
+  "q53": {
+    "question": "Which substance is NOT listed as a strong oxidizing agent that can cause an explosion with glycerin?",
+    "options": {
+      "A": "Chromium trioxide",
+      "B": "Potassium chlorate",
+      "C": "Potassium permanganate",
+      "D": "Iron"
+    },
+    "answer": "D"
+  },
+  "q54": {
+    "question": "What occasional contaminant in glycerin can cause a 'darkening in color'?",
+    "options": {
+      "A": "Iron",
+      "B": "Chromium",
+      "C": "Potassium",
+      "D": "Benzene"
+    },
+    "answer": "A"
+  },
+  "q55": {
+    "question": "What are 'Excipients'?",
+    "options": {
+      "A": "Physiologically inert compounds included in the formulation.",
+      "B": "The main active drug.",
+      "C": "Only non-aqueous solvents.",
+      "D": "Substances that cause pharmacological effects."
+    },
+    "answer": "A"
+  },
+  "q56": {
+    "question": "Which of these is NOT listed as a primary purpose of excipients?",
+    "options": {
+      "A": "Facilitate administration (e.g., palatability).",
+      "B": "Protect the formulation from instability.",
+      "C": "Enhance the solubility of the therapeutic agent.",
+      "D": "Act as the main therapeutic agent."
+    },
+    "answer": "D"
+  },
+  "q57": {
+    "question": "What two examples are given for 'facilitating administration'?",
+    "options": {
+      "A": "Pourability and palatability",
+      "B": "Physical and chemical stability",
+      "C": "Solubility and stability",
+      "D": "Clarity and color"
+    },
+    "answer": "A"
+  },
+  "q58": {
+    "question": "Which of the following is NOT listed as a type of excipient in pharmaceutical solutions?",
+    "options": {
+      "A": "Buffers",
+      "B": "Antioxidants",
+      "C": "Coloring agents",
+      "D": "Keratolytic agents"
+    },
+    "answer": "D"
+  },
+  "q59": {
+    "question": "Sweetening agents, Flavoring Agents, and Viscosity-Enhancing Agents are all examples of what?",
+    "options": {
+      "A": "Excipients",
+      "B": "Non-aqueous solvents",
+      "C": "Active drugs",
+      "D": "Strong oxidizing agents"
+    },
+    "answer": "A"
+  },
+  "q60": {
+    "question": "What is the definition of a 'Buffer'?",
+    "options": {
+      "A": "An aqueous solution of a weak acid & its conjugate base OR a weak base & its conjugate acid.",
+      "B": "A numeric scale used to specify acidity.",
+      "C": "A molecule that inhibits oxidation.",
+      "D": "A physiologically inert compound."
+    },
+    "answer": "A"
+  },
+  "q61": {
+    "question": "What is 'pH'?",
+    "options": {
+      "A": "A numeric scale for acidity or alkalinity.",
+      "B": "An excipient.",
+      "C": "A type of buffer.",
+      "D": "A free radical."
+    },
+    "answer": "A"
+  },
+  "q62": {
+    "question": "What pH is considered 'neutral'?",
+    "options": {
+      "A": "pH 7",
+      "B": "pH less than 7",
+      "C": "pH greater than 7",
+      "D": "pH 0"
+    },
+    "answer": "A"
+  },
+  "q63": {
+    "question": "Solutions with a pH less than 7 are:",
+    "options": {
+      "A": "Acidic",
+      "B": "Alkaline",
+      "C": "Neutral",
+      "D": "Buffers"
+    },
+    "answer": "A"
+  },
+  "q64": {
+    "question": "Which of the following is an example of a buffer?",
+    "options": {
+      "A": "Citrates buffer (citric acid + sodium citrate)",
+      "B": "Sucrose",
+      "C": "Methylcellulose",
+      "D": "Sodium sulphite"
+    },
+    "answer": "A"
+  },
+  "q65": {
+    "question": "What two components make up an 'Ammonium buffer'?",
+    "options": {
+      "A": "Ammonium hydroxide + ammonium chloride",
+      "B": "Acetic acid + sodium acetate",
+      "C": "Citric acid + sodium citrate",
+      "D": "Ammonium + water"
+    },
+    "answer": "A"
+  },
+  "q66": {
+    "question": "What is the primary use of a buffer?",
+    "options": {
+      "A": "To resist changes in pH.",
+      "B": "To increase viscosity.",
+      "C": "To mask the taste of a drug.",
+      "D": "To prevent microbial growth."
+    },
+    "answer": "A"
+  },
+  "q67": {
+    "question": "Buffers control the pH of a product to maintain solubility and:",
+    "options": {
+      "A": "Ensure stability",
+      "B": "Improve color",
+      "C": "Increase sweetness",
+      "D": "Prevent oxidation"
+    },
+    "answer": "A"
+  },
+  "q68": {
+    "question": "What is the primary purpose of 'Sweeting agents'?",
+    "options": {
+      "A": "To increase the palatability.",
+      "B": "To increase viscosity.",
+      "C": "To control the pH.",
+      "D": "To prevent oxidation."
+    },
+    "answer": "A"
+  },
+  "q69": {
+    "question": "Which of the following is an example of a 'Sugar alcohol'?",
+    "options": {
+      "A": "Sorbitol",
+      "B": "Sucrose",
+      "C": "Aspartame",
+      "D": "Liquid glucose"
+    },
+    "answer": "A"
+  },
+  "q70": {
+    "question": "Aspartame and Saccharin sodium are examples of:",
+    "options": {
+      "A": "Artificial sweeteners",
+      "B": "Sugars",
+      "C": "Sugar alcohols",
+      "D": "Buffers"
+    },
+    "answer": "A"
+  },
+  "q71": {
+    "question": "Why might Saccharin sodium be used with sugars?",
+    "options": {
+      "A": "To reduce the sugar concentration.",
+      "B": "To increase the viscosity.",
+      "C": "To act as a preservative.",
+      "D": "To improve the color."
+    },
+    "answer": "A"
+  },
+  "q72": {
+    "question": "The use of sugars in oral formulations should be avoided for children and:",
+    "options": {
+      "A": "Patients with diabetes mellitus",
+      "B": "Patients with high blood pressure",
+      "C": "Patients with skin abrasions",
+      "D": "All patients"
+    },
+    "answer": "A"
+  },
+  "q73": {
+    "question": "What is a primary use of 'Viscosity-enhancing agents'?",
+    "options": {
+      "A": "To ensure the accurate measurement of the volume.",
+      "B": "To mask the taste of the drug.",
+      "C": "To inhibit free radical decomposition.",
+      "D": "To control the pH."
+    },
+    "answer": "A"
+  },
+  "q74": {
+    "question": "Viscosity-enhancing agents can also increase:",
+    "options": {
+      "A": "Palatability",
+      "B": "Stability",
+      "C": "Solubility",
+      "D": "Acidity"
+    },
+    "answer": "A"
+  },
+  "q75": {
+    "question": "Methylcellulose (MC) and Polyvinyl pyrrolidone (PVP) are examples of:",
+    "options": {
+      "A": "Non-ionic polymers",
+      "B": "Ionic polymers",
+      "C": "Antioxidants",
+      "D": "Artificial sweeteners"
+    },
+    "answer": "A"
+  },
+  "q76": {
+    "question": "Sodium carboxymethyl cellulose (NaCMC) and Sodium alginate are examples of:",
+    "options": {
+      "A": "Non-ionic polymers",
+      "B": "Ionic polymers",
+      "C": "Preservatives",
+      "D": "Natural colorants"
+    },
+    "answer": "B"
+  },
+  "q77": {
+    "question": "Why might a formulation like syrup NOT require a viscosity-enhancing agent?",
+    "options": {
+      "A": "Due to its inherent viscosity.",
+      "B": "Because it contains sugar.",
+      "C": "Because it is self-preserving.",
+      "D": "Because it is non-aqueous."
+    },
+    "answer": "A"
+  },
+  "q78": {
+    "question": "What is the primary use of 'Antioxidants'?",
+    "options": {
+      "A": "To enhance the stability of drugs susceptible to oxidation.",
+      "B": "To control microbial growth.",
+      "C": "To increase viscosity.",
+      "D": "To mask unpleasant tastes."
+    },
+    "answer": "A"
+  },
+  "q79": {
+    "question": "How do antioxidants work?",
+    "options": {
+      "A": "They inhibit free radical-induced drug decomposition.",
+      "B": "They exhibit a lower oxidative potential than the drug.",
+      "C": "They bind to microorganisms.",
+      "D": "They desensitize taste receptors."
+    },
+    "answer": "A"
+  },
+  "q80": {
+    "question": "In an aqueous solution, what happens to the antioxidant?",
+    "options": {
+      "A": "It is oxidized in preference to the therapeutic agent.",
+      "B": "It oxidizes the therapeutic agent.",
+      "C": "It remains inert and stable.",
+      "D": "It increases the solution's viscosity."
+    },
+    "answer": "A"
+  },
+  "q81": {
+    "question": "Which of the following is an antioxidant used in 'aqueous formulations'?",
+    "options": {
+      "A": "Sodium sulphite",
+      "B": "Butylated Hydroxy Toluene (BHT)",
+      "C": "Butylated Hydroxy Anisole (BHA)",
+      "D": "Glycerin"
+    },
+    "answer": "A"
+  },
+  "q82": {
+    "question": "Butylated Hydroxy Toluene (BHT) and Butylated Hydroxy Anisole (BHA) are used as antioxidants in:",
+    "options": {
+      "A": "Oil-based solutions",
+      "B": "Aqueous formulations",
+      "C": "All formulations",
+      "D": "Syrups only"
+    },
+    "answer": "A"
+  },
+  "q83": {
+    "question": "Sodium metabisulphite and Ascorbic acid are examples of antioxidants for:",
+    "options": {
+      "A": "Oil-based solutions",
+      "B": "Aqueous formulations",
+      "C": "Topical use only",
+      "D": "Non-aqueous solvents"
+    },
+    "answer": "B"
+  },
+  "q84": {
+    "question": "What is the primary use of 'Preservatives'?",
+    "options": {
+      "A": "To control the microbial liability of the formulation.",
+      "B": "To prevent oxidation of the drug.",
+      "C": "To increase the palatability.",
+      "D": "To maintain the pH."
+    },
+    "answer": "A"
+  },
+  "q85": {
+    "question": "Which of these is NOT listed as a desired property of a preservative?",
+    "options": {
+      "A": "Effective against a wide spectrum of microorganisms",
+      "B": "Stable over the shelf life",
+      "C": "Strong, distinct taste and odor",
+      "D": "Non-toxic and non-sensitizing"
+    },
+    "answer": "C"
+  },
+  "q86": {
+    "question": "Benzoic acid and its salts are listed as preservatives for:",
+    "options": {
+      "A": "Oral use",
+      "B": "External use",
+      "C": "Both oral and external use",
+      "D": "Oil-based solutions"
+    },
+    "answer": "A"
+  },
+  "q87": {
+    "question": "Which preservative is listed for both oral and external use?",
+    "options": {
+      "A": "Parabens",
+      "B": "Benzoic acid",
+      "C": "Chlorocresol",
+      "D": "Chlorbutanol"
+    },
+    "answer": "A"
+  },
+  "q88": {
+    "question": "Chlorocresol and Chlorbutanol are listed as preservatives for:",
+    "options": {
+      "A": "Oral use",
+      "B": "External use",
+      "C": "Both oral and external use",
+      "D": "Aqueous formulations"
+    },
+    "answer": "B"
+  },
+  "q89": {
+    "question": "What is the primary use of 'Flavoring agents'?",
+    "options": {
+      "A": "To mask the taste of the drug substance.",
+      "B": "To desensitize taste receptors.",
+      "C": "To control microbial growth.",
+      "D": "To enhance appearance."
+    },
+    "answer": "A"
+  },
+  "q90": {
+    "question": "Which flavor is suggested to mask a 'bitter' taste?",
+    "options": {
+      "A": "Cherry, Mint, or Anise",
+      "B": "Citrus or Raspberry",
+      "C": "Butterscotch or Peach",
+      "D": "Vanilla or Berry"
+    },
+    "answer": "A"
+  },
+  "q91": {
+    "question": "Which flavor is suggested to mask a 'sour' taste?",
+    "options": {
+      "A": "Cherry or Mint",
+      "B": "Citrus or Raspberry",
+      "C": "Butterscotch or Apricot",
+      "D": "Vanilla or Berry"
+    },
+    "answer": "B"
+  },
+  "q92": {
+    "question": "Which flavor is suggested to mask a 'salty' taste?",
+    "options": {
+      "A": "Mint or Anise",
+      "B": "Citrus",
+      "C": "Butterscotch, Apricot, or Peach",
+      "D": "Vanilla or Berry"
+    },
+    "answer": "C"
+  },
+  "q93": {
+    "question": "Which flavor is suggested for a 'sweet' taste?",
+    "options": {
+      "A": "Cherry or Mint",
+      "B": "Citrus",
+      "C": "Apricot or Peach",
+      "D": "Vanilla or Berry"
+    },
+    "answer": "D"
+  },
+  "q94": {
+    "question": "What factor should be taken into account when selecting a flavor?",
+    "options": {
+      "A": "The age of the patient",
+      "B": "The color of the solution",
+      "C": "The type of preservative used",
+      "D": "The viscosity"
+    },
+    "answer": "A"
+  },
+  "q95": {
+    "question": "What are 'Flavor adjuncts' like menthol and chloroform added to a solution for?",
+    "options": {
+      "A": "To add flavor and desensitize taste receptors.",
+      "B": "To act as a preservative and antioxidant.",
+      "C": "To increase viscosity and stability.",
+      "D": "To act as a buffer and colorant."
+    },
+    "answer": "A"
+  },
+  "q96": {
+    "question": "Menthol and chloroform are given as examples of:",
+    "options": {
+      "A": "Flavor adjuncts",
+      "B": "Coloring agents",
+      "C": "Preservatives",
+      "D": "Antioxidants"
+    },
+    "answer": "A"
+  },
+  "q97": {
+    "question": "Which of these is NOT listed as a use for 'Coloring agents'?",
+    "options": {
+      "A": "Enhance the appearance",
+      "B": "Increase acceptability",
+      "C": "Give a distinctive appearance",
+      "D": "Mask the taste of the drug"
+    },
+    "answer": "D"
+  },
+  "q98": {
+    "question": "What is the important note (N.B.) regarding coloring agents?",
+    "options": {
+      "A": "The selected color should match the flavor.",
+      "B": "The color should be as dark as possible.",
+      "C": "Only natural colors should be used.",
+      "D": "Colors are not needed if a flavor is used."
+    },
+    "answer": "A"
+  },
+  "q99": {
+    "question": "Which of the following is an example of a 'Natural colorant'?",
+    "options": {
+      "A": "Caramel",
+      "B": "Iron oxide",
+      "C": "Azo compounds",
+      "D": "Sodium metabisulphite"
+    },
+    "answer": "A"
+  },
+  "q100": {
+    "question": "Why are 'Mineral pigments' like iron oxide not often used in solutions?",
+    "options": {
+      "A": "Due to their low water solubility",
+      "B": "Because they are toxic",
+      "C": "Because they are synthetic",
+      "D": "Because they are unstable"
+    },
+    "answer": "A"
+  },
+  "q101": {
+    "question": "What are 'Azo compounds'?",
+    "options": {
+      "A": "Synthetic dyes",
+      "B": "Natural colorants",
+      "C": "Mineral pigments",
+      "D": "Flavor adjuncts"
+    },
+    "answer": "A"
+  },
+  "q102": {
+    "question": "Carotenoids, Chlorophylls, and Saffron are all examples of:",
+    "options": {
+      "A": "Natural colorants",
+      "B": "Mineral pigments",
+      "C": "Synthetic dyes",
+      "D": "Preservatives"
+    },
+    "answer": "A"
+  },
+  "q103": {
+    "question": "What functional group is part of the molecular structure of Azo compounds?",
+    "options": {
+      "A": "$[-N=N-]$",
+      "B": "$[-OH]$",
+      "C": "$[-COOH]$",
+      "D": "$[HO-CH2-OH]$"
+    },
+    "answer": "A"
+  },
+  "q104": {
+    "question": "What two types of stability are very important for solutions?",
+    "options": {
+      "A": "Physical and chemical stability",
+      "B": "Microbial and oxidative stability",
+      "C": "Flavor and color stability",
+      "D": "Viscosity and pH stability"
+    },
+    "answer": "A"
+  },
+  "q105": {
+    "question": "Which of the following is NOT a property a solution must retain during its shelf life?",
+    "options": {
+      "A": "Clarity",
+      "B": "Color",
+      "C": "Viscosity",
+      "D": "Price"
+    },
+    "answer": "D"
+  },
+  "q106": {
+    "question": "A solution must retain its clarity, color, odor, taste, and...",
+    "options": {
+      "A": "Viscosity",
+      "B": "Alcohol content",
+      "C": "Sugar content",
+      "D": "Solvent type"
+    },
+    "answer": "A"
+  },
+  "q107": {
+    "question": "What is a 'Non-aqueous solution'?",
+    "options": {
+      "A": "A solution using any solvent other than water",
+      "B": "A solution using only water",
+      "C": "A viscid solution",
+      "D": "A solid preparation"
+    },
+    "answer": "A"
+  },
+  "q108": {
+    "question": "A non-aqueous solvent must not exert its own pharmacological activity or...",
+    "options": {
+      "A": "Adversely affect the activity of the medicinal agent",
+      "B": "Be soluble in water",
+      "C": "Be inert",
+      "D": "Be non-toxic"
+    },
+    "answer": "A"
+  },
+  "q109": {
+    "question": "When is a non-aqueous solution used?",
+    "options": {
+      "A": "When the drug is unstable in an aqueous system",
+      "B": "When the drug is highly soluble in water",
+      "C": "When a rapid onset of action is needed",
+      "D": "When the patient is unconscious"
+    },
+    "answer": "A"
+  },
+  "q110": {
+    "question": "Non-aqueous solutions are also used when what type of therapy is needed?",
+    "options": {
+      "A": "(I.M) depot therapy",
+      "B": "Oral therapy",
+      "C": "Topical anesthesia",
+      "D": "Nasal irrigation"
+    },
+    "answer": "A"
+  },
+  "q111": {
+    "question": "Which of the following is NOT a desired property of non-aqueous solvents?",
+    "options": {
+      "A": "Non-irritant",
+      "B": "Non-sensitizing",
+      "C": "Pharmacologically active",
+      "D": "Non-toxic"
+    },
+    "answer": "C"
+  },
+  "q112": {
+    "question": "What does 'Inert' mean in the context of non-aqueous solvents?",
+    "options": {
+      "A": "Without pharmacological effect and not adverse the effect of drug",
+      "B": "Non-irritant and non-sensitizing",
+      "C": "Used for internal products",
+      "D": "Limited for parental products"
+    },
+    "answer": "A"
+  },
+  "q113": {
+    "question": "What is a disadvantage of solvents like acetone, benzene, and petroleum ether?",
+    "options": {
+      "A": "They are not used for internal products",
+      "B": "They are not inert",
+      "C": "They are too viscous",
+      "D": "They are unstable"
+    },
+    "answer": "A"
+  },
+  "q114": {
+    "question": "A general disadvantage of non-aqueous solvents is their 'Limited' use for:",
+    "options": {
+      "A": "Parental products",
+      "B": "Topical products",
+      "C": "Internal products",
+      "D": "Oral products"
+    },
+    "answer": "A"
+  },
+  "q115": {
+    "question": "Which of the following is an example of a non-aqueous solvent?",
+    "options": {
+      "A": "Fixed oils of vegetable origin",
+      "B": "Aromatic water",
+      "C": "Purified water",
+      "D": "Tap water"
+    },
+    "answer": "A"
+  },
+  "q116": {
+    "question": "Glycols and glycerol are examples of what type of non-aqueous solvent?",
+    "options": {
+      "A": "Fixed oils",
+      "B": "Alcohols",
+      "C": "Polyhydric Alcohols",
+      "D": "Ethers"
+    },
+    "answer": "C"
+  },
+  "q117": {
+    "question": "Which of these is NOT listed as an example of a non-aqueous solvent?",
+    "options": {
+      "A": "Liquid paraffin",
+      "B": "Dimethyl sulphoxide (DMSO)",
+      "C": "Xylene",
+      "D": "Sodium benzoate"
+    },
+    "answer": "D"
+  },
+  "q118": {
+    "question": "Which of the following is given as an example of a 'Fixed oil of vegetable origin'?",
+    "options": {
+      "A": "Sesame oil",
+      "B": "Liquid paraffin",
+      "C": "Acetone",
+      "D": "Glycerol"
+    },
+    "answer": "A"
+  },
+  "q119": {
+    "question": "What is another name for 'Fixed oil'?",
+    "options": {
+      "A": "Non-volatile oil",
+      "B": "Volatile oil",
+      "C": "Mineral oil",
+      "D": "Alcohol"
+    },
+    "answer": "A"
+  },
+  "q120": {
+    "question": "What is the main disadvantage of fixed oils?",
+    "options": {
+      "A": "Unpleasant to be used internally",
+      "B": "They are volatile",
+      "C": "They are not inert",
+      "D": "They are unstable"
+    },
+    "answer": "A"
+  },
+  "q121": {
+    "question": "How can the unpleasantness of fixed oils for internal use be overcome?",
+    "options": {
+      "A": "By using them as an emulsion",
+      "B": "By heating them",
+      "C": "By adding sugar",
+      "D": "They cannot be used internally"
+    },
+    "answer": "A"
+  },
+  "q122": {
+    "question": "Olive oil, Soya oil, and Castor oil are all examples of:",
+    "options": {
+      "A": "Fixed oil of vegetable origin",
+      "B": "Mineral oils",
+      "C": "Polyhydric alcohols",
+      "D": "Solvents used for internal products"
+    },
+    "answer": "A"
+  },
+  "q123": {
+    "question": "What is another name for 'Liquid Paraffin'?",
+    "options": {
+      "A": "Mineral oil",
+      "B": "Fixed oil",
+      "C": "Vegetable oil",
+      "D": "Olive oil"
+    },
+    "answer": "A"
+  },
+  "q124": {
+    "question": "How is liquid paraffin typically used?",
+    "options": {
+      "A": "In topical applications in emulsion form",
+      "B": "Internally as a solvent",
+      "C": "As a preservative",
+      "D": "As a sweetening agent"
+    },
+    "answer": "A"
+  },
+  "q125": {
+    "question": "What is the precaution listed for liquid paraffin?",
+    "options": {
+      "A": "It has an emollient cathartic effect when given internally",
+      "B": "It is unstable in aqueous systems",
+      "C": "It is volatile",
+      "D": "It is toxic"
+    },
+    "answer": "A"
+  },
+  "q126": {
+    "question": "What is the 'second most commonly used solvent in pharmacy'?",
+    "options": {
+      "A": "Alcohol",
+      "B": "Water",
+      "C": "Glycerol",
+      "D": "Fixed oils"
+    },
+    "answer": "A"
+  },
+  "q127": {
+    "question": "What is the advantage of a 'hydro-alcoholic mixture'?",
+    "options": {
+      "A": "It can dissolve both alcohol-soluble and water-soluble substances",
+      "B": "It has no alcohol content",
+      "C": "It is non-toxic for children",
+      "D": "It is a type of fixed oil"
+    },
+    "answer": "A"
+  },
+  "q128": {
+    "question": "Besides being a solvent, what is another use for alcohol in preparations?",
+    "options": {
+      "A": "As an anti-microbial preservative",
+      "B": "As a sweetening agent",
+      "C": "As a viscosity modifier",
+      "D": "As a non-nutritive sweetener"
+    },
+    "answer": "A"
+  },
+  "q129": {
+    "question": "What is the FDA recommended alcohol content limit for OTC oral products for children 6-12 years?",
+    "options": {
+      "A": "0.5%",
+      "B": "5%",
+      "C": "10%",
+      "D": "15%"
+    },
+    "answer": "B"
+  },
+  "q130": {
+    "question": "What is the FDA recommended alcohol content limit for OTC oral products for children above 12 years?",
+    "options": {
+      "A": "0.5%",
+      "B": "5%",
+      "C": "10%",
+      "D": "15%"
+    },
+    "answer": "C"
+  },
+  "q131": {
+    "question": "What is the FDA recommended alcohol content limit for OTC oral products for children (under 6)?",
+    "options": {
+      "A": "0.5%",
+      "B": "5%",
+      "C": "10%",
+      "D": "Not mentioned"
+    },
+    "answer": "A"
+  },
+  "q132": {
+    "question": "What is listed as the main advantage of alcohol as a solvent?",
+    "options": {
+      "A": "Its miscibility with water and ability to dissolve water-insoluble ingredients",
+      "B": "Its non-toxic effects",
+      "C": "Its sweet taste",
+      "D": "Its low cost"
+    },
+    "answer": "A"
+  },
+  "q133": {
+    "question": "What is the main disadvantage of alcohol in pharmaceutical products?",
+    "options": {
+      "A": "Undesired pharmacological and toxic effects",
+      "B": "Poor miscibility with water",
+      "C": "Inability to dissolve flavors",
+      "D": "It is not a preservative"
+    },
+    "answer": "A"
+  },
+  "q134": {
+    "question": "In which patient group is the disadvantage of alcohol particularly noted?",
+    "options": {
+      "A": "Children",
+      "B": "Elderly",
+      "C": "Diabetics",
+      "D": "Unconscious patients"
+    },
+    "answer": "A"
+  },
+  "q135": {
+    "question": "What is 'Diluted alcohol'?",
+    "options": {
+      "A": "A mixture of equal volumes of purified water and alcohol",
+      "B": "Alcohol with < 0.5% concentration",
+      "C": "Isopropyl alcohol",
+      "D": "Glycerol"
+    },
+    "answer": "A"
+  },
+  "q1_2": {
+    "question": "What is the topic of Lecture 7?",
+    "options": {
+      "A": "Suspension",
+      "B": "Solution",
+      "C": "Elixirs",
+      "D": "Excipients"
+    },
+    "answer": "A"
+  },
+  "q2_2": {
+    "question": "What is the definition of a suspension?",
+    "options": {
+      "A": "A homogenous one-phase system.",
+      "B": "A dispersion of finely divided insoluble solid particles in a fluid.",
+      "C": "A solution of a solid in an oily liquid.",
+      "D": "A clear, sweetened hydro-alcoholic liquid."
+    },
+    "answer": "B"
+  },
+  "q3_2": {
+    "question": "In a suspension, what are the insoluble solid particles called?",
+    "options": {
+      "A": "Dispersed Phase",
+      "B": "Dispersion Medium",
+      "C": "Solvent",
+      "D": "Vehicle"
+    },
+    "answer": "A"
+  },
+  "q4_2": {
+    "question": "In a suspension, what is the fluid in which the particles are dispersed called?",
+    "options": {
+      "A": "Dispersed Phase",
+      "B": "Dispersion Medium",
+      "C": "Solute",
+      "D": "Floccule"
+    },
+    "answer": "B"
+  },
+  "q5_2": {
+    "question": "Which of the following can be a dispersion medium?",
+    "options": {
+      "A": "Aqueous liquid only",
+      "B": "Oily liquid only",
+      "C": "Aqueous, oily liquid, and solvent",
+      "D": "Insoluble solid"
+    },
+    "answer": "C"
+  },
+  "q6_2": {
+    "question": "What is a 'Colloidal dispersion'?",
+    "options": {
+      "A": "A disperse phase with a mean particle diameter of up to 1 µm.",
+      "B": "A disperse phase with particles above colloidal size.",
+      "C": "A suspension for oral use.",
+      "D": "A sterile suspension."
+    },
+    "answer": "A"
+  },
+  "q7_2": {
+    "question": "What is a 'Coarse suspension'?",
+    "options": {
+      "A": "A disperse phase with a mean particle diameter of up to 1 µm.",
+      "B": "A solid in liquid dispersion with particles above colloidal size.",
+      "C": "A suspension that is free from gritty particles.",
+      "D": "A suspension with a high viscosity."
+    },
+    "answer": "B"
+  },
+  "q8_2": {
+    "question": "Which type of suspension must contain suitable flavoring and sweetening agents?",
+    "options": {
+      "A": "Oral suspensions",
+      "B": "Topical suspensions",
+      "C": "Parenteral suspensions",
+      "D": "Ophthalmic suspensions"
+    },
+    "answer": "A"
+  },
+  "q9_2": {
+    "question": "Which type of suspension should be free from gritty particles?",
+    "options": {
+      "A": "Oral suspensions",
+      "B": "Topical suspensions",
+      "C": "Parenteral suspensions",
+      "D": "All of the above"
+    },
+    "answer": "B"
+  },
+  "q10_2": {
+    "question": "Which two types of suspensions must be sterile?",
+    "options": {
+      "A": "Oral and Topical",
+      "B": "Topical and Parenteral",
+      "C": "Parenteral and Ophthalmic",
+      "D": "Oral and Ophthalmic"
+    },
+    "answer": "C"
+  },
+  "q11_2": {
+    "question": "What special property should parenteral suspensions possess?",
+    "options": {
+      "A": "Syringability",
+      "B": "Good taste",
+      "C": "High viscosity",
+      "D": "Adsorptive action"
+    },
+    "answer": "A"
+  },
+  "q12_2": {
+    "question": "What is a key requirement for the particles in ophthalmic suspensions?",
+    "options": {
+      "A": "They should be very fine particles.",
+      "B": "They should be large particles.",
+      "C": "They should be gritty.",
+      "D": "They should be highly soluble."
+    },
+    "answer": "A"
+  },
+  "q13_2": {
+    "question": "Oral suspensions are useful for which patients?",
+    "options": {
+      "A": "Patients who prefer solid dosage forms.",
+      "B": "Patients who have problems swallowing solid dosage forms.",
+      "C": "Patients who are unconscious.",
+      "D": "Patients requiring sterile medication."
+    },
+    "answer": "B"
+  },
+  "q14_2": {
+    "question": "Drugs with an unpleasant taste in solution, like paracetamol, can be formulated as what?",
+    "options": {
+      "A": "A palatable suspension",
+      "B": "An elixir",
+      "C": "A parenteral suspension",
+      "D": "An ophthalmic solution"
+    },
+    "answer": "A"
+  },
+  "q15_2": {
+    "question": "Finely divided solids like kaolin and magnesium carbonate are given as suspensions for what action in the GIT?",
+    "options": {
+      "A": "Higher surface area for adsorptive and neutralizing actions.",
+      "B": "To mask their unpleasant taste.",
+      "C": "To bypass the GIT.",
+      "D": "To ensure sterility."
+    },
+    "answer": "A"
+  },
+  "q16_2": {
+    "question": "The consistency of topical suspensions may range from:",
+    "options": {
+      "A": "Fluid to paste",
+      "B": "Sterile to non-sterile",
+      "C": "Sweet to bitter",
+      "D": "Colloidal to coarse"
+    },
+    "answer": "A"
+  },
+  "q17_2": {
+    "question": "What is given as an example of a topical suspension that leaves a deposit on the skin after the aqueous phase evaporates?",
+    "options": {
+      "A": "Calamine lotion",
+      "B": "Zinc cream",
+      "C": "Cholera vaccine",
+      "D": "Barium sulphate"
+    },
+    "answer": "A"
+  },
+  "q18_2": {
+    "question": "Zinc cream is a topical suspension with what consistency?",
+    "options": {
+      "A": "Fluid",
+      "B": "Semisolid",
+      "C": "Gaseous",
+      "D": "Aqueous"
+    },
+    "answer": "B"
+  },
+  "q19_2": {
+    "question": "In what phase is the high percentage of powders in Zinc cream dispersed?",
+    "options": {
+      "A": "An aqueous phase",
+      "B": "An oily (paraffin) phase",
+      "C": "A non-aqueous solvent",
+      "D": "A gaseous phase"
+    },
+    "answer": "B"
+  },
+  "q20_2": {
+    "question": "Parenteral suspensions are used to control what?",
+    "options": {
+      "A": "The rate of absorption",
+      "B": "The taste of the drug",
+      "C": "The grittiness of the particles",
+      "D": "The sterility"
+    },
+    "answer": "A"
+  },
+  "q21_2": {
+    "question": "In parenteral suspensions, the absorption rate is dependent on what?",
+    "options": {
+      "A": "The dissolution rate of the solid",
+      "B": "The flavoring agent",
+      "C": "The viscosity",
+      "D": "The sterility"
+    },
+    "answer": "A"
+  },
+  "q22_2": {
+    "question": "How can the duration and absorption of a parenteral suspension be controlled?",
+    "options": {
+      "A": "By varying the size of the dispersed solid particles.",
+      "B": "By adding sweetening agents.",
+      "C": "By making it non-sterile.",
+      "D": "By adding gritty particles."
+    },
+    "answer": "A"
+  },
+  "q23_2": {
+    "question": "Cholera vaccine is given as an example of a dispersion of:",
+    "options": {
+      "A": "Killed microorganisms",
+      "B": "Adsorbed toxoid",
+      "C": "Barium sulphate",
+      "D": "Tetracycline hydrochloride"
+    },
+    "answer": "A"
+  },
+  "q24_2": {
+    "question": "Why are some vaccines formulated as toxoids adsorbed onto a substrate like aluminum hydroxide?",
+    "options": {
+      "A": "For prolonged antigenic stimulus",
+      "B": "To improve the taste",
+      "C": "To make it sterile",
+      "D": "To examine the alimentary tract"
+    },
+    "answer": "A"
+  },
+  "q25_2": {
+    "question": "Barium sulphate is an X-ray contrast media used for the examination of:",
+    "options": {
+      "A": "The alimentary tract",
+      "B": "The bronchial tract",
+      "C": "The eyes",
+      "D": "The injection site"
+    },
+    "answer": "A"
+  },
+  "q26_2": {
+    "question": "What is propyliodone used to examine?",
+    "options": {
+      "A": "The alimentary tract",
+      "B": "The bronchial tract",
+      "C": "The eyes",
+      "D": "The injection site"
+    },
+    "answer": "B"
+  },
+  "q27_2": {
+    "question": "Ophthalmic suspensions are used for drugs that are unstable in:",
+    "options": {
+      "A": "Aqueous solution",
+      "B": "Non-aqueous solvents",
+      "C": "Oily liquids",
+      "D": "Solid form"
+    },
+    "answer": "A"
+  },
+  "q28_2": {
+    "question": "What non-aqueous solvent is used for dispersing tetracycline hydrochloride for ophthalmic use?",
+    "options": {
+      "A": "Fractioned coconut oil",
+      "B": "Arachis oil",
+      "C": "Water",
+      "D": "Paraffin"
+    },
+    "answer": "A"
+  },
+  "q29_2": {
+    "question": "Which is a method used to increase the stability of an easily degraded drug?",
+    "options": {
+      "A": "Synthesize an insoluble derivative and formulate it as a suspension.",
+      "B": "Dissolve it completely in an aqueous solution.",
+      "C": "Increase the particle size.",
+      "D": "Use a deflocculated system."
+    },
+    "answer": "A"
+  },
+  "q30_2": {
+    "question": "What is the shelf life of reconstituted Ampicillin at room temperature?",
+    "options": {
+      "A": "7 days",
+      "B": "14 days",
+      "C": "1 day",
+      "D": "30 days"
+    },
+    "answer": "A"
+  },
+  "q31_2": {
+    "question": "What is the shelf life of reconstituted Ampicillin when refrigerated?",
+    "options": {
+      "A": "7 days",
+      "B": "14 days",
+      "C": "1 day",
+      "D": "30 days"
+    },
+    "answer": "B"
+  },
+  "q32_2": {
+    "question": "How can a drug that degrades in water be formulated?",
+    "options": {
+      "A": "As a suspension in a non-aqueous vehicle.",
+      "B": "As an aqueous solution.",
+      "C": "As an insoluble salt.",
+      "D": "As a reconstituted suspension with water."
+    },
+    "answer": "A"
+  },
+  "q33_2": {
+    "question": "Phenoxmethylpenicillin oral suspension is given as an example of a drug suspended in what non-aqueous vehicle?",
+    "options": {
+      "A": "Coconut oil",
+      "B": "Water",
+      "C": "Arachis oil",
+      "D": "Paraffin"
+    },
+    "answer": "A"
+  },
+  "q34_2": {
+    "question": "Which of these is NOT listed as a property of a good pharmaceutical suspension?",
+    "options": {
+      "A": "Good pourability",
+      "B": "Uniform particle size distribution",
+      "C": "High viscosity that makes removal difficult",
+      "D": "Ease of redispersion of settled particles"
+    },
+    "answer": "C"
+  },
+  "q35_2": {
+    "question": "A good suspension should be physically, chemically, and...?",
+    "options": {
+      "A": "Resistant against microbial contamination",
+      "B": "More stable than solutions",
+      "C": "Oily in nature",
+      "D": "Able to form a hard cake"
+    },
+    "answer": "A"
+  },
+  "q36_2": {
+    "question": "What note (NB) is made about the stability of suspensions compared to solutions?",
+    "options": {
+      "A": "Suspensions are more stable than solutions.",
+      "B": "Suspensions are less stable than solutions.",
+      "C": "They have equal stability.",
+      "D": "Stability is not a concern."
+    },
+    "answer": "A"
+  },
+  "q37_2": {
+    "question": "Which of these is NOT a theory involved in the disperse phase (in-soluble powder)?",
+    "options": {
+      "A": "Interfacial phenomenon",
+      "B": "Caking",
+      "C": "Sedimentation concept",
+      "D": "Stokes' law for solutions"
+    },
+    "answer": "D"
+  },
+  "q38_2": {
+    "question": "According to the 'Interfacial phenomenon', why are small particles thermodynamically unstable?",
+    "options": {
+      "A": "They have a large surface area associated with a surface free energy.",
+      "B": "They are held together by weak Van der Waals forces.",
+      "C": "They form aggregates and hard cakes.",
+      "D": "They can be stabilized by surfactants."
+    },
+    "answer": "A"
+  },
+  "q39_2": {
+    "question": "What do particles with high energy tend to do?",
+    "options": {
+      "A": "Group together to reduce surface free energy.",
+      "B": "Disperse evenly and completely.",
+      "C": "Dissolve in the medium.",
+      "D": "Resist settling."
+    },
+    "answer": "A"
+  },
+  "q40_2": {
+    "question": "What are 'floccules'?",
+    "options": {
+      "A": "Groupings of particles held together by weak Van der Waals forces.",
+      "B": "Particles adhered by stronger forces to form a hard cake.",
+      "C": "Particles that are thermodynamically stable.",
+      "D": "Agents used to reduce interfacial tension."
+    },
+    "answer": "A"
+  },
+  "q41_2": {
+    "question": "What is the term for particles adhered by stronger forces?",
+    "options": {
+      "A": "Aggregates (forming a hard cake)",
+      "B": "Floccules",
+      "C": "Colloids",
+      "D": "Surfactants"
+    },
+    "answer": "A"
+  },
+  "q42_2": {
+    "question": "How can the system achieve a state of stability and reduce surface free energy?",
+    "options": {
+      "A": "By reduction of interfacial tension using surfactants.",
+      "B": "By increasing the surface area.",
+      "C": "By forming a colloidal dispersion.",
+      "D": "By increasing particle size."
+    },
+    "answer": "A"
+  },
+  "q43_2": {
+    "question": "In the equation $ΔF = σ · ΔA$, what does $σ$ (sigma) represent?",
+    "options": {
+      "A": "Interfacial tension",
+      "B": "Surface free energy",
+      "C": "Increase in total surface area",
+      "D": "Density of solid particles"
+    },
+    "answer": "A"
+  },
+  "q44_2": {
+    "question": "What is 'Caking'?",
+    "options": {
+      "A": "Growing and fusing crystals together to form a solid aggregate.",
+      "B": "A loose aggregation of particles held by weak bonds.",
+      "C": "The reduction of interfacial tension.",
+      "D": "The movement of particles due to Brownian motion."
+    },
+    "answer": "A"
+  },
+  "q45_2": {
+    "question": "Why is a cake undesirable?",
+    "options": {
+      "A": "It resists breakup upon shaking.",
+      "B": "It is a loose aggregation of particles.",
+      "C": "It is easily redispersed.",
+      "D": "It is held together by weak bonds."
+    },
+    "answer": "A"
+  },
+  "q46_2": {
+    "question": "To overcome caking, a suspension should be in the form of loose aggregations termed:",
+    "options": {
+      "A": "Floc or floccules",
+      "B": "Cake or aggregates",
+      "C": "Colloids",
+      "D": "Surfactants"
+    },
+    "answer": "A"
+  },
+  "q47_2": {
+    "question": "In the 'Sedimentation Concept', what can particle collisions result in?",
+    "options": {
+      "A": "Coagulation",
+      "B": "Brownian movement",
+      "C": "A stable system where particles rebound",
+      "D": "Solvation"
+    },
+    "answer": "A"
+  },
+  "q48_2": {
+    "question": "What is the term for permanent contact of particles leading to larger aggregates that sediment out?",
+    "options": {
+      "A": "Coagulation",
+      "B": "Flocculation",
+      "C": "Caking",
+      "D": "Wetting"
+    },
+    "answer": "A"
+  },
+  "q49_2": {
+    "question": "If particles rebound after collision, they remain freely suspended and form a:",
+    "options": {
+      "A": "Stable system",
+      "B": "Flocculated system",
+      "C": "Coagulated system",
+      "D": "Cake"
+    },
+    "answer": "A"
+  },
+  "q50_2": {
+    "question": "In Stokes' law, $V = d^2g(σ - ρ) / 18n$, what does 'd' represent?",
+    "options": {
+      "A": "The diameter of particles",
+      "B": "The density of solid particles",
+      "C": "The density of the dispersion phase",
+      "D": "The velocity of sedimentation"
+    },
+    "answer": "A"
+  },
+  "q51_2": {
+    "question": "In Stokes' law, $V = d^2g(σ - ρ) / 18n$, what does 'ρ' (rho) represent?",
+    "options": {
+      "A": "The diameter of particles",
+      "B": "The density of solid particles",
+      "C": "The density of the dispersion phase",
+      "D": "The viscosity of the dispersion phase"
+    },
+    "answer": "C"
+  },
+  "q52_2": {
+    "question": "In Stokes' law, $V = d^2g(σ - ρ) / 18n$, what does 'n' represent?",
+    "options": {
+      "A": "The diameter of particles",
+      "B": "The density of solid particles",
+      "C": "The density of the dispersion phase",
+      "D": "The viscosity of the dispersion phase"
+    },
+    "answer": "D"
+  },
+  "q53_2": {
+    "question": "According to Stokes' law, what is the relationship between particle size ('d') and velocity of sedimentation ('V')?",
+    "options": {
+      "A": "Larger particles exhibit greater velocity.",
+      "B": "Smaller particles exhibit greater velocity.",
+      "C": "There is no relationship.",
+      "D": "It is an inverse relationship."
+    },
+    "answer": "A"
+  },
+  "q54_2": {
+    "question": "Why must we avoid *too much* decrease in particle size?",
+    "options": {
+      "A": "Because fine particles will form a compact cake.",
+      "B": "Because fine particles settle faster.",
+      "C": "Because fine particles increase velocity.",
+      "D": "Because fine particles are harder to wet."
+    },
+    "answer": "A"
+  },
+  "q55_2": {
+    "question": "What is the relationship between velocity of sedimentation ('V') and viscosity ('n')?",
+    "options": {
+      "A": "It is inversely proportional.",
+      "B": "It is directly proportional.",
+      "C": "There is no relationship.",
+      "D": "Viscosity only affects density."
+    },
+    "answer": "A"
+  },
+  "q56_2": {
+    "question": "Why is a product with *very high* viscosity not desirable?",
+    "options": {
+      "A": "Removal from the container and re-dispersibility will be difficult.",
+      "B": "It will cause particles to settle faster.",
+      "C": "It will cause the formation of a cake.",
+      "D": "It does not conform to Stokes' law."
+    },
+    "answer": "A"
+  },
+  "q57_2": {
+    "question": "What are 'Diffusible solids' and 'In-diffusible solids' categories of?",
+    "options": {
+      "A": "Nature of dispersed phase",
+      "B": "Methods of preparation",
+      "C": "Nature of sediment",
+      "D": "Route of administration"
+    },
+    "answer": "A"
+  },
+  "q58_2": {
+    "question": "'Precipitate forming liquids' and 'Products of chemical reactions' are classifications according to:",
+    "options": {
+      "A": "Nature of dispersed phase",
+      "B": "Methods of preparation",
+      "C": "Nature of sediment",
+      "D": "Route of administration"
+    },
+    "answer": "B"
+  },
+  "q59_2": {
+    "question": "What are the two types of suspension according to the 'nature of sediment'?",
+    "options": {
+      "A": "Flocculated and Deflocculated",
+      "B": "Colloidal and Coarse",
+      "C": "Diffusible and In-diffusible",
+      "D": "Aqueous and Oily"
+    },
+    "answer": "A"
+  },
+  "q60_2": {
+    "question": "In which type of suspension do solid particles aggregate into a 'network like structure'?",
+    "options": {
+      "A": "Flocculated Suspensions",
+      "B": "Deflocculated Suspensions",
+      "C": "Colloidal Dispersions",
+      "D": "Coarse Suspensions"
+    },
+    "answer": "A"
+  },
+  "q61_2": {
+    "question": "In which type of suspension do solid particles exist as 'separate entities'?",
+    "options": {
+      "A": "Flocculated Suspensions",
+      "B": "Deflocculated Suspensions",
+      "C": "Colloidal Dispersions",
+      "D": "Coarse Suspensions"
+    },
+    "answer": "B"
+  },
+  "q62_2": {
+    "question": "Which type of suspension forms a 'hard cake'?",
+    "options": {
+      "A": "Flocculated Suspensions",
+      "B": "Deflocculated Suspensions",
+      "C": "Oral Suspensions",
+      "D": "Topical Suspensions"
+    },
+    "answer": "B"
+  },
+  "q63_2": {
+    "question": "Which type of suspension has a *high* rate of sedimentation?",
+    "options": {
+      "A": "Flocculated Suspensions",
+      "B": "Deflocculated Suspensions",
+      "C": "Ophthalmic Suspensions",
+      "D": "Stable Suspensions"
+    },
+    "answer": "A"
+  },
+  "q64_2": {
+    "question": "Which type of suspension has a *low* rate of sedimentation?",
+    "options": {
+      "A": "Flocculated Suspensions",
+      "B": "Deflocculated Suspensions",
+      "C": "Parenteral Suspensions",
+      "D": "Unstable Suspensions"
+    },
+    "answer": "B"
+  },
+  "q65_2": {
+    "question": "Which type of suspension is 'more elegant' in appearance?",
+    "options": {
+      "A": "Flocculated Suspensions",
+      "B": "Deflocculated Suspensions",
+      "C": "In-diffusible Suspensions",
+      "D": "Coarse Suspensions"
+    },
+    "answer": "B"
+  },
+  "q66_2": {
+    "question": "Why is a deflocculated suspension considered 'more elegant'?",
+    "options": {
+      "A": "The dispersed phase remains suspended for a long time.",
+      "B": "The sediment is loose and easily re-dispersible.",
+      "C": "The supernatant liquid is clear.",
+      "D": "The final volume of sediment is large."
+    },
+    "answer": "A"
+  },
+  "q67_2": {
+    "question": "In a deflocculated suspension, what is a major problem with the sediment?",
+    "options": {
+      "A": "It becomes compacted and very difficult to redisperse (caking).",
+      "B": "It is loose and easily redispersed.",
+      "C": "The final volume of sediment is very large.",
+      "D": "The supernatant remains turbid."
+    },
+    "answer": "A"
+  },
+  "q68_2": {
+    "question": "In a flocculated suspension, what is the 'final volume of sediment'?",
+    "options": {
+      "A": "Very small",
+      "B": "Large",
+      "C": "Non-existent",
+      "D": "Compacted"
+    },
+    "answer": "B"
+  },
+  "q69_2": {
+    "question": "Which of these is an approach for developing stable suspensions?",
+    "options": {
+      "A": "The use of structured vehicle (increase viscosity)",
+      "B": "The use of wetting agents",
+      "C": "The application of the principles of flocculation",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  "q70_2": {
+    "question": "What is the goal of using a 'structured vehicle'?",
+    "options": {
+      "A": "To maintain flocculated particles in suspension.",
+      "B": "To decrease viscosity.",
+      "C": "To cause caking.",
+      "D": "To increase particle size."
+    },
+    "answer": "A"
+  },
+  "q71_2": {
+    "question": "The goal of using flocculation is to produce flocs that settle rapidly but are...",
+    "options": {
+      "A": "Easily resuspended",
+      "B": "Difficult to resuspend",
+      "C": "Permanent",
+      "D": "Small in volume"
+    },
+    "answer": "A"
+  },
+  "q72_2": {
+    "question": "What flow types are desirable for a structured vehicle?",
+    "options": {
+      "A": "Pseudoplastic and plastic",
+      "B": "Newtonian and Dilatant",
+      "C": "Dilatant and Pseudoplastic",
+      "D": "Newtonian only"
+    },
+    "answer": "A"
+  },
+  "q73_2": {
+    "question": "It is desirable for what property to be associated with pseudoplastic and plastic flow?",
+    "options": {
+      "A": "Thixotropy",
+      "B": "Viscosity",
+      "C": "Sedimentation",
+      "D": "Caking"
+    },
+    "answer": "A"
+  },
+  "q74_2": {
+    "question": "What is the 'shear-thinning' property useful for?",
+    "options": {
+      "A": "Facilitating the reformation of a uniform dispersion when shear is applied.",
+      "B": "Entrapping particles so no settling occurs.",
+      "C": "Making the product hard to pour.",
+      "D": "Forming flocculated particles."
+    },
+    "answer": "A"
+  },
+  "q75_2": {
+    "question": "When is 'optimum physical stability' obtained?",
+    "options": {
+      "A": "With flocculated particles in a structured vehicle.",
+      "B": "With deflocculated particles in a non-structured vehicle.",
+      "C": "With large particles and low viscosity.",
+      "D": "With a Newtonian flow system."
+    },
+    "answer": "A"
+  },
+  "q76_2": {
+    "question": "Which is NOT listed as an advantage of small particle size?",
+    "options": {
+      "A": "Avoid change in particle size distribution",
+      "B": "Control the rate of dissolution",
+      "C": "Enhance bioavailability",
+      "D": "Impart gritty texture"
+    },
+    "answer": "D"
+  },
+  "q77_2": {
+    "question": "Why is the drug subdivided *prior* to formulation?",
+    "options": {
+      "A": "The rate of sedimentation is retarded by a reduction in size.",
+      "B": "To make it easier to add flocculating agents.",
+      "C": "To increase the rate of sedimentation.",
+      "D": "To make the product gritty."
+    },
+    "answer": "A"
+  },
+  "q78_2": {
+    "question": "Large particles, about 5 µm, will impart what texture to the product?",
+    "options": {
+      "A": "Gritty texture",
+      "B": "Smooth texture",
+      "C": "Oily texture",
+      "D": "Aqueous texture"
+    },
+    "answer": "A"
+  },
+  "q79_2": {
+    "question": "Particles over what size can block a hypodermic needle?",
+    "options": {
+      "A": "Over 25 µm",
+      "B": "Over 1 µm",
+      "C": "Over 5 µm",
+      "D": "Any size"
+    },
+    "answer": "A"
+  },
+  "q80_2": {
+    "question": "What is 'Crystal growth'?",
+    "options": {
+      "A": "An increase in particle size that occurs on storage.",
+      "B": "The formation of floccules.",
+      "C": "The subdivision of the drug.",
+      "D": "The formation of a stable polymorph."
+    },
+    "answer": "A"
+  },
+  "q81_2": {
+    "question": "Crystal growth is particularly likely if what occurs?",
+    "options": {
+      "A": "Temperature fluctuations",
+      "B": "Constant temperature",
+      "C": "Vigorous shaking",
+      "D": "Use of a structured vehicle"
+    },
+    "answer": "A"
+  },
+  "q82_2": {
+    "question": "If a drug is 'poly-dispersed', which particles will exhibit greater solubility?",
+    "options": {
+      "A": "The very small crystals (less than 1µ diameter)",
+      "B": "The larger ones",
+      "C": "All particles equally",
+      "D": "The flocculated particles"
+    },
+    "answer": "A"
+  },
+  "q83_2": {
+    "question": "Over time, what happens to poly-dispersed particles?",
+    "options": {
+      "A": "Small crystals get smaller, large particles get larger.",
+      "B": "All particles become uniform.",
+      "C": "Large particles get smaller, small crystals get larger.",
+      "D": "They all dissolve."
+    },
+    "answer": "A"
+  },
+  "q84_2": {
+    "question": "How can crystal growth be prevented?",
+    "options": {
+      "A": "Use a surfactant or use the stable polymorphic form of the drug.",
+      "B": "Use a poly-dispersed system.",
+      "C": "Store the suspension with temperature fluctuations.",
+      "D": "Use the metastable state of the drug."
+    },
+    "answer": "A"
+  },
+  "q85_2": {
+    "question": "How do surfactants or polymeric colloids help prevent crystal growth?",
+    "options": {
+      "A": "They adsorb on to the surface of each particle.",
+      "B": "They increase the solubility of small crystals.",
+      "C": "They decrease the solubility of large crystals.",
+      "D": "They promote temperature fluctuations."
+    },
+    "answer": "A"
+  },
+  "q86_2": {
+    "question": "Which polymorphic form of a drug is the 'most soluble'?",
+    "options": {
+      "A": "The metastable state",
+      "B": "The stable state",
+      "C": "The crystalline state",
+      "D": "The flocculated state"
+    },
+    "answer": "A"
+  },
+  "q87_2": {
+    "question": "What is the purpose of a 'wetting agent'?",
+    "options": {
+      "A": "To decrease the hydrophobicity of particles.",
+      "B": "To increase the hydrophobicity of particles.",
+      "C": "To promote crystal growth.",
+      "D": "To form a hard cake."
+    },
+    "answer": "A"
+  },
+  "q88_2": {
+    "question": "How do wetting agents work?",
+    "options": {
+      "A": "They get adsorbed at the solid-liquid interface.",
+      "B": "They increase the interfacial tension.",
+      "C": "They prevent adsorption at the solid-liquid interface.",
+      "D": "They only work on hydrophilic powders."
+    },
+    "answer": "A"
+  },
+  "q89_2": {
+    "question": "What is a 'Hydrophilic Powder'?",
+    "options": {
+      "A": "Soluble solids easily wetted by water (e.g., talc, ZnO).",
+      "B": "Powders not easily wetted by water (e.g., sulfur).",
+      "C": "Powders that require a surfactant.",
+      "D": "Powders that form a large contact angle."
+    },
+    "answer": "A"
+  },
+  "q90_2": {
+    "question": "What is a 'Hydrophobic Powder'?",
+    "options": {
+      "A": "Powders not easily wetted by water (e.g., sulfur, charcoal).",
+      "B": "Powders easily wetted by water (e.g., talc, ZnO).",
+      "C": "Powders that form a small contact angle.",
+      "D": "Powders that dissolve in water."
+    },
+    "answer": "A"
+  },
+  "q91_2": {
+    "question": "Which of these is NOT a type of wetting agent?",
+    "options": {
+      "A": "Surfactants",
+      "B": "Hydrophilic colloids",
+      "C": "Solvents",
+      "D": "Electrolytes"
+    },
+    "answer": "D"
+  },
+  "q92_2": {
+    "question": "What is the mechanism of action for 'Surface active agents' (surfactants) as wetting agents?",
+    "options": {
+      "A": "Reduce interfacial tension between solid particles and vehicle.",
+      "B": "Coat the surface and impart hydrophilic character.",
+      "C": "Penetrate aggregates and displace air.",
+      "D": "Increase the zeta potential."
+    },
+    "answer": "A"
+  },
+  "q93_2": {
+    "question": "What HLB value is typical for non-ionic surfactants used as wetting agents?",
+    "options": {
+      "A": "Between 7 and 9",
+      "B": "Less than 7",
+      "C": "Greater than 9",
+      "D": "0.1%"
+    },
+    "answer": "A"
+  },
+  "q94_2": {
+    "question": "What concentration of non-ionic surfactants is typically used for wetting?",
+    "options": {
+      "A": "Up to 0.1%",
+      "B": "1%",
+      "C": "7-9%",
+      "D": "10%"
+    },
+    "answer": "A"
+  },
+  "q95_2": {
+    "question": "What are Polysorbate (Tweens) and sorbitan esters (Spans) used for?",
+    "options": {
+      "A": "As wetting agents for oral use.",
+      "B": "As wetting agents for parenteral use.",
+      "C": "As hydrophilic colloids.",
+      "D": "As solvents."
+    },
+    "answer": "A"
+  },
+  "q96_2": {
+    "question": "What are Pluronics and lethicin used for?",
+    "options": {
+      "A": "As wetting agents for oral use.",
+      "B": "As wetting agents for parenteral use.",
+      "C": "As hydrophilic colloids.",
+      "D": "As solvents."
+    },
+    "answer": "B"
+  },
+  "q97_2": {
+    "question": "What is a disadvantage of using surfactants as wetting agents?",
+    "options": {
+      "A": "Excessive foaming",
+      "B": "Formation of a flocculated system",
+      "C": "Increased interfacial tension",
+      "D": "High concentration needed"
+    },
+    "answer": "A"
+  },
+  "q98_2": {
+    "question": "How do 'Hydrophilic colloids' act as wetting agents?",
+    "options": {
+      "A": "By coating the surface of hydrophobic particles.",
+      "B": "By reducing interfacial tension.",
+      "C": "By penetrating pores to displace air.",
+      "D": "By forming a deflocculated system."
+    },
+    "answer": "A"
+  },
+  "q99_2": {
+    "question": "Acacia, bentonite, and cellulose derivatives are examples of what?",
+    "options": {
+      "A": "Hydrophilic colloids",
+      "B": "Surfactants",
+      "C": "Solvents",
+      "D": "Electrolytes"
+    },
+    "answer": "A"
+  },
+  "q100_2": {
+    "question": "What is a disadvantage of hydrophilic colloids as wetting agents?",
+    "options": {
+      "A": "They may produce a deflocculated system.",
+      "B": "They cause excessive foaming.",
+      "C": "They are hydrophobic.",
+      "D": "They cannot be used at low concentrations."
+    },
+    "answer": "A"
+  },
+  "q101_2": {
+    "question": "How do 'Solvents' like alcohol and glycerol act as wetting agents?",
+    "options": {
+      "A": "They penetrate aggregates and displace air from pores.",
+      "B": "They coat the surface of particles.",
+      "C": "They reduce interfacial tension.",
+      "D": "They cause flocculation."
+    },
+    "answer": "A"
+  },
+  "q102_2": {
+    "question": "What is 'Controlled flocculation'?",
+    "options": {
+      "A": "Formation of a loose aggregation of discrete particles.",
+      "B": "Formation of a hard cake.",
+      "C": "A system where particles exist as separate entities.",
+      "D": "The reduction of interfacial tension by surfactants."
+    },
+    "answer": "A"
+  },
+  "q103_2": {
+    "question": "What is formed when a charged surface comes in contact with an aqueous medium?",
+    "options": {
+      "A": "An electrical double layer",
+      "B": "A deflocculated system",
+      "C": "A hard cake",
+      "D": "A structured vehicle"
+    },
+    "answer": "A"
+  },
+  "q104_2": {
+    "question": "What are 'counter ions'?",
+    "options": {
+      "A": "Ions attracted towards the charged surface.",
+      "B": "Ions of like charge repelled from the surface.",
+      "C": "Ions that form the electrical double layer.",
+      "D": "Inorganic electrolytes."
+    },
+    "answer": "A"
+  },
+  "q105_2": {
+    "question": "Which of these is NOT a method to achieve controlled flocculation?",
+    "options": {
+      "A": "Use of inorganic electrolytes or ionic surfactants",
+      "B": "Addition of polymers for cross-linking",
+      "C": "Use of hydrophilic colloids (suspending agents)",
+      "D": "Use of a high-viscosity, non-structured vehicle"
+    },
+    "answer": "D"
+  },
+  "q106_2": {
+    "question": "How do inorganic electrolytes achieve controlled flocculation?",
+    "options": {
+      "A": "By adding an ion with a charge opposite to the particles.",
+      "B": "By increasing the zeta potential.",
+      "C": "By preventing cross-linking.",
+      "D": "By causing the formation of a hard cake."
+    },
+    "answer": "A"
+  },
+  "q107_2": {
+    "question": "What is the 'zeta potential'?",
+    "options": {
+      "A": "The electrostatic charge on the particles.",
+      "B": "The surface potential.",
+      "C": "The stern potential.",
+      "D": "The distance from the particle surface."
+    },
+    "answer": "A"
+  },
+  "q108_2": {
+    "question": "What is the mechanism of action for 'Electrolytes' as flocculating agents?",
+    "options": {
+      "A": "Decrease electrical barrier and zeta potential.",
+      "B": "Increase electrical barrier and zeta potential.",
+      "C": "Coat the particle surface.",
+      "D": "Displace air from pores."
+    },
+    "answer": "A"
+  },
+  "q109_2": {
+    "question": "What is the 'Schultz-Hardy rule'?",
+    "options": {
+      "A": "The ability of an electrolyte to flocculate depends on the valency of ions.",
+      "B": "The rate of sedimentation depends on particle size.",
+      "C": "The viscosity of a vehicle must be pseudoplastic.",
+      "D": "Surfactants must have an HLB between 7 and 9."
+    },
+    "answer": "A"
+  },
+  "q110_2": {
+    "question": "According to the Schultz-Hardy rule, how much more effective are divalent ions than monovalent ions?",
+    "options": {
+      "A": "Ten times",
+      "B": "Two times",
+      "C": "One hundred times",
+      "D": "One thousand times"
+    },
+    "answer": "A"
+  },
+  "q111_2": {
+    "question": "The graph on page 31 shows that 'No caking' occurs at:",
+    "options": {
+      "A": "A specific range of zeta potential, where sedimentation volume is high.",
+      "B": "A high positive or high negative zeta potential.",
+      "C": "A low sedimentation volume.",
+      "D": "The lowest point of the zeta potential curve."
+    },
+    "answer": "A"
+  },
+  "q112_2": {
+    "question": "What type of suspension has a clear boundary and clear supernatant liquid?",
+    "options": {
+      "A": "Flocculated suspension",
+      "B": "Deflocculated suspension",
+      "C": "Colloidal dispersion",
+      "D": "Coarse suspension"
+    },
+    "answer": "A"
+  },
+  "q113_2": {
+    "question": "What type of suspension has no clear boundary and a turbid supernatant?",
+    "options": {
+      "A": "Flocculated suspension",
+      "B": "Deflocculated suspension",
+      "C": "Parenteral suspension",
+      "D": "Ophthalmic suspension"
+    },
+    "answer": "B"
+  },
+  "q114_2": {
+    "question": "According to the rheology graph, which flow type shows a sharp increase in shear stress at a high shear rate?",
+    "options": {
+      "A": "Dilatant",
+      "B": "Newtonian",
+      "C": "Plastic",
+      "D": "Pseudoplastic"
+    },
+    "answer": "A"
+  },
+  "q115_2": {
+    "question": "Which flow type shows shear stress as directly proportional to the shear rate (a straight line from the origin)?",
+    "options": {
+      "A": "Dilatant",
+      "B": "Newtonian",
+      "C": "Plastic",
+      "D": "Pseudoplastic"
+    },
+    "answer": "B"
+  },
+  "q116_2": {
+    "question": "Which flow type requires a 'yield value' (a certain amount of stress) before it begins to flow?",
+    "options": {
+      "A": "Dilatant",
+      "B": "Newtonian",
+      "C": "Plastic",
+      "D": "Pseudoplastic"
+    },
+    "answer": "C"
+  },
+  "q117_2": {
+    "question": "Which flow type is 'shear-thinning', meaning its viscosity decreases as shear rate increases?",
+    "options": {
+      "A": "Dilatant",
+      "B": "Newtonian",
+      "C": "Pseudoplastic",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  "q118_2": {
+    "question": "What are 'co-ions'?",
+    "options": {
+      "A": "Ions of like charge that are repelled away from the surface.",
+      "B": "Ions that are attracted to the surface.",
+      "C": "Ions that form the Stern layer.",
+      "D": "Ions that have no charge."
+    },
+    "answer": "A"
+  },
+  "q119_2": {
+    "question": "The electrical double layer is made up of the charged particles and:",
+    "options": {
+      "A": "The Stern layer and Diffuse layer",
+      "B": "The co-ions and counter-ions",
+      "C": "The floccules and aggregates",
+      "D": "The dispersed phase and dispersion medium"
+    },
+    "answer": "A"
+  },
+  "q120_2": {
+    "question": "What does the 'Slipping plane' separate?",
+    "options": {
+      "A": "The Stern Layer from the Diffuse Layer",
+      "B": "The particle surface from the Stern Layer",
+      "C": "The entire electrical double layer from the bulk liquid",
+      "D": "The counter-ions from the co-ions"
+    },
+    "answer": "C"
+  },
+  "q1_3": {
+    "question": "What is the mechanism of action for electrolytes as flocculating agents?",
+    "options": {
+      "A": "Decrease the electrical barrier between particles and decrease zeta potential.",
+      "B": "Increase the electrical barrier and zeta potential.",
+      "C": "Coat the particle surface with a hydrophilic layer.",
+      "D": "Reduce interfacial tension."
+    },
+    "answer": "A"
+  },
+  "q2_3": {
+    "question": "What is the 'Schultz-Hardy rule' related to?",
+    "options": {
+      "A": "The effect of ion valency on the ability of an electrolyte to flocculate particles.",
+      "B": "The relationship between particle size and sedimentation rate.",
+      "C": "The ideal rheological properties of a suspension.",
+      "D": "The mechanism of action of surfactants."
+    },
+    "answer": "A"
+  },
+  "q3_3": {
+    "question": "According to the Schultz-Hardy rule, how much more effective are trivalent ions than monovalent ions at flocculation?",
+    "options": {
+      "A": "Ten times",
+      "B": "One hundred times",
+      "C": "One thousand times",
+      "D": "They are equally effective."
+    },
+    "answer": "C"
+  },
+  "q4_3": {
+    "question": "In the Bismuth subnitrate suspension example, why is the initial system deflocculated?",
+    "options": {
+      "A": "Because of the strong force of repulsion between adjacent molecules (positive charge).",
+      "B": "Because of the addition of KH2PO4.",
+      "C": "Because the zeta potential is zero.",
+      "D": "Because it contains surfactants."
+    },
+    "answer": "A"
+  },
+  "q5_3": {
+    "question": "What happens when (KH2PO4) is added to the Bismuth subnitrate suspension?",
+    "options": {
+      "A": "The zeta potential decreases due to adsorption of negatively charged phosphate.",
+      "B": "The zeta potential increases.",
+      "C": "The system remains deflocculated.",
+      "D": "Charge reversal occurs immediately."
+    },
+    "answer": "A"
+  },
+  "q6_3": {
+    "question": "What can happen if *excessive* electrolyte is added to a suspension?",
+    "options": {
+      "A": "Charge reversal may occur, producing a deflocculated system.",
+      "B": "The desired degree of flocculation is always achieved.",
+      "C": "The zeta potential becomes infinitely large.",
+      "D": "The particles dissolve completely."
+    },
+    "answer": "A"
+  },
+  "q7_3": {
+    "question": "According to the graph, when does 'No caking' occur?",
+    "options": {
+      "A": "When the zeta potential is highly positive or highly negative.",
+      "B": "When the zeta potential is close to zero.",
+      "C": "When the sedimentation volume (F) is lowest.",
+      "D": "When the sedimentation volume (F) is highest."
+    },
+    "answer": "B"
+  },
+  "q8_3": {
+    "question": "Sodium salts of acetates, phosphates, and citrates possess what charge?",
+    "options": {
+      "A": "Negative charge",
+      "B": "Positive charge",
+      "C": "Neutral charge",
+      "D": "Variable charge"
+    },
+    "answer": "A"
+  },
+  "q9_3": {
+    "question": "How do ionic surfactants like sodium lauryl sulphate act as flocculating agents?",
+    "options": {
+      "A": "By neutralizing the surface charge on particles, reducing repulsion.",
+      "B": "By forming bridges between adjacent particles.",
+      "C": "By increasing the zeta potential significantly.",
+      "D": "By acting as wetting agents only."
+    },
+    "answer": "A"
+  },
+  "q10_3": {
+    "question": "How are non-ionic surfactants like Spans and Tweens believed to function as flocculating agents?",
+    "options": {
+      "A": "By neutralizing surface charge.",
+      "B": "By formation of bridges between adjacent particles.",
+      "C": "By decreasing the electrical barrier.",
+      "D": "By increasing interfacial tension."
+    },
+    "answer": "B"
+  },
+  "q11_3": {
+    "question": "Why is the concentration of surfactants critical when used for flocculation?",
+    "options": {
+      "A": "Because they may also act as wetting agents to achieve dispersion.",
+      "B": "Because they can cause excessive foaming.",
+      "C": "Because they only work at high concentrations.",
+      "D": "Because they are electrolytes."
+    },
+    "answer": "A"
+  },
+  "q12_3": {
+    "question": "What is another term for 'Hydrophilic Polymers' used in suspensions?",
+    "options": {
+      "A": "Suspending agents",
+      "B": "Wetting agents",
+      "C": "Flocculating agents (sometimes)",
+      "D": "Electrolytes"
+    },
+    "answer": "A"
+  },
+  "q13_3": {
+    "question": "Alginates, cellulose derivatives, and tragacanth are examples of:",
+    "options": {
+      "A": "Hydrophilic Polymers",
+      "B": "Ionic Surfactants",
+      "C": "Non-ionic Surfactants",
+      "D": "Electrolytes"
+    },
+    "answer": "A"
+  },
+  "q14_3": {
+    "question": "How do hydrophilic polymers function?",
+    "options": {
+      "A": "They form a gel-like network and adsorb onto particle surfaces.",
+      "B": "They neutralize surface charge.",
+      "C": "They reduce interfacial tension.",
+      "D": "They decrease the zeta potential."
+    },
+    "answer": "A"
+  },
+  "q15_3": {
+    "question": "What is a primary use of suspending agents?",
+    "options": {
+      "A": "To increase the viscosity of the continuous phase.",
+      "B": "To decrease the viscosity of the continuous phase.",
+      "C": "To cause rapid sedimentation.",
+      "D": "To wet hydrophobic particles."
+    },
+    "answer": "A"
+  },
+  "q16_3": {
+    "question": "What does the selection of a suspending agent depend on?",
+    "options": {
+      "A": "Sedimentation rate, pourability, and spreadability.",
+      "B": "Only the sedimentation rate.",
+      "C": "Only the pourability.",
+      "D": "The charge of the particles."
+    },
+    "answer": "A"
+  },
+  "q17_3": {
+    "question": "What viscosity characteristics should an ideal suspending agent have?",
+    "options": {
+      "A": "High viscosity at low shear (storage), low viscosity at high shear (pouring).",
+      "B": "Low viscosity at low shear, high viscosity at high shear.",
+      "C": "Constant high viscosity regardless of shear.",
+      "D": "Constant low viscosity regardless of shear."
+    },
+    "answer": "A"
+  },
+  "q18_3": {
+    "question": "A suspending agent that is thixotropic and pseudoplastic is useful because:",
+    "options": {
+      "A": "It forms a gel on standing and becomes fluid when shaken.",
+      "B": "It remains fluid constantly.",
+      "C": "It forms a permanent gel that cannot be broken.",
+      "D": "It causes rapid sedimentation."
+    },
+    "answer": "A"
+  },
+  "q19_3": {
+    "question": "Which of these is NOT a main type of suspending agent listed?",
+    "options": {
+      "A": "Polysaccharides",
+      "B": "Water-soluble celluloses",
+      "C": "Hydrated silicates",
+      "D": "Surfactants"
+    },
+    "answer": "D"
+  },
+  "q20_3": {
+    "question": "What is a characteristic of Gum Acacia?",
+    "options": {
+      "A": "Low thickening properties, good protective colloid.",
+      "B": "High thickening properties, poor protective colloid.",
+      "C": "Used alone for external preparations.",
+      "D": "Forms thixotropic gels."
+    },
+    "answer": "A"
+  },
+  "q21_3": {
+    "question": "What is Compound Tragacanth Powder composed of?",
+    "options": {
+      "A": "Acacia, tragacanth, starch, and sucrose.",
+      "B": "Only tragacanth and starch.",
+      "C": "Acacia and sucrose only.",
+      "D": "Tragacanth and sodium alginate."
+    },
+    "answer": "A"
+  },
+  "q22_3": {
+    "question": "At what pH range are Tragacanth gels most stable?",
+    "options": {
+      "A": "pH 4 to 7.5",
+      "B": "pH below 4",
+      "C": "pH above 7.5",
+      "D": "pH 7 only"
+    },
+    "answer": "A"
+  },
+  "q23_3": {
+    "question": "From what source is Sodium Alginate extracted?",
+    "options": {
+      "A": "Brown seaweeds",
+      "B": "Acacia trees",
+      "C": "Tragacanth shrubs",
+      "D": "Cellulose"
+    },
+    "answer": "A"
+  },
+  "q24_3": {
+    "question": "What is the typical concentration range for Sodium Alginate as a suspending agent?",
+    "options": {
+      "A": "1% to 5%",
+      "B": "0.1% to 0.5%",
+      "C": "5% to 10%",
+      "D": "Below 1%"
+    },
+    "answer": "A"
+  },
+  "q25_3": {
+    "question": "Which water-soluble cellulose is incompatible with cationic compounds?",
+    "options": {
+      "A": "Sodium Carboxymethyl cellulose (Carmellose sodium)",
+      "B": "Methyl cellulose",
+      "C": "Hydroxyethyl cellulose",
+      "D": "Microcrystalline cellulose"
+    },
+    "answer": "A"
+  },
+  "q26_3": {
+    "question": "Which water-soluble cellulose is insoluble in hot water but dispersed in cold water?",
+    "options": {
+      "A": "Sodium Carboxymethyl cellulose",
+      "B": "Methyl cellulose",
+      "C": "Hydroxyethyl cellulose",
+      "D": "Hydroxypropyl cellulose"
+    },
+    "answer": "B"
+  },
+  "q27_3": {
+    "question": "Which water-soluble cellulose is soluble in both cold and hot water?",
+    "options": {
+      "A": "Methyl cellulose",
+      "B": "Hydroxyethyl cellulose",
+      "C": "Hydroxypropyl cellulose",
+      "D": "Sodium Carboxymethyl cellulose"
+    },
+    "answer": "B"
+  },
+  "q28_3": {
+    "question": "Which water-soluble cellulose is soluble below 40°C but insoluble above it?",
+    "options": {
+      "A": "Methyl cellulose",
+      "B": "Hydroxyethyl cellulose",
+      "C": "Hydroxypropyl cellulose",
+      "D": "Hydroxypropyl methyl cellulose"
+    },
+    "answer": "C"
+  },
+  "q29_3": {
+    "question": "What is another name for Hydroxypropyl methyl cellulose?",
+    "options": {
+      "A": "Hypermellose",
+      "B": "Carmellose",
+      "C": "Veegum",
+      "D": "Aerisol"
+    },
+    "answer": "A"
+  },
+  "q30_3": {
+    "question": "Which hydrated silicate is also known as Veegum?",
+    "options": {
+      "A": "Aluminium Magnesium Silicate",
+      "B": "Bentonite",
+      "C": "Hectorite",
+      "D": "Colloidal Silicon dioxide"
+    },
+    "answer": "A"
+  },
+  "q31_3": {
+    "question": "What property do dispersions of Aluminium Magnesium Silicate exhibit?",
+    "options": {
+      "A": "Thixotropy",
+      "B": "Newtonian flow",
+      "C": "Dilatancy",
+      "D": "Low viscosity"
+    },
+    "answer": "A"
+  },
+  "q32_3": {
+    "question": "What is Bentonite?",
+    "options": {
+      "A": "A natural colloidal hydrated aluminium silicate.",
+      "B": "A synthetic polymer of acrylic acid.",
+      "C": "A form of silicon dioxide.",
+      "D": "A water-soluble cellulose."
+    },
+    "answer": "A"
+  },
+  "q33_3": {
+    "question": "What is a characteristic property of Bentonite?",
+    "options": {
+      "A": "It absorbs large quantities of water and swells.",
+      "B": "It is soluble in water.",
+      "C": "It is used for internal preparations only.",
+      "D": "Its viscosity decreases upon heating."
+    },
+    "answer": "A"
+  },
+  "q34_3": {
+    "question": "What is Hectorite mainly used for?",
+    "options": {
+      "A": "Suspensions for external use.",
+      "B": "Suspensions for internal use.",
+      "C": "Parenteral suspensions.",
+      "D": "Ophthalmic suspensions."
+    },
+    "answer": "A"
+  },
+  "q35_3": {
+    "question": "What are Carbopols?",
+    "options": {
+      "A": "High molecular weight polymers of acrylic acid.",
+      "B": "Natural hydrated silicates.",
+      "C": "Cellulose derivatives.",
+      "D": "Polysaccharides from seaweed."
+    },
+    "answer": "A"
+  },
+  "q36_3": {
+    "question": "What happens when Carbopol is dispersed in water?",
+    "options": {
+      "A": "It forms an acidic colloidal solution of low viscosity.",
+      "B": "It forms a basic gel of high viscosity.",
+      "C": "It dissolves completely.",
+      "D": "It swells up to 12 times its volume."
+    },
+    "answer": "A"
+  },
+  "q37_3": {
+    "question": "What is another name for Colloidal Silicon dioxide?",
+    "options": {
+      "A": "Aerisol",
+      "B": "Veegum",
+      "C": "Carbopol",
+      "D": "Bentonite"
+    },
+    "answer": "A"
+  },
+  "q38_3": {
+    "question": "How does Colloidal Silicon dioxide act as a suspending agent?",
+    "options": {
+      "A": "By forming aggregates that associate into three-dimensional networks.",
+      "B": "By increasing the viscosity through swelling.",
+      "C": "By adsorbing onto particle surfaces.",
+      "D": "By forming an acidic solution."
+    },
+    "answer": "A"
+  },
+  "q39_3": {
+    "question": "Which quality control parameter is considered the 'major consideration' in assessing suspension acceptability?",
+    "options": {
+      "A": "Redispersibility",
+      "B": "Sedimentation volume (F)",
+      "C": "Degree of flocculation (β)",
+      "D": "Particle size"
+    },
+    "answer": "A"
+  },
+  "q40_3": {
+    "question": "What are the two 'Sedimentation parameters' measured?",
+    "options": {
+      "A": "Sedimentation volume (F) and Degree of flocculation (β)",
+      "B": "Particle size and Rheological studies",
+      "C": "Centrifugation and Temperature cycling",
+      "D": "Redispersibility and Zeta potential"
+    },
+    "answer": "A"
+  },
+  "q41_3": {
+    "question": "What is the 'Sedimentation volume (F)' defined as?",
+    "options": {
+      "A": "The ratio of the final volume of sediment (Vu) to the original volume of suspension (Vo).",
+      "B": "The ratio of flocculated sediment volume to deflocculated sediment volume.",
+      "C": "The final volume of sediment only.",
+      "D": "The original volume of suspension only."
+    },
+    "answer": "A"
+  },
+  "q42_3": {
+    "question": "What does F < 1 indicate?",
+    "options": {
+      "A": "The ultimate volume of sediment is smaller than the original volume of suspension.",
+      "B": "The volume of sediment equals the original volume.",
+      "C": "The final volume of sediment is greater than the original volume.",
+      "D": "The suspension is in flocculation equilibrium."
+    },
+    "answer": "A"
+  },
+  "q43_3": {
+    "question": "What does F = 1 indicate?",
+    "options": {
+      "A": "The volume of sediment equals the original volume (Flocculation Equilibrium).",
+      "B": "The ultimate volume of sediment is smaller than the original volume.",
+      "C": "The final volume of sediment is greater than the original volume.",
+      "D": "The suspension has caked."
+    },
+    "answer": "A"
+  },
+  "q44_3": {
+    "question": "What does F > 1 indicate?",
+    "options": {
+      "A": "The final volume of sediment is greater than the original suspension volume.",
+      "B": "The ultimate volume of sediment is smaller than the original volume.",
+      "C": "The volume of sediment equals the original volume.",
+      "D": "The suspension is deflocculated."
+    },
+    "answer": "A"
+  },
+  "q45_3": {
+    "question": "Why might F be greater than 1?",
+    "options": {
+      "A": "The network of flocs is loose and encompasses a large volume.",
+      "B": "The sediment has compacted tightly.",
+      "C": "The particles have dissolved.",
+      "D": "The original volume was measured incorrectly."
+    },
+    "answer": "A"
+  },
+  "q46_3": {
+    "question": "What is the 'Degree of flocculation (β)'?",
+    "options": {
+      "A": "The ratio between the sedimentation volume of flocculated and deflocculated suspensions.",
+      "B": "The ratio of final sediment volume to original suspension volume.",
+      "C": "A measure of particle size.",
+      "D": "A measure of viscosity."
+    },
+    "answer": "A"
+  },
+  "q47_3": {
+    "question": "What is 'Centrifugation' used for in suspension quality control?",
+    "options": {
+      "A": "As an accelerated test for sedimentation volume.",
+      "B": "To measure particle size.",
+      "C": "To assess crystal growth.",
+      "D": "To determine rheological properties."
+    },
+    "answer": "A"
+  },
+  "q48_3": {
+    "question": "What is a disadvantage of using centrifugation?",
+    "options": {
+      "A": "It may destroy the structure of a flocculated system.",
+      "B": "It is too slow.",
+      "C": "It cannot increase the rate of sedimentation.",
+      "D": "It only works for deflocculated systems."
+    },
+    "answer": "A"
+  },
+  "q49_3": {
+    "question": "What is 'Temperature Cycling' specifically useful for assessing?",
+    "options": {
+      "A": "Crystal growth",
+      "B": "Sedimentation volume",
+      "C": "Degree of flocculation",
+      "D": "Rheological behavior"
+    },
+    "answer": "A"
+  },
+  "q50_3": {
+    "question": "What is a typical temperature cycle used?",
+    "options": {
+      "A": "Storage at 40°C followed by freezing.",
+      "B": "Storage at room temperature only.",
+      "C": "Constant freezing.",
+      "D": "Storage above 50°C only."
+    },
+    "answer": "A"
+  },
+  "q51_3": {
+    "question": "Which method is NOT listed for determining particle size and size distribution?",
+    "options": {
+      "A": "Optical microscopy",
+      "B": "Laser diffraction",
+      "C": "Coulter counter",
+      "D": "Centrifugation"
+    },
+    "answer": "D"
+  },
+  "q52_3": {
+    "question": "Why is it important to ensure a suspension is deflocculated before particle size measurement?",
+    "options": {
+      "A": "To ensure individual particles are measured, not flocs.",
+      "B": "To make the particles visible under the microscope.",
+      "C": "To allow the particles to pass through the Coulter counter.",
+      "D": "To prevent crystal growth during measurement."
+    },
+    "answer": "A"
+  },
+  "q53_3": {
+    "question": "What are 'Rheological studies' used for?",
+    "options": {
+      "A": "Determining the settling behavior and assessing physical stability.",
+      "B": "Measuring particle size.",
+      "C": "Assessing crystal growth.",
+      "D": "Determining sterility."
+    },
+    "answer": "A"
+  },
+  "q54_3": {
+    "question": "What instrument can be used to measure apparent viscosity at very low shear rates?",
+    "options": {
+      "A": "Brookfield viscometer",
+      "B": "Coulter counter",
+      "C": "Microscope",
+      "D": "Centrifuge"
+    },
+    "answer": "A"
+  },
+  "q55_3": {
+    "question": "What does an ideal pharmaceutical suspension exhibit at low rates of shear (on storage)?",
+    "options": {
+      "A": "High apparent viscosity",
+      "B": "Low apparent viscosity",
+      "C": "Newtonian behavior",
+      "D": "Dilatant behavior"
+    },
+    "answer": "A"
+  },
+  "q56_3": {
+    "question": "What does an ideal pharmaceutical suspension exhibit at higher rates of shear (shaking/pouring)?",
+    "options": {
+      "A": "High apparent viscosity",
+      "B": "Low viscosity",
+      "C": "Yield value",
+      "D": "Dilatancy"
+    },
+    "answer": "B"
+  },
+  "q57_3": {
+    "question": "Why is low viscosity desirable at higher shear rates?",
+    "options": {
+      "A": "So the product pours easily.",
+      "B": "To prevent settling during storage.",
+      "C": "To maintain physical stability.",
+      "D": "To form a gel structure."
+    },
+    "answer": "A"
+  },
+  "q58_3": {
+    "question": "What should happen to the viscosity of an ideal suspension after shaking stops?",
+    "options": {
+      "A": "The initial high apparent viscosity should reform after a short time.",
+      "B": "It should remain low.",
+      "C": "It should become even higher than the initial viscosity.",
+      "D": "It should become Newtonian."
+    },
+    "answer": "A"
+  },
+  "q59_3": {
+    "question": "What type of rheological flow is exhibited by flocculated suspensions?",
+    "options": {
+      "A": "Plastic or pseudoplastic",
+      "B": "Newtonian",
+      "C": "Dilatant",
+      "D": "Thixotropic only"
+    },
+    "answer": "A"
+  },
+  "q60_3": {
+    "question": "What happens to the apparent viscosity of flocculated suspensions as applied stress increases?",
+    "options": {
+      "A": "It decreases.",
+      "B": "It increases.",
+      "C": "It stays the same.",
+      "D": "It becomes zero."
+    },
+    "answer": "A"
+  },
+  "q61_3": {
+    "question": "What is the 'yield value' in plastic flow?",
+    "options": {
+      "A": "The shearing stress that must be exceeded before flow occurs.",
+      "B": "The viscosity at low shear rates.",
+      "C": "The rate of sedimentation.",
+      "D": "The degree of flocculation."
+    },
+    "answer": "A"
+  },
+  "q62_3": {
+    "question": "What type of rheological behavior do deflocculated systems typically exhibit?",
+    "options": {
+      "A": "Plastic or pseudoplastic",
+      "B": "Newtonian",
+      "C": "Dilatant (at high concentrations)",
+      "D": "Thixotropic"
+    },
+    "answer": "B"
+  },
+  "q63_3": {
+    "question": "What determines the rheological behavior of deflocculated systems?",
+    "options": {
+      "A": "The continuous phase",
+      "B": "The dispersed phase concentration only",
+      "C": "The degree of flocculation",
+      "D": "The zeta potential"
+    },
+    "answer": "A"
+  },
+  "q64_3": {
+    "question": "When might a deflocculated system exhibit Dilatancy (Dilatant flow)?",
+    "options": {
+      "A": "If high concentrations of disperse phase are present.",
+      "B": "If low concentrations of disperse phase are present.",
+      "C": "If electrolytes are added.",
+      "D": "If the viscosity is low."
+    },
+    "answer": "A"
+  },
+  "q65_3": {
+    "question": "What are the two applications of suspensions mentioned?",
+    "options": {
+      "A": "Sustained release suspension and nanosuspension.",
+      "B": "Oral and topical suspensions.",
+      "C": "Flocculated and deflocculated suspensions.",
+      "D": "Vaccines and contrast media."
+    },
+    "answer": "A"
+  },
+  "q66_3": {
+    "question": "Compared to an aqueous solution, a sustained release suspension given IM or SC provides:",
+    "options": {
+      "A": "A longer duration of action.",
+      "B": "A shorter duration of action.",
+      "C": "The same duration of action.",
+      "D": "Faster absorption."
+    },
+    "answer": "A"
+  },
+  "q67_3": {
+    "question": "How is the sustained release effect achieved?",
+    "options": {
+      "A": "By decreasing surface area, diffusion coefficient, and solubility.",
+      "B": "By increasing surface area, diffusion coefficient, and solubility.",
+      "C": "By using a flocculated system.",
+      "D": "By using nanotechnology."
+    },
+    "answer": "A"
+  },
+  "q68_3": {
+    "question": "In insulin suspensions, what forms when insulin precipitates with zinc chloride?",
+    "options": {
+      "A": "An amorphous or crystalline form.",
+      "B": "A soluble complex.",
+      "C": "A nanosuspension.",
+      "D": "Penicillin G procaine."
+    },
+    "answer": "A"
+  },
+  "q69_3": {
+    "question": "Which form of insulin zinc complex results in a longer duration of action?",
+    "options": {
+      "A": "The crystalline form",
+      "B": "The amorphous form",
+      "C": "Both forms equally",
+      "D": "The soluble form"
+    },
+    "answer": "A"
+  },
+  "q70_3": {
+    "question": "What is Penicillin G procaine?",
+    "options": {
+      "A": "A sparingly soluble form of penicillin G.",
+      "B": "A highly soluble form of penicillin G.",
+      "C": "A type of insulin.",
+      "D": "A nanosuspension."
+    },
+    "answer": "A"
+  },
+  "q71_3": {
+    "question": "What percentage of drugs are estimated to be lipophilic or poorly water-soluble?",
+    "options": {
+      "A": "More than 40%",
+      "B": "Less than 10%",
+      "C": "About 25%",
+      "D": "Nearly 100%"
+    },
+    "answer": "A"
+  },
+  "q72_3": {
+    "question": "Which of these is NOT a traditional formulation technique mentioned to solve poor solubility?",
+    "options": {
+      "A": "Micronization",
+      "B": "Use of fatty solutions",
+      "C": "Salt formation",
+      "D": "Nanosuspension"
+    },
+    "answer": "D"
+  },
+  "q73_3": {
+    "question": "What is a major limitation of traditional solubility enhancement techniques?",
+    "options": {
+      "A": "Limited utility/applicability for poorly soluble drugs.",
+      "B": "They increase bioavailability too much.",
+      "C": "They are too simple.",
+      "D": "They only work for hydrophilic drugs."
+    },
+    "answer": "A"
+  },
+  "q74_3": {
+    "question": "Liposomes, emulsions, and inclusion complexes with cyclodextrins are examples of:",
+    "options": {
+      "A": "Additional approaches to improve drug delivery.",
+      "B": "Traditional solubility enhancement techniques.",
+      "C": "Nanosuspension components.",
+      "D": "Suspending agents."
+    },
+    "answer": "A"
+  },
+  "q75_3": {
+    "question": "What is a major problem with vesicular systems, emulsions, etc.?",
+    "options": {
+      "A": "Lack of universal applicability to all drugs.",
+      "B": "They cause caking.",
+      "C": "They decrease solubility.",
+      "D": "They cannot be used orally."
+    },
+    "answer": "A"
+  },
+  "q76_3": {
+    "question": "What technology can be used to solve problems associated with other drug delivery approaches?",
+    "options": {
+      "A": "Nanotechnology",
+      "B": "Micronization",
+      "C": "Salt formation",
+      "D": "Flocculation"
+    },
+    "answer": "A"
+  },
+  "q77_3": {
+    "question": "What is the nanoscale defined as?",
+    "options": {
+      "A": "$10^{-9}$ m",
+      "B": "$10^{-6}$ m",
+      "C": "$10^{-3}$ m",
+      "D": "$1$ m"
+    },
+    "answer": "A"
+  },
+  "q78_3": {
+    "question": "What is a 'Nanosuspension'?",
+    "options": {
+      "A": "Submicron colloidal dispersions of nanosized drug particles stabilized by surfactants.",
+      "B": "Micronized drug particles in a structured vehicle.",
+      "C": "A solution of nanoparticles.",
+      "D": "An emulsion with nano-sized droplets."
+    },
+    "answer": "A"
+  },
+  "q79_3": {
+    "question": "What is the composition of a nanosuspension?",
+    "options": {
+      "A": "Poorly water-soluble drug suspended in dispersion, without matrix material.",
+      "B": "Poorly water-soluble drug dissolved in a matrix material.",
+      "C": "Nanosized matrix material suspended in dispersion.",
+      "D": "Only surfactants and water."
+    },
+    "answer": "A"
+  },
+  "q80_3": {
+    "question": "Nanosuspensions can enhance the solubility of drugs that are poorly soluble in water and:",
+    "options": {
+      "A": "Lipid media",
+      "B": "Alcohol",
+      "C": "Acids",
+      "D": "Bases"
+    },
+    "answer": "A"
+  },
+  "q81_3": {
+    "question": "What is a primary advantage of nanosuspensions due to increased solubility?",
+    "options": {
+      "A": "Increased bioavailability",
+      "B": "Decreased bioavailability",
+      "C": "Longer duration of action",
+      "D": "Formation of a stable cake"
+    },
+    "answer": "A"
+  },
+  "q82_3": {
+    "question": "Nanosuspensions are useful for molecules with poor solubility and/or:",
+    "options": {
+      "A": "Poor permeability",
+      "B": "High permeability",
+      "C": "Good stability",
+      "D": "Low molecular weight"
+    },
+    "answer": "A"
+  },
+  "q83_3": {
+    "question": "What does the reduced particle size in nanosuspensions make possible?",
+    "options": {
+      "A": "Intravenous administration without capillary blockade.",
+      "B": "Formation of larger crystals.",
+      "C": "Easier micronization.",
+      "D": "Decreased solubility."
+    },
+    "answer": "A"
+  },
+  "q84_3": {
+    "question": "What process can be used to convert nanosuspensions into a solid matrix?",
+    "options": {
+      "A": "Lyophilization",
+      "B": "Centrifugation",
+      "C": "Flocculation",
+      "D": "Micronization"
+    },
+    "answer": "A"
+  },
+  "q85_3": {
+    "question": "What does flocculation form between particles?",
+    "options": {
+      "A": "A bridge",
+      "B": "A covalent bond",
+      "C": "A hard cake",
+      "D": "A micelle"
+    },
+    "answer": "A"
+  },
+  "q86_3": {
+    "question": "What force holds floccules together?",
+    "options": {
+      "A": "Van der Waals forces",
+      "B": "Covalent bonds",
+      "C": "Ionic bonds",
+      "D": "Surface tension"
+    },
+    "answer": "A"
+  },
+  "q87_3": {
+    "question": "What parameter is $\\beta$ used to represent?",
+    "options": {
+      "A": "Degree of flocculation",
+      "B": "Sedimentation volume",
+      "C": "Zeta potential",
+      "D": "Viscosity"
+    },
+    "answer": "A"
+  },
+  "q88_3": {
+    "question": "Which quality control test involves exaggerating temperature fluctuations?",
+    "options": {
+      "A": "Temperature Cycling",
+      "B": "Centrifugation",
+      "C": "Rheological Studies",
+      "D": "Sedimentation Parameter Measurement"
+    },
+    "answer": "A"
+  },
+  "q89_3": {
+    "question": "Which suspending agent is derived from brown seaweed?",
+    "options": {
+      "A": "Sodium Alginate",
+      "B": "Gum Tragacanth",
+      "C": "Bentonite",
+      "D": "Methyl cellulose"
+    },
+    "answer": "A"
+  },
+  "q90_3": {
+    "question": "Which flow type describes a liquid whose viscosity increases with increasing shear rate?",
+    "options": {
+      "A": "Dilatant",
+      "B": "Newtonian",
+      "C": "Plastic",
+      "D": "Pseudoplastic"
+    },
+    "answer": "A"
+  }
 };
 export const medicalTerminologyComprehensive: QuestionItem[] =
   shuffleQuestions(baseQuestions);
