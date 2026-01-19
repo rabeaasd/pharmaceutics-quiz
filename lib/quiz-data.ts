@@ -1330,7 +1330,7 @@ const baseQuestions: MedicalTerminology = {
     "question": "Which of these is NOT listed as an example of a pharmaceutical aqueous solution"
   },
   "2_page_1": {
-    "question": "What is the title of the presentation listed on page 1?",
+    "question": "What is the title of the presentation listed?",
     "options": {
       "A": "Pharmaceutical Solution, Lecture 2",
       "B": "Viscid Aqueous Solutions, Lecture 2",
@@ -1340,7 +1340,7 @@ const baseQuestions: MedicalTerminology = {
     "answer": "A"
   },
   "2_page_2": {
-    "question": "According to the classification chart on page 2, 'Syrups' and 'Honey' are examples of what?",
+    "question": "According to the classification chart, 'Syrups' and 'Honey' are examples of what?",
     "options": {
       "A": "Aqueous Solutions",
       "B": "Viscid Aqueous Solutions",
@@ -1600,7 +1600,7 @@ const baseQuestions: MedicalTerminology = {
     "answer": "A"
   },
   "2_page_7": {
-    "question": "How many types of syrups are listed on page 7?",
+    "question": "How many types of syrups are listed?",
     "options": {
       "A": "4",
       "B": "5",
@@ -1940,7 +1940,7 @@ const baseQuestions: MedicalTerminology = {
     "answer": "A"
   },
   "2_page_12_3": {
-    "question": "How many methods of syrup preparation are listed on page 12?",
+    "question": "How many methods of syrup preparation are listed?",
     "options": {
       "A": "1",
       "B": "2",
@@ -2430,7 +2430,7 @@ const baseQuestions: MedicalTerminology = {
     "answer": "A"
   },
   "2_page_23": {
-    "question": "What is the title shown on page 23?",
+    "question": "What is the title shown?",
     "options": {
       "A": "Pharmaceutical Solution, Lecture 3",
       "B": "Pharmaceutical Solution, Lecture 2",
@@ -2840,7 +2840,7 @@ const baseQuestions: MedicalTerminology = {
     "answer": "B"
   },
   "q1": {
-    "question": "According to the classification chart on page 8, 'Elixirs' and 'Tinctures' are examples of what?",
+    "question": "According to the classification chart, 'Elixirs' and 'Tinctures' are examples of what?",
     "options": {
       "A": "Aqueous Solutions",
       "B": "Viscid Aqueous Solutions",
@@ -5290,7 +5290,7 @@ const baseQuestions: MedicalTerminology = {
     "answer": "A"
   },
   "q111_2": {
-    "question": "The graph on page 31 shows that 'No caking' occurs at:",
+    "question": "The graph shows that 'No caking' occurs at:",
     "options": {
       "A": "A specific range of zeta potential, where sedimentation volume is high.",
       "B": "A high positive or high negative zeta potential.",
@@ -6288,7 +6288,4879 @@ const baseQuestions: MedicalTerminology = {
       "D": "Pseudoplastic"
     },
     "answer": "A"
+  },
+  "pagee_2_1": {
+    "question": "An emulsion is defined as a system consisting of how many immiscible liquid phases?",
+    "options": {
+      "A": "One",
+      "B": "Two",
+      "C": "Three",
+      "D": "Four"
+    },
+    "answer": "B"
+  },
+  "pagee_2_2": {
+    "question": "Thermodynamically, an emulsion system is considered to be:",
+    "options": {
+      "A": "Stable",
+      "B": "Equilibrated",
+      "C": "Unstable",
+      "D": "Inert"
+    },
+    "answer": "C"
+  },
+  "pagee_2_3": {
+    "question": "In an emulsion, the phase dispersed as globules is known as the:",
+    "options": {
+      "A": "Continuous phase",
+      "B": "External phase",
+      "C": "Dispersed phase",
+      "D": "Stabilizing phase"
+    },
+    "answer": "C"
+  },
+  "pagee_2_4": {
+    "question": "What component is added to an emulsion to stabilize the two immiscible liquids?",
+    "options": {
+      "A": "Solute",
+      "B": "Aqueous phase",
+      "C": "Emulsifying agent",
+      "D": "Oily phase"
+    },
+    "answer": "C"
+  },
+  "pagee_2_5": {
+    "question": "The dispersed or internal phase usually consists of globules with diameters down to:",
+    "options": {
+      "A": "0.1 µm",
+      "B": "1.0 µm",
+      "C": "10 µm",
+      "D": "0.01 µm"
+    },
+    "answer": "A"
+  },
+  "pagee_2_6": {
+    "question": "Which of the following describes the range of emulsified systems?",
+    "options": {
+      "A": "Low viscosity lotions only",
+      "B": "Semisolid ointments only",
+      "C": "Low viscosity lotions to semisolid ointments/creams",
+      "D": "Gaseous dispersions to solids"
+    },
+    "answer": "C"
+  },
+  "pagee_3_1": {
+    "question": "Which advantage is specifically associated with the oral administration of emulsions like castor oil?",
+    "options": {
+      "A": "Increased viscosity",
+      "B": "Masking bitter taste and odor",
+      "C": "Reduced shelf life",
+      "D": "Rapid first-pass metabolism"
+    },
+    "answer": "B"
+  },
+  "pagee_3_2": {
+    "question": "Emulsions can be used to provide what type of drug release action?",
+    "options": {
+      "A": "Immediate release",
+      "B": "Sustained release",
+      "C": "Delayed onset",
+      "D": "Intermittent release"
+    },
+    "answer": "B"
+  },
+  "pagee_3_3": {
+    "question": "Essential nutrients for bedridden patients can be administered as which type of emulsion?",
+    "options": {
+      "A": "Topical",
+      "B": "Oral",
+      "C": "Sterile intravenous",
+      "D": "Intramuscular"
+    },
+    "answer": "C"
+  },
+  "pagee_3_4": {
+    "question": "Emulsions provide protection to drugs that are susceptible to:",
+    "options": {
+      "A": "Light only",
+      "B": "Oxidation or hydrolysis",
+      "C": "Evaporation",
+      "D": "Sublimation"
+    },
+    "answer": "B"
+  },
+  "pagee_3_5": {
+    "question": "Intravenous emulsions of contrast media are developed to assist in:",
+    "options": {
+      "A": "Treatment",
+      "B": "Diagnosis",
+      "C": "Nutrition",
+      "D": "Hydration"
+    },
+    "answer": "B"
+  },
+  "pagee_3_6": {
+    "question": "Which of these is NOT an example of an externally used emulsion product mentioned?",
+    "options": {
+      "A": "Lotions",
+      "B": "Creams",
+      "C": "Liniments",
+      "D": "Tablets"
+    },
+    "answer": "D"
+  },
+  "pagee_4_1": {
+    "question": "How many primary types of emulsions are listed?",
+    "options": {
+      "A": "Two",
+      "B": "Three",
+      "C": "Four",
+      "D": "Five"
+    },
+    "answer": "C"
+  },
+  "pagee_5_1": {
+    "question": "In an o/w emulsion, the oil phase is dispersed as globules throughout a/an:",
+    "options": {
+      "A": "Oily continuous phase",
+      "B": "Aqueous continuous phase",
+      "C": "Solid continuous phase",
+      "D": "Gaseous continuous phase"
+    },
+    "answer": "B"
+  },
+  "pagee_5_2": {
+    "question": "A w/o emulsion is characterized by which phase serving as the continuous phase?",
+    "options": {
+      "A": "Water",
+      "B": "Alcohol",
+      "C": "Oil",
+      "D": "Emulsifier"
+    },
+    "answer": "C"
+  },
+  "pagee_5_3": {
+    "question": "O/W emulsions are also referred to as:",
+    "options": {
+      "A": "Oil-based",
+      "B": "Water-based",
+      "C": "Lipid-based",
+      "D": "Alcohol-based"
+    },
+    "answer": "B"
+  },
+  "pagee_5_4": {
+    "question": "W/O emulsions are also referred to as:",
+    "options": {
+      "A": "Water-based",
+      "B": "Vapor-based",
+      "C": "Oil-based",
+      "D": "Sugar-based"
+    },
+    "answer": "C"
+  },
+  "pagee_6_1": {
+    "question": "A multiple emulsion can consist of a small water droplet enclosed in a larger oil droplet, which is itself dispersed in water. This is noted as:",
+    "options": {
+      "A": "o/w/o",
+      "B": "w/o/w",
+      "C": "w/w/o",
+      "D": "o/o/w"
+    },
+    "answer": "B"
+  },
+  "pagee_6_2": {
+    "question": "What are the dispersed globules dimensions in a microemulsion?",
+    "options": {
+      "A": "10 nm to 10 µm",
+      "B": "1 nm to 1 µm",
+      "C": "1 µm to 100 µm",
+      "D": "0.1 nm to 0.5 nm"
+    },
+    "answer": "B"
+  },
+  "pagee_6_3": {
+    "question": "Which of the following is TRUE regarding microemulsions?",
+    "options": {
+      "A": "They are thermodynamically unstable",
+      "B": "They form spontaneously when components are mixed in appropriate ratios",
+      "C": "They are opaque white systems",
+      "D": "They have high viscosity"
+    },
+    "answer": "B"
+  },
+  "pagee_6_4": {
+    "question": "Microemulsions consist of how much emulsifier mixture compared to standard emulsions?",
+    "options": {
+      "A": "Low concentration",
+      "B": "High concentration",
+      "C": "No emulsifier",
+      "D": "Trace amounts"
+    },
+    "answer": "B"
+  },
+  "pagee_7_1": {
+    "question": "How many steps are typically involved in the preparation of a multiple emulsion?",
+    "options": {
+      "A": "One",
+      "B": "Two",
+      "C": "Three",
+      "D": "Four"
+    },
+    "answer": "B"
+  },
+  "pagee_7_2": {
+    "question": "In the first step of W/O/W preparation, water is homogenized with oil containing what?",
+    "options": {
+      "A": "Water-soluble emulsifier",
+      "B": "Oil-soluble emulsifier",
+      "C": "Coloring agent",
+      "D": "No emulsifier"
+    },
+    "answer": "B"
+  },
+  "pagee_8_1": {
+    "question": "Which of these is NOT listed as a test for identification of emulsion type?",
+    "options": {
+      "A": "Miscibility tests",
+      "B": "Conductivity measurements",
+      "C": "PH titration",
+      "D": "Fluorescence test"
+    },
+    "answer": "C"
+  },
+  "pagee_8_2": {
+    "question": "The CoCl2 filter paper test is used for:",
+    "options": {
+      "A": "Viscosity check",
+      "B": "Emulsion type identification",
+      "C": "Sterility testing",
+      "D": "Stability over time"
+    },
+    "answer": "B"
+  },
+  "pagee_9_1": {
+    "question": "In a miscibility test, if an o/w emulsion is diluted with water, what happens?",
+    "options": {
+      "A": "It breaks",
+      "B": "It remains stable",
+      "C": "Phase inversion occurs",
+      "D": "It changes color"
+    },
+    "answer": "B"
+  },
+  "pagee_9_2": {
+    "question": "If an o/w emulsion is diluted with oil, the result is:",
+    "options": {
+      "A": "Higher stability",
+      "B": "The emulsion breaks",
+      "C": "No change",
+      "D": "Transparency"
+    },
+    "answer": "B"
+  },
+  "pagee_9_3": {
+    "question": "A w/o emulsion can easily be diluted with:",
+    "options": {
+      "A": "Aqueous solvent",
+      "B": "Oily liquid",
+      "C": "Distilled water",
+      "D": "Alcohol"
+    },
+    "answer": "B"
+  },
+  "pagee_10_1": {
+    "question": "Conductivity measurements work on the principle that which phase is a good conductor?",
+    "options": {
+      "A": "Oil",
+      "B": "Water",
+      "C": "Emulsifier",
+      "D": "Air"
+    },
+    "answer": "B"
+  },
+  "pagee_10_2": {
+    "question": "In a conductivity test, the lamp glows if the emulsion is:",
+    "options": {
+      "A": "w/o type",
+      "B": "o/w type",
+      "C": "Highly viscous",
+      "D": "Anhydrous"
+    },
+    "answer": "B"
+  },
+  "pagee_11_1": {
+    "question": "Which dye is listed as a water-soluble dye for the dye test?",
+    "options": {
+      "A": "Sudan III",
+      "B": "Amaranth",
+      "C": "Scarlet red C",
+      "D": "Methylene blue"
+    },
+    "answer": "B"
+  },
+  "pagee_11_2": {
+    "question": "If an o/w emulsion is mixed with a water-soluble dye, which phase appears colored?",
+    "options": {
+      "A": "Scattered globules",
+      "B": "Continuous phase",
+      "C": "Both phases",
+      "D": "Neither phase"
+    },
+    "answer": "B"
+  },
+  "pagee_11_3": {
+    "question": "Sudan III is what type of dye?",
+    "options": {
+      "A": "Water-soluble",
+      "B": "Oil-soluble",
+      "C": "pH sensitive",
+      "D": "Fluorescent"
+    },
+    "answer": "B"
+  },
+  "pagee_11_4": {
+    "question": "If the continuous phase appears red after adding an oil-soluble dye, the emulsion is:",
+    "options": {
+      "A": "o/w type",
+      "B": "w/o type",
+      "C": "Multiple type",
+      "D": "Unstable"
+    },
+    "answer": "B"
+  },
+  "pagee_12_1": {
+    "question": "Dried CoCl2 filter paper (blue) changes to which color when an o/w emulsion is added?",
+    "options": {
+      "A": "Green",
+      "B": "Pink",
+      "C": "Yellow",
+      "D": "White"
+    },
+    "answer": "B"
+  },
+  "pagee_12_2": {
+    "question": "In the fluorescence test, w/o emulsions show what under ultraviolet radiation?",
+    "options": {
+      "A": "Spotty fluorescence",
+      "B": "Continuous fluorescence",
+      "C": "No fluorescence",
+      "D": "Dark spots"
+    },
+    "answer": "B"
+  },
+  "pagee_12_3": {
+    "question": "In the fluorescence test, o/w emulsions show what under ultraviolet radiation?",
+    "options": {
+      "A": "Spotty fluorescence",
+      "B": "Continuous fluorescence",
+      "C": "Total darkness",
+      "D": "Linear fluorescence"
+    },
+    "answer": "A"
+  },
+  "pagee_13_1": {
+    "question": "Which of these is NOT a formulation factor for emulsions?",
+    "options": {
+      "A": "Choice of oily phase",
+      "B": "Choice of aqueous phase",
+      "C": "Atmospheric pressure",
+      "D": "Emulsion consistency"
+    },
+    "answer": "C"
+  },
+  "pagee_14_1": {
+    "question": "The type of emulsion chosen depends on:",
+    "options": {
+      "A": "Price only",
+      "B": "Route of administration",
+      "C": "Manufacturer name",
+      "D": "Packaging color"
+    },
+    "answer": "B"
+  },
+  "pagee_14_2": {
+    "question": "Fats or oils taken as medicaments are orally formulated as what to be more pleasant?",
+    "options": {
+      "A": "w/o emulsions",
+      "B": "o/w emulsions",
+      "C": "Pure oils",
+      "D": "Suspensions"
+    },
+    "answer": "B"
+  },
+  "pagee_14_3": {
+    "question": "Intramuscular injections of w/o emulsions are mainly used for:",
+    "options": {
+      "A": "Rapid relief",
+      "B": "Depot therapy",
+      "C": "Hydration",
+      "D": "Vitamin delivery"
+    },
+    "answer": "B"
+  },
+  "pagee_14_4": {
+    "question": "Which type of cream emulsion is easily washed from the skin surface?",
+    "options": {
+      "A": "w/o",
+      "B": "o/w",
+      "C": "Multiple",
+      "D": "Microemulsion"
+    },
+    "answer": "B"
+  },
+  "pagee_14_5": {
+    "question": "W/O creams have an occlusive effect by hydrating which layer of the skin?",
+    "options": {
+      "A": "Dermis",
+      "B": "Stratum corneum",
+      "C": "Hypodermis",
+      "D": "Subcutaneous fat"
+    },
+    "answer": "B"
+  },
+  "pagee_14_6": {
+    "question": "Which type of cream prevents moisture loss from the skin (moisturizing)?",
+    "options": {
+      "A": "o/w",
+      "B": "w/o",
+      "C": "Alcohol-based",
+      "D": "Lotions"
+    },
+    "answer": "B"
+  },
+  "pagee_15_1": {
+    "question": "Which of the following oil phase medicaments is formulated as an oral emulsion?",
+    "options": {
+      "A": "Silicone oil",
+      "B": "Liquid paraffin",
+      "C": "Soya bean oil",
+      "D": "Mineral oil"
+    },
+    "answer": "B"
+  },
+  "pagee_15_2": {
+    "question": "Cottonseed oil and soya bean oil are used in intravenous emulsions due to their:",
+    "options": {
+      "A": "High viscosity",
+      "B": "High calorific value",
+      "C": "Taste",
+      "D": "Antibacterial properties"
+    },
+    "answer": "B"
+  },
+  "pagee_16_1": {
+    "question": "Silicone oils are used in barrier creams because they have:",
+    "options": {
+      "A": "Water-soluble properties",
+      "B": "Water-repellent properties",
+      "C": "Green color",
+      "D": "High toxicity"
+    },
+    "answer": "B"
+  },
+  "pagee_16_2": {
+    "question": "Fixed oils like arachis and maize oil are rich in:",
+    "options": {
+      "A": "Sugar",
+      "B": "Proteins, vitamins, and minerals",
+      "C": "Cholesterol",
+      "D": "Antibiotics"
+    },
+    "answer": "B"
+  },
+  "pagee_16_3": {
+    "question": "Fixed oils can be used as vehicles because of their:",
+    "options": {
+      "A": "High toxicity",
+      "B": "Lack of toxicity",
+      "C": "Volatility",
+      "D": "Solubility in water"
+    },
+    "answer": "B"
+  },
+  "pagee_17_1": {
+    "question": "The aqueous phase of an emulsion may contain all of the following EXCEPT:",
+    "options": {
+      "A": "Preservatives",
+      "B": "Coloring agents",
+      "C": "Fixed oils",
+      "D": "Flavoring agents"
+    },
+    "answer": "C"
+  },
+  "pagee_17_2": {
+    "question": "Why is deionized water preferred over hard water in emulsion preparation?",
+    "options": {
+      "A": "Hard water is too expensive",
+      "B": "Calcium and magnesium ions affect stability",
+      "C": "Deionized water has a better taste",
+      "D": "Hard water is toxic"
+    },
+    "answer": "B"
+  },
+  "pagee_18_1": {
+    "question": "Which type of preparation usually feels greasy and has higher apparent viscosity?",
+    "options": {
+      "A": "o/w",
+      "B": "w/o",
+      "C": "Solution",
+      "D": "Liniment"
+    },
+    "answer": "B"
+  },
+  "pagee_18_2": {
+    "question": "Cosmetic formulations often use w/o emulsions to convey a feeling of:",
+    "options": {
+      "A": "Cleanliness",
+      "B": "Richness",
+      "C": "Dryness",
+      "D": "Coldness"
+    },
+    "answer": "B"
+  },
+  "pagee_18_3": {
+    "question": "O/W emulsions feel less greasy because they have:",
+    "options": {
+      "A": "High oil content",
+      "B": "Lower oil content",
+      "C": "No water",
+      "D": "More emulsifier"
+    },
+    "answer": "B"
+  },
+  "pagee_19_1": {
+    "question": "What is a major disadvantage of low-viscosity emulsions?",
+    "options": {
+      "A": "They are too expensive",
+      "B": "Tendency to cream easily",
+      "C": "Hard to apply",
+      "D": "They don't contain water"
+    },
+    "answer": "B"
+  },
+  "pagee_19_2": {
+    "question": "Low-viscosity w/o products are rarely formulated because of the:",
+    "options": {
+      "A": "Cost of oil",
+      "B": "Consistency of the oil phase",
+      "C": "Amount of water needed",
+      "D": "Preservative limits"
+    },
+    "answer": "B"
+  },
+  "pagee_19_3": {
+    "question": "High apparent viscosity emulsions for external use are termed:",
+    "options": {
+      "A": "Lotions",
+      "B": "Creams",
+      "C": "Spirits",
+      "D": "Tinctures"
+    },
+    "answer": "B"
+  },
+  "pagee_19_4": {
+    "question": "Creams are typically packed in which containers?",
+    "options": {
+      "A": "Envelopes",
+      "B": "Collapsible plastic or aluminum tubes",
+      "C": "Open bowls",
+      "D": "Cardboard boxes"
+    },
+    "answer": "B"
+  },
+  "pagee_20_1": {
+    "question": "Which type of surfactants have a tendency to be less irritant and toxic?",
+    "options": {
+      "A": "Anionic",
+      "B": "Non-ionic",
+      "C": "Cationic",
+      "D": "Amphoteric"
+    },
+    "answer": "B"
+  },
+  "pagee_20_2": {
+    "question": "In general, which surfactants are toxic even at lower concentrations?",
+    "options": {
+      "A": "Non-ionic",
+      "B": "Cationic",
+      "C": "Natural gums",
+      "D": "Polysorbates"
+    },
+    "answer": "B"
+  },
+  "pagee_20_3": {
+    "question": "The emulgent cetrimide is limited to external use due to its:",
+    "options": {
+      "A": "Sweet taste",
+      "B": "Antiseptic properties",
+      "C": "Color",
+      "D": "Low cost"
+    },
+    "answer": "B"
+  },
+  "pagee_20_4": {
+    "question": "An emulsifier molecule has two parts: hydrophilic and:",
+    "options": {
+      "A": "Hydro-neutral",
+      "B": "Hydrophobic",
+      "C": "Static",
+      "D": "Aqueous"
+    },
+    "answer": "B"
+  },
+  "pagee_21_1": {
+    "question": "Which of these is suitable for internally used pharmaceutical emulsions?",
+    "options": {
+      "A": "Cationic surfactants",
+      "B": "Naturally occurring polysaccharides",
+      "C": "Anionic soaps",
+      "D": "Cetrimide"
+    },
+    "answer": "B"
+  },
+  "pagee_21_2": {
+    "question": "Ionic emulsifying agents in high concentrations can have what effect on the GIT?",
+    "options": {
+      "A": "Nutritional",
+      "B": "Irritant and laxative",
+      "C": "Soothing",
+      "D": "No effect"
+    },
+    "answer": "B"
+  },
+  "pagee_21_3": {
+    "question": "Which material is listed as suitable for parenteral (injected) use?",
+    "options": {
+      "A": "Sodium lauryl sulfate",
+      "B": "Lecithin",
+      "C": "Cetrimide",
+      "D": "Soap"
+    },
+    "answer": "B"
+  },
+  "pagee_21_4": {
+    "question": "Polysorbate 80 is suitable for which route of administration?",
+    "options": {
+      "A": "External only",
+      "B": "Parenteral",
+      "C": "Not used in pharmacy",
+      "D": "Inhalation only"
+    },
+    "answer": "B"
+  },
+  "pagee_22_1": {
+    "question": "When two immiscible liquids are shaken together without an emulsifier, the result is:",
+    "options": {
+      "A": "Permanent emulsion",
+      "B": "Temporary emulsion",
+      "C": "A solution",
+      "D": "A solid"
+    },
+    "answer": "B"
+  },
+  "pagee_22_2": {
+    "question": "Subdividing a phase into small globules results in a large increase in:",
+    "options": {
+      "A": "Density",
+      "B": "Surface area",
+      "C": "Temperature",
+      "D": "Weight"
+    },
+    "answer": "B"
+  },
+  "pagee_22_3": {
+    "question": "What is the primary role of emulsifying agents in terms of surface tension?",
+    "options": {
+      "A": "Increase it",
+      "B": "Decrease it",
+      "C": "Maintain it",
+      "D": "Ignore it"
+    },
+    "answer": "B"
+  },
+  "pagee_22_4": {
+    "question": "The two main types of stabilization shown in the diagrams are Electrostatic and:",
+    "options": {
+      "A": "Magnetic",
+      "B": "Steric",
+      "C": "Gravitational",
+      "D": "Thermal"
+    },
+    "answer": "B"
+  },
+  "pagee_23_1": {
+    "question": "Hydrophilic colloids form which type of film?",
+    "options": {
+      "A": "Monomolecular",
+      "B": "Multimolecular",
+      "C": "Particulate",
+      "D": "Gaseous"
+    },
+    "answer": "B"
+  },
+  "pagee_23_2": {
+    "question": "Finely divided solid particles form which type of film?",
+    "options": {
+      "A": "Monomolecular",
+      "B": "Multimolecular",
+      "C": "Particulate",
+      "D": "Transparent"
+    },
+    "answer": "C"
+  },
+  "pagee_23_3": {
+    "question": "Surface active agents typically form which type of film?",
+    "options": {
+      "A": "Multimolecular",
+      "B": "Monomolecular",
+      "C": "Solid",
+      "D": "Macroscopic"
+    },
+    "answer": "B"
+  },
+  "pagee_23_4": {
+    "question": "Is there a universal theory for emulsification?",
+    "options": {
+      "A": "Yes",
+      "B": "No",
+      "C": "Only for o/w",
+      "D": "Only for w/o"
+    },
+    "answer": "B"
+  },
+  "pagee_24_1": {
+    "question": "Monomolecular adsorption reduces interfacial tension (γo/w) which reduces:",
+    "options": {
+      "A": "Surface free energy",
+      "B": "Viscosity",
+      "C": "Phase volume",
+      "D": "Drug concentration"
+    },
+    "answer": "A"
+  },
+  "pagee_24_2": {
+    "question": "In the formula W = γo/w × ΔA, what does ΔA represent?",
+    "options": {
+      "A": "Change in temperature",
+      "B": "Change in surface area",
+      "C": "Change in volume",
+      "D": "Change in pressure"
+    },
+    "answer": "B"
+  },
+  "pagee_24_3": {
+    "question": "Adsorption occurs at which interface?",
+    "options": {
+      "A": "Air/Water",
+      "B": "Oil/Water",
+      "C": "Oil/Solid",
+      "D": "Solid/Air"
+    },
+    "answer": "B"
+  },
+  "pagee_25_1": {
+    "question": "A coherent monolayer around droplets helps to prevent:",
+    "options": {
+      "A": "Evaporation",
+      "B": "Coalescence",
+      "C": "Solubility",
+      "D": "Oxidation"
+    },
+    "answer": "B"
+  },
+  "pagee_25_2": {
+    "question": "The presence of a surface charge causes what between adjacent particles?",
+    "options": {
+      "A": "Attraction",
+      "B": "Repulsion",
+      "C": "Bonding",
+      "D": "Melting"
+    },
+    "answer": "B"
+  },
+  "pagee_25_3": {
+    "question": "The Rule of Bancroft states that the continuous phase is the phase in which the surfactant is:",
+    "options": {
+      "A": "Less soluble",
+      "B": "More soluble",
+      "C": "Insoluble",
+      "D": "Precipitated"
+    },
+    "answer": "B"
+  },
+  "pagee_25_4": {
+    "question": "According to Bancroft's rule, a water-soluble surfactant will produce which emulsion type?",
+    "options": {
+      "A": "w/o",
+      "B": "o/w",
+      "C": "Multiple",
+      "D": "Solid emulsion"
+    },
+    "answer": "B"
+  },
+  "pagee_2_7": {
+    "question": "An emulsion is a system consisting of two ______ liquid phases.",
+    "options": {
+      "A": "Miscible",
+      "B": "Immiscible",
+      "C": "Volatile",
+      "D": "Saturated"
+    },
+    "answer": "B"
+  },
+  "pagee_3_7": {
+    "question": "Which of the following is an oil whose taste is masked by emulsification?",
+    "options": {
+      "A": "Peppermint oil",
+      "B": "Cod-liver oil",
+      "C": "Coconut oil",
+      "D": "Rose oil"
+    },
+    "answer": "B"
+  },
+  "pagee_4_2": {
+    "question": "Which emulsion type is characterized by droplet sizes in the colloidal range?",
+    "options": {
+      "A": "Multiple emulsion",
+      "B": "Microemulsion",
+      "C": "Coarse emulsion",
+      "D": "Solid emulsion"
+    },
+    "answer": "B"
+  },
+  "pagee_15_3": {
+    "question": "Liquid paraffin is used in emulsions for which administration route?",
+    "options": {
+      "A": "Sublingual",
+      "B": "Oral",
+      "C": "Ocular",
+      "D": "Otic"
+    },
+    "answer": "B"
+  },
+  "pagee_17_3": {
+    "question": "Distilled water is often used in emulsion preparation to ensure:",
+    "options": {
+      "A": "Taste",
+      "B": "Stability",
+      "C": "Viscosity",
+      "D": "Color"
+    },
+    "answer": "B"
+  },
+  "pagee_18_4": {
+    "question": "Which type of emulsion is absorbed more readily by the skin?",
+    "options": {
+      "A": "w/o",
+      "B": "o/w",
+      "C": "Anhydrous",
+      "D": "Pure oil"
+    },
+    "answer": "B"
+  },
+  "pagee_19_5": {
+    "question": "Lotions are examples of emulsions with:",
+    "options": {
+      "A": "High viscosity",
+      "B": "Low viscosity",
+      "C": "Solid consistency",
+      "D": "No water"
+    },
+    "answer": "B"
+  },
+  "pagee_21_5": {
+    "question": "Glycerol esters and sorbitan esters are types of:",
+    "options": {
+      "A": "Toxic dyes",
+      "B": "Emulsifying agents",
+      "C": "Active drugs",
+      "D": "Inorganic salts"
+    },
+    "answer": "B"
+  },
+  "pagee_22_5": {
+    "question": "Thermodynamic instability in emulsions is due to the large increase in:",
+    "options": {
+      "A": "Volume",
+      "B": "Interfacial free energy",
+      "C": "Kinetic energy",
+      "D": "Mass"
+    },
+    "answer": "B"
+  },
+  "pagee_23_5": {
+    "question": "Surface active agents are categorized by their ability to form a ______ film.",
+    "options": {
+      "A": "Multimolecular",
+      "B": "Monomolecular",
+      "C": "Particulate",
+      "D": "Double"
+    },
+    "answer": "B"
+  },
+  "pagee_2_8": {
+    "question": "The internal phase of an emulsion is also called the:",
+    "options": {
+      "A": "Continuous phase",
+      "B": "Dispersed phase",
+      "C": "External phase",
+      "D": "Solvent"
+    },
+    "answer": "B"
+  },
+  "pagee_5_5": {
+    "question": "In the diagram for 'Water-Based' emulsions, the globules are color-coded as:",
+    "options": {
+      "A": "Blue",
+      "B": "Yellow/Orange",
+      "C": "Red",
+      "D": "Green"
+    },
+    "answer": "B"
+  },
+  "pagee_11_5": {
+    "question": "In the dye test for o/w, if amaranth is used, the continuous phase appears:",
+    "options": {
+      "A": "Blue",
+      "B": "Red",
+      "C": "Clear",
+      "D": "Yellow"
+    },
+    "answer": "B"
+  },
+  "pagee_14_7": {
+    "question": "Which emulsions are pleasant to be used and easily washed from the skin?",
+    "options": {
+      "A": "w/o",
+      "B": "o/w",
+      "C": "Multiple",
+      "D": "Waxy"
+    },
+    "answer": "B"
+  },
+  "pagee_16_4": {
+    "question": "Arachis oil is an example of a:",
+    "options": {
+      "A": "Mineral oil",
+      "B": "Fixed oil",
+      "C": "Volatile oil",
+      "D": "Synthetic oil"
+    },
+    "answer": "B"
+  },
+  "pagee_21_6": {
+    "question": "Naturally occurring polysaccharides are suitable for:",
+    "options": {
+      "A": "Internal use",
+      "B": "External use only",
+      "C": "Industrial use only",
+      "D": "Not used in pharmacy"
+    },
+    "answer": "A"
+  },
+  "pagee_22_6": {
+    "question": "The subdivided globule state represents a high ______ system.",
+    "options": {
+      "A": "Energy",
+      "B": "Stability",
+      "C": "Entropy",
+      "D": "Gravity"
+    },
+    "answer": "A"
+  },
+  "pagee_3_8": {
+    "question": "Which oil mentioned requires masking of its odor via emulsion?",
+    "options": {
+      "A": "Olive oil",
+      "B": "Castor oil",
+      "C": "Sunflower oil",
+      "D": "Paraffin oil"
+    },
+    "answer": "B"
+  },
+  "pageee_2_1": {
+    "question": "Dispersed systems consist of particulate matter distributed throughout a:",
+    "options": {
+      "A": "Saturated medium",
+      "B": "Continuous medium",
+      "C": "Vapor medium",
+      "D": "Inert medium"
+    },
+    "answer": "B"
+  },
+  "pageee_2_2": {
+    "question": "What is the size range of particles in a dispersed system?",
+    "options": {
+      "A": "Atomic and molecular dimensions only",
+      "B": "Millimeter dimensions only",
+      "C": "Atomic/molecular dimensions up to millimeters",
+      "D": "Exactly 1 nm to 500 nm only"
+    },
+    "answer": "C"
+  },
+  "pageee_2_3": {
+    "question": "Dispersed systems are classified into three size categories based on the mean diameter of the:",
+    "options": {
+      "A": "Dispersion medium",
+      "B": "Container",
+      "C": "Dispersed material",
+      "D": "Solvent molecules"
+    },
+    "answer": "C"
+  },
+  "pageee_2_4": {
+    "question": "Which of the following is NOT one of the three size classifications of dispersed systems?",
+    "options": {
+      "A": "Molecular dispersions",
+      "B": "Atomic dispersions",
+      "C": "Colloidal dispersions",
+      "D": "Coarse dispersions"
+    },
+    "answer": "B"
+  },
+  "pageee_4_1": {
+    "question": "A molecular dispersion is characterized by a particle size of:",
+    "options": {
+      "A": "Less than 1 nm",
+      "B": "1 nm to 500 nm",
+      "C": "Greater than 500 nm",
+      "D": "Exactly 1 micrometer"
+    },
+    "answer": "A"
+  },
+  "pageee_4_2": {
+    "question": "Colloidal dispersions have a particle size range of:",
+    "options": {
+      "A": "Less than 1 nm",
+      "B": "1 nm to 0.5 µm",
+      "C": "Greater than 0.5 µm",
+      "D": "10 µm to 100 µm"
+    },
+    "answer": "B"
+  },
+  "pageee_4_3": {
+    "question": "Which type of dispersion is visible under a light microscope?",
+    "options": {
+      "A": "Molecular dispersion",
+      "B": "Colloidal dispersion",
+      "C": "Coarse dispersion",
+      "D": "Ionic dispersion"
+    },
+    "answer": "C"
+  },
+  "pageee_4_4": {
+    "question": "Colloidal particles can be detected using which specialized equipment?",
+    "options": {
+      "A": "Ordinary microscope",
+      "B": "Ultra-microscope",
+      "C": "Magnifying glass",
+      "D": "Standard telescope"
+    },
+    "answer": "B"
+  },
+  "pageee_4_5": {
+    "question": "Which dispersion type can pass through both filter paper and semipermeable membranes?",
+    "options": {
+      "A": "Molecular dispersion",
+      "B": "Colloidal dispersion",
+      "C": "Coarse dispersion",
+      "D": "None of the above"
+    },
+    "answer": "A"
+  },
+  "pageee_4_6": {
+    "question": "Colloidal dispersions can pass through filter paper but are blocked by:",
+    "options": {
+      "A": "Sieves",
+      "B": "Semi-permeable membranes",
+      "C": "Cotton wool",
+      "D": "Gravel"
+    },
+    "answer": "B"
+  },
+  "pageee_4_7": {
+    "question": "Diffusion in colloidal dispersions is described as:",
+    "options": {
+      "A": "Rapid",
+      "B": "Very slow",
+      "C": "Non-existent",
+      "D": "Instantaneous"
+    },
+    "answer": "B"
+  },
+  "pageee_4_8": {
+    "question": "Which of these is an example of a coarse dispersion?",
+    "options": {
+      "A": "Glucose solution",
+      "B": "Colloidal silver",
+      "C": "Red Blood Cells (RBCs)",
+      "D": "Oxygen gas"
+    },
+    "answer": "C"
+  },
+  "pageee_4_9": {
+    "question": "Gelatin and proteins are examples of:",
+    "options": {
+      "A": "Molecular dispersions",
+      "B": "Colloidal dispersions",
+      "C": "Coarse dispersions",
+      "D": "Gaseous dispersions"
+    },
+    "answer": "B"
+  },
+  "pageee_6_1": {
+    "question": "Specific surface area is defined as surface area per unit weight or:",
+    "options": {
+      "A": "Density",
+      "B": "Volume",
+      "C": "Pressure",
+      "D": "Temperature"
+    },
+    "answer": "B"
+  },
+  "pageee_6_2": {
+    "question": "Platinum black is an effective catalyst because of its:",
+    "options": {
+      "A": "Heavy weight",
+      "B": "Low cost",
+      "C": "High specific surface area",
+      "D": "Symmetric shape"
+    },
+    "answer": "C"
+  },
+  "pageee_6_3": {
+    "question": "The color of a gold sol changes from red to blue when there is a/an:",
+    "options": {
+      "A": "Decrease in size",
+      "B": "Increase in size",
+      "C": "Change in temperature",
+      "D": "Addition of acid"
+    },
+    "answer": "B"
+  },
+  "pageee_7_1": {
+    "question": "Which colloidal forms are effective germicides without causing irritation?",
+    "options": {
+      "A": "Ionic silver salts",
+      "B": "Colloidal AgCl and AgI",
+      "C": "Solid silver bars",
+      "D": "Silver nitrate"
+    },
+    "answer": "B"
+  },
+  "pageee_7_2": {
+    "question": "Which synthetic macromolecule is used as a plasma substitute?",
+    "options": {
+      "A": "Starch",
+      "B": "Polyvinyl pyrrolidone (PVP)",
+      "C": "Gelatin",
+      "D": "Insulin"
+    },
+    "answer": "B"
+  },
+  "pageee_7_3": {
+    "question": "Natural colloids like starch and cellulose are used in pharmacy as:",
+    "options": {
+      "A": "Active ingredients",
+      "B": "Adjuvants",
+      "C": "Solvents",
+      "D": "Preservatives"
+    },
+    "answer": "B"
+  },
+  "pageee_7_4": {
+    "question": "Colloidal electrolytes used to increase solubility and stability are:",
+    "options": {
+      "A": "Proteins",
+      "B": "Surface active agents",
+      "C": "Synthetic polymers",
+      "D": "Germicides"
+    },
+    "answer": "B"
+  },
+  "pageee_8_1": {
+    "question": "Colloidal systems are classified into three groups based on the interaction between:",
+    "options": {
+      "A": "Solvent and container",
+      "B": "Dispersed phase and dispersion medium",
+      "C": "Particles and air",
+      "D": "Two different solvents"
+    },
+    "answer": "B"
+  },
+  "pageee_8_2": {
+    "question": "The term 'lyophilic' means:",
+    "options": {
+      "A": "Solvent-hating",
+      "B": "Solvent-loving",
+      "C": "Water-repelling",
+      "D": "Oil-hating"
+    },
+    "answer": "B"
+  },
+  "pageee_8_3": {
+    "question": "Association colloids are also known as:",
+    "options": {
+      "A": "Lyophobic colloids",
+      "B": "Amphiphilic colloids",
+      "C": "Hydrophilic sols",
+      "D": "Lipophilic sols"
+    },
+    "answer": "B"
+  },
+  "pageee_9_1": {
+    "question": "In lyophilic colloids, the attachment of solvent molecules to dispersed molecules forms a:",
+    "options": {
+      "A": "Solid crust",
+      "B": "Solvent sheath",
+      "C": "Vacuum",
+      "D": "Gas bubble"
+    },
+    "answer": "B"
+  },
+  "pageee_9_2": {
+    "question": "When water is the dispersion medium for lyophilic colloids, the process is called:",
+    "options": {
+      "A": "Carbonation",
+      "B": "Hydration",
+      "C": "Oxidation",
+      "D": "Reduction"
+    },
+    "answer": "B"
+  },
+  "pageee_9_3": {
+    "question": "Which of these forms a lyophilic colloid in aqueous media (hydrophilic sol)?",
+    "options": {
+      "A": "Rubber",
+      "B": "Polystyrene",
+      "C": "Acacia",
+      "D": "Benzene"
+    },
+    "answer": "C"
+  },
+  "pageee_9_4": {
+    "question": "Rubber and polystyrene form lipophilic sols in which type of solvents?",
+    "options": {
+      "A": "Aqueous",
+      "B": "Non-aqueous, organic",
+      "C": "Saturated saline",
+      "D": "Distilled water"
+    },
+    "answer": "B"
+  },
+  "pageee_9_5": {
+    "question": "Lyophilic colloidal sols are usually prepared by:",
+    "options": {
+      "A": "Electric arc",
+      "B": "Simple addition of particles to medium",
+      "C": "Ultrasonic generator",
+      "D": "Chemical reduction"
+    },
+    "answer": "B"
+  },
+  "pageee_10_1": {
+    "question": "Lyophilic dispersions are stable (do not easily precipitate) due to electrical charge and:",
+    "options": {
+      "A": "Low temperature",
+      "B": "Solvent sheath",
+      "C": "Symmetric particle shape",
+      "D": "High pressure"
+    },
+    "answer": "B"
+  },
+  "pageee_10_2": {
+    "question": "Lyophilic dispersed phase particles typically have which shape?",
+    "options": {
+      "A": "Symmetric",
+      "B": "Asymmetric",
+      "C": "Perfectly spherical",
+      "D": "Cubic"
+    },
+    "answer": "B"
+  },
+  "pageee_11_1": {
+    "question": "Lyophobic colloids are composed of materials that have:",
+    "options": {
+      "A": "High affinity for the medium",
+      "B": "Little attraction for the medium",
+      "C": "Covalent bonds with the medium",
+      "D": "Magnetic attraction for the medium"
+    },
+    "answer": "B"
+  },
+  "pageee_11_2": {
+    "question": "Which is true regarding lyophobic colloids?",
+    "options": {
+      "A": "They have a solvent sheath",
+      "B": "They are thermodynamically unstable",
+      "C": "They form spontaneously",
+      "D": "They consist of organic polymers"
+    },
+    "answer": "B"
+  },
+  "pageee_11_3": {
+    "question": "What keeps lyophobic particles uniformly dispersed in the medium?",
+    "options": {
+      "A": "Solvent sheath",
+      "B": "Similar charges on particles",
+      "C": "High viscosity",
+      "D": "Gravitational pull"
+    },
+    "answer": "B"
+  },
+  "pageee_11_4": {
+    "question": "Which of these is an example of a lyophobic colloid?",
+    "options": {
+      "A": "Albumin",
+      "B": "Arsenous sulfide",
+      "C": "Gelatin",
+      "D": "Starch"
+    },
+    "answer": "B"
+  },
+  "pageee_11_5": {
+    "question": "Lyophobic dispersed phase particles typically have which shape?",
+    "options": {
+      "A": "Asymmetric",
+      "B": "Symmetric",
+      "C": "Fiber-like",
+      "D": "Irregular"
+    },
+    "answer": "B"
+  },
+  "pageee_12_1": {
+    "question": "Preparation methods for lyophobic colloids that go from 'Large to Small' are called:",
+    "options": {
+      "A": "Condensation methods",
+      "B": "Dispersion methods",
+      "C": "Association methods",
+      "D": "Aggregation methods"
+    },
+    "answer": "B"
+  },
+  "pageee_12_2": {
+    "question": "Preparation methods for lyophobic colloids that go from 'Small to Large' are called:",
+    "options": {
+      "A": "Dispersion methods",
+      "B": "Condensation methods",
+      "C": "Milling methods",
+      "D": "Ultrasonic methods"
+    },
+    "answer": "B"
+  },
+  "pageee_13_1": {
+    "question": "Ultrasonic generators operate at frequencies in excess of:",
+    "options": {
+      "A": "500 cycles/sec",
+      "B": "20,000 cycles/sec",
+      "C": "1,000 cycles/sec",
+      "D": "100 cycles/sec"
+    },
+    "answer": "B"
+  },
+  "pageee_13_2": {
+    "question": "The 'Electric Arc' method (Bredig's Arc) involves electrical breakdown of a/an:",
+    "options": {
+      "A": "Gas",
+      "B": "Metal",
+      "C": "Plastic",
+      "D": "Insulator"
+    },
+    "answer": "B"
+  },
+  "pageee_13_3": {
+    "question": "In a colloid mill, material is sheared between plates rotating in:",
+    "options": {
+      "A": "The same direction",
+      "B": "Opposite directions",
+      "C": "Up and down motion",
+      "D": "Fixed positions"
+    },
+    "answer": "B"
+  },
+  "pageee_13_4": {
+    "question": "The colloid mill is described as having:",
+    "options": {
+      "A": "100% efficiency",
+      "B": "Low efficiency",
+      "C": "High cost-effectiveness",
+      "D": "No moving parts"
+    },
+    "answer": "B"
+  },
+  "pageee_14_1": {
+    "question": "Condensation methods aggregate materials of what size into colloidal size?",
+    "options": {
+      "A": "Coarse size",
+      "B": "Sub-colloidal size",
+      "C": "Millimeter size",
+      "D": "Visible size"
+    },
+    "answer": "B"
+  },
+  "pageee_14_2": {
+    "question": "Which of these is NOT a chemical reaction used in condensation methods?",
+    "options": {
+      "A": "Oxidation",
+      "B": "Hydrolysis",
+      "C": "Nuclear fission",
+      "D": "Double decomposition"
+    },
+    "answer": "C"
+  },
+  "pageee_15_1": {
+    "question": "Formation of lyophobic colloids by supersaturation involves high initial supersaturation followed by growth of:",
+    "options": {
+      "A": "Crystals",
+      "B": "Nuclei",
+      "C": "Bubbles",
+      "D": "Layers"
+    },
+    "answer": "B"
+  },
+  "pageee_15_2": {
+    "question": "Precipitation from supersaturation can be brought about by change in solvent or reduction in:",
+    "options": {
+      "A": "Pressure",
+      "B": "Temperature",
+      "C": "Volume",
+      "D": "Light"
+    },
+    "answer": "B"
+  },
+  "pageee_15_3": {
+    "question": "When sulfur dissolved in alcohol is poured into water, what happens?",
+    "options": {
+      "A": "It disappears",
+      "B": "It forms a colloidal sol",
+      "C": "It boils",
+      "D": "It forms large rocks"
+    },
+    "answer": "B"
+  },
+  "pageee_16_1": {
+    "question": "Treatment of noble metals with formaldehyde or pyrogallol is an example of:",
+    "options": {
+      "A": "Oxidation",
+      "B": "Reduction",
+      "C": "Hydrolysis",
+      "D": "Double decomposition"
+    },
+    "answer": "B"
+  },
+  "pageee_16_2": {
+    "question": "The oxidation of hydrogen sulfide leads to the production of a/an:",
+    "options": {
+      "A": "Oxygen sol",
+      "B": "Colloidal sulfur sol",
+      "C": "Water sol",
+      "D": "Nitrogen sol"
+    },
+    "answer": "B"
+  },
+  "pageee_16_3": {
+    "question": "Boiling ferric chloride with water produces a red sol of hydrated ferric oxide via:",
+    "options": {
+      "A": "Reduction",
+      "B": "Hydrolysis",
+      "C": "Oxidation",
+      "D": "Decomposition"
+    },
+    "answer": "B"
+  },
+  "pageee_16_4": {
+    "question": "In the arsenous sulfide sol preparation, a stable sol is created when HS- ions are:",
+    "options": {
+      "A": "Ejected",
+      "B": "Adsorbed onto particles",
+      "C": "Dissolved in air",
+      "D": "Frozen"
+    },
+    "answer": "B"
+  },
+  "pageee_17_1": {
+    "question": "Association colloids are composed of amphiphiles which have a non-polar chain and a:",
+    "options": {
+      "A": "Non-polar head",
+      "B": "Polar head",
+      "C": "Metallic head",
+      "D": "Gaseous head"
+    },
+    "answer": "B"
+  },
+  "pageee_17_2": {
+    "question": "What are the aggregates formed by amphiphiles at higher concentrations called?",
+    "options": {
+      "A": "Nuclei",
+      "B": "Micelles",
+      "C": "Crystals",
+      "D": "Grains"
+    },
+    "answer": "B"
+  },
+  "pageee_17_3": {
+    "question": "What is the acronym for the concentration at which micelles form?",
+    "options": {
+      "A": "PVP",
+      "B": "C.M.C.",
+      "C": "RBC",
+      "D": "AgI"
+    },
+    "answer": "B"
+  },
+  "pageee_17_4": {
+    "question": "The diameter of a micelle is approximately:",
+    "options": {
+      "A": "500 nm",
+      "B": "50 Å (5 nm)",
+      "C": "1 millimeter",
+      "D": "10 micrometers"
+    },
+    "answer": "B"
+  },
+  "pageee_18_1": {
+    "question": "Below the CMC, the surface tension of a liquid:",
+    "options": {
+      "A": "Increases",
+      "B": "Decreases",
+      "C": "Stays constant",
+      "D": "Vibrates"
+    },
+    "answer": "B"
+  },
+  "pageee_18_2": {
+    "question": "Above the CMC, adding more amphiphile causes the surface tension to:",
+    "options": {
+      "A": "Drop sharply",
+      "B": "Remain essentially constant",
+      "C": "Rise to 100",
+      "D": "Reverse"
+    },
+    "answer": "B"
+  },
+  "pageee_18_3": {
+    "question": "Micelle formation occurs to reduce the ______ of the system.",
+    "options": {
+      "A": "Heat",
+      "B": "Free energy",
+      "C": "Weight",
+      "D": "Pressure"
+    },
+    "answer": "B"
+  },
+  "pageee_19_1": {
+    "question": "Which type of micelles exist at concentrations close to the CMC?",
+    "options": {
+      "A": "Laminar micelles",
+      "B": "Spherical micelles",
+      "C": "Cylindrical micelles",
+      "D": "Irregular micelles"
+    },
+    "answer": "B"
+  },
+  "pageee_19_2": {
+    "question": "At concentrations much higher than the CMC, spherical micelles transform into:",
+    "options": {
+      "A": "Gas bubbles",
+      "B": "Laminar micelles",
+      "C": "Solid crystals",
+      "D": "Sub-colloidal ions"
+    },
+    "answer": "B"
+  },
+  "pageee_19_3": {
+    "question": "Like lyophilic colloids, the formation of association colloids is:",
+    "options": {
+      "A": "Impossible",
+      "B": "Spontaneous",
+      "C": "Endothermic",
+      "D": "Non-solvated"
+    },
+    "answer": "B"
+  },
+  "pageee_20_1": {
+    "question": "Sodium lauryl sulfate is an example of which association colloid?",
+    "options": {
+      "A": "Cationic",
+      "B": "Anionic",
+      "C": "Non-ionic",
+      "D": "Ampholytic"
+    },
+    "answer": "B"
+  },
+  "pageee_20_2": {
+    "question": "Cetrimide (cetyl trimethyl ammonium bromide) is classified as:",
+    "options": {
+      "A": "Anionic",
+      "B": "Cationic",
+      "C": "Non-ionic",
+      "D": "Ampholytic"
+    },
+    "answer": "B"
+  },
+  "pageee_20_3": {
+    "question": "Brij 35 is an example of a ______ association colloid.",
+    "options": {
+      "A": "Ionic",
+      "B": "Non-ionic",
+      "C": "Metallic",
+      "D": "Cationic"
+    },
+    "answer": "B"
+  },
+  "pageee_20_4": {
+    "question": "Ampholytic surfactants are also known as:",
+    "options": {
+      "A": "Micelles",
+      "B": "Zwitterionic (Lauryl sultaine)",
+      "C": "Polymers",
+      "D": "Pure solvents"
+    },
+    "answer": "B"
+  },
+  "pageee_21_1": {
+    "question": "In lyophilic systems, the viscosity of the medium is increased greatly because of:",
+    "options": {
+      "A": "Solvation and asymmetric shape",
+      "B": "Lack of solvation",
+      "C": "Symmetric shape",
+      "D": "High temperature"
+    },
+    "answer": "A"
+  },
+  "pageee_21_2": {
+    "question": "Lyophobic systems are unstable in the presence of even small concentrations of:",
+    "options": {
+      "A": "Water",
+      "B": "Electrolytes",
+      "C": "Oil",
+      "D": "Air"
+    },
+    "answer": "B"
+  },
+  "pageee_21_3": {
+    "question": "In association colloids, the CMC in aqueous solutions is reduced by the addition of:",
+    "options": {
+      "A": "Sugars",
+      "B": "Electrolytes",
+      "C": "Anti-foam",
+      "D": "Alcohol"
+    },
+    "answer": "B"
+  },
+  "pageee_21_4": {
+    "question": "Lyophilic colloids are stable in the presence of electrolytes but can be 'salted out' by:",
+    "options": {
+      "A": "Low concentrations",
+      "B": "High concentrations",
+      "C": "Distilled water",
+      "D": "Freezing"
+    },
+    "answer": "B"
+  },
+  "pageee_22_1": {
+    "question": "Electrolyte impurities in colloidal sols are undesirable because they may cause:",
+    "options": {
+      "A": "Color change only",
+      "B": "Precipitation of the sol",
+      "C": "Heating",
+      "D": "Evaporation"
+    },
+    "answer": "B"
+  },
+  "pageee_22_2": {
+    "question": "Which of these is NOT a method for purification of colloids listed?",
+    "options": {
+      "A": "Dialysis",
+      "B": "Ultrafiltration",
+      "C": "Centrifugation",
+      "D": "Electrodialysis"
+    },
+    "answer": "C"
+  },
+  "pageee_23_1": {
+    "question": "Dialysis uses a semi-permeable membrane, such as:",
+    "options": {
+      "A": "Rubber",
+      "B": "Cellophane",
+      "C": "Aluminum foil",
+      "D": "Cardboard"
+    },
+    "answer": "B"
+  },
+  "pageee_23_2": {
+    "question": "The pore size of a dialysis membrane prevents the passage of:",
+    "options": {
+      "A": "Water molecules",
+      "B": "Colloidal particles",
+      "C": "Sodium ions",
+      "D": "Glucose molecules"
+    },
+    "answer": "B"
+  },
+  "pageee_23_3": {
+    "question": "At equilibrium in dialysis, colloidal material is retained in compartment A, while subcolloidal material is:",
+    "options": {
+      "A": "Removed from A entirely",
+      "B": "Distributed equally on both sides",
+      "C": "Frozen in B",
+      "D": "Turned into gas"
+    },
+    "answer": "B"
+  },
+  "pageee_23_4": {
+    "question": "How can you obtain colloidal material in A that is completely free from contaminants?",
+    "options": {
+      "A": "Stop the process early",
+      "B": "Continually remove liquid in compartment B",
+      "C": "Add more electrolytes to A",
+      "D": "Heat compartment A"
+    },
+    "answer": "B"
+  },
+  "pageee_24_1": {
+    "question": "The artificial kidney machine works on the principle of:",
+    "options": {
+      "A": "Filtration",
+      "B": "Dialysis (Hemodialysis)",
+      "C": "Evaporation",
+      "D": "Reduction"
+    },
+    "answer": "B"
+  },
+  "pageee_24_2": {
+    "question": "In hemodialysis, which of these CANNOT pass through the cellophane tubing?",
+    "options": {
+      "A": "Urea",
+      "B": "Plasma proteins",
+      "C": "Glucose",
+      "D": "Electrolytes"
+    },
+    "answer": "B"
+  },
+  "pageee_24_3": {
+    "question": "The rinsing fluid in hemodialysis is designed to create a/an:",
+    "options": {
+      "A": "Electrical charge",
+      "B": "Diffusion gradient",
+      "C": "Vacuum",
+      "D": "High pressure zone"
+    },
+    "answer": "B"
+  },
+  "pageee_24_4": {
+    "question": "Substances present in excess in blood, like urea, move from:",
+    "options": {
+      "A": "Rinsing fluid to blood",
+      "B": "Blood to rinsing fluid",
+      "C": "Coil to brain",
+      "D": "A to B via pump"
+    },
+    "answer": "B"
+  },
+  "pageee_25_1": {
+    "question": "Electrodialysis uses ______ to increase the rate of movement of ionic impurities.",
+    "options": {
+      "A": "Heat",
+      "B": "Electric current",
+      "C": "Sound waves",
+      "D": "Magnetic fields"
+    },
+    "answer": "B"
+  },
+  "pageee_25_2": {
+    "question": "In electrodialysis, cations migrate toward the:",
+    "options": {
+      "A": "Positive electrode",
+      "B": "Negative electrode",
+      "C": "Center compartment",
+      "D": "Top cover"
+    },
+    "answer": "B"
+  },
+  "pageee_25_3": {
+    "question": "The sol (colloid) is placed in which compartment during electrodialysis?",
+    "options": {
+      "A": "Outer compartment",
+      "B": "Center compartment",
+      "C": "Electrode compartment",
+      "D": "Drain pipe"
+    },
+    "answer": "B"
+  },
+  "pageee_26_1": {
+    "question": "In ultrafiltration, membrane filters are typically made of:",
+    "options": {
+      "A": "Ordinary paper",
+      "B": "Nitrocellulose or collodion",
+      "C": "Iron mesh",
+      "D": "Cotton"
+    },
+    "answer": "B"
+  },
+  "pageee_26_2": {
+    "question": "Ultrafiltration involves the application of high pressure or:",
+    "options": {
+      "A": "Suction",
+      "B": "Heat",
+      "C": "Electricity",
+      "D": "Light"
+    },
+    "answer": "A"
+  },
+  "pageee_26_3": {
+    "question": "During ultrafiltration, the sol is stirred continuously to:",
+    "options": {
+      "A": "Cool it down",
+      "B": "Maintain uniform concentration",
+      "C": "Increase particle size",
+      "D": "Produce bubbles"
+    },
+    "answer": "B"
+  },
+  "pageee_27_1": {
+    "question": "The Faraday-Tyndall effect is a/an ______ property of colloids.",
+    "options": {
+      "A": "Kinetic",
+      "B": "Optical",
+      "C": "Electrical",
+      "D": "Thermal"
+    },
+    "answer": "B"
+  },
+  "pageee_27_2": {
+    "question": "Brownian motion and diffusion are ______ properties of colloids.",
+    "options": {
+      "A": "Optical",
+      "B": "Kinetic",
+      "C": "Electrical",
+      "D": "Atomic"
+    },
+    "answer": "B"
+  },
+  "pageee_27_3": {
+    "question": "Electrophoresis is a/an ______ property of colloids.",
+    "options": {
+      "A": "Optical",
+      "B": "Electrical",
+      "C": "Kinetic",
+      "D": "Magnetic"
+    },
+    "answer": "B"
+  },
+  "pageee_27_4": {
+    "question": "Which of these is NOT a kinetic property listed?",
+    "options": {
+      "A": "Osmosis",
+      "B": "Sedimentation",
+      "C": "Viscosity",
+      "D": "Light scattering"
+    },
+    "answer": "D"
+  },
+  "pageee_28_1": {
+    "question": "The gold number is the minimum weight (in mg) of protective colloid needed to prevent color change in:",
+    "options": {
+      "A": "1 mL gold sol",
+      "B": "10 mL gold sol",
+      "C": "100 mL gold sol",
+      "D": "1 Liter gold sol"
+    },
+    "answer": "B"
+  },
+  "pageee_28_2": {
+    "question": "A color change in gold sol from red to violet indicates:",
+    "options": {
+      "A": "Stabilization",
+      "B": "Precipitation/Aggregation",
+      "C": "Successful protection",
+      "D": "Evaporation"
+    },
+    "answer": "B"
+  },
+  "pageee_28_3": {
+    "question": "The smaller the gold number, the ______ the protective action.",
+    "options": {
+      "A": "Lower",
+      "B": "Greater",
+      "C": "More expensive",
+      "D": "Slower"
+    },
+    "answer": "B"
+  },
+  "pageee_28_4": {
+    "question": "Which substance is a 'very good' protective colloid with a very small gold number?",
+    "options": {
+      "A": "Potato starch",
+      "B": "Gelatin",
+      "C": "Egg albumin",
+      "D": "Gum arabic"
+    },
+    "answer": "B"
+  },
+  "pageee_28_5": {
+    "question": "Potato starch has a large gold number, which means it has:",
+    "options": {
+      "A": "Excellent protective action",
+      "B": "Little protective action",
+      "C": "Toxic action",
+      "D": "No weight"
+    },
+    "answer": "B"
+  },
+  "pageee_5_1": {
+    "question": "Colloidal dispersed systems consist of single large molecules or:",
+    "options": {
+      "A": "Atoms only",
+      "B": "Masses of smaller molecules",
+      "C": "Empty space",
+      "D": "Ice crystals"
+    },
+    "answer": "B"
+  },
+  "pageee_11_6": {
+    "question": "Materials like gold, silver, and sulfur in water typically form ______ colloids.",
+    "options": {
+      "A": "Lyophilic",
+      "B": "Lyophobic",
+      "C": "Association",
+      "D": "Molecular"
+    },
+    "answer": "B"
+  },
+  "pageee_16_5": {
+    "question": "Treatment of Noble metals like Gold with formaldehyde forms ______ aggregates.",
+    "options": {
+      "A": "Neutral",
+      "B": "Charged",
+      "C": "Soluble",
+      "D": "Gaseous"
+    },
+    "answer": "B"
+  },
+  "pageee_17_5": {
+    "question": "1 nm is equivalent to how many Angstroms (Å)?",
+    "options": {
+      "A": "1 Å",
+      "B": "10 Å",
+      "C": "100 Å",
+      "D": "1000 Å"
+    },
+    "answer": "B"
+  },
+  "pageee_21_5": {
+    "question": "In lyophobic systems, the viscosity is not greatly increased because of:",
+    "options": {
+      "A": "Unsolvation and symmetric shape",
+      "B": "Solvation and asymmetric shape",
+      "C": "Large particle size",
+      "D": "High salt concentration"
+    },
+    "answer": "A"
+  },
+  "pageee_23_5": {
+    "question": "Molecules such as urea and glucose pass through the dialysis membrane because they are:",
+    "options": {
+      "A": "Charged",
+      "B": "Small molecules/ions",
+      "C": "Colloidal",
+      "D": "Fats"
+    },
+    "answer": "B"
+  },
+  "pageee_28_6": {
+    "question": "The addition of 1 mL of 10% NaCl to a gold sol is used to test for:",
+    "options": {
+      "A": "Acidity",
+      "B": "Protective action of colloids",
+      "C": "Sugar content",
+      "D": "Volume expansion"
+    },
+    "answer": "B"
+  },
+  "pageeea_2_1": {
+    "question": "What is essential for achieving physically stable emulsions?",
+    "options": {
+      "A": "High-speed mixing",
+      "B": "A condensed layer of emulgent at the oil/water interface",
+      "C": "Low temperature storage",
+      "D": "High HLB number only"
+    },
+    "answer": "B"
+  },
+  "pageeea_2_2": {
+    "question": "What does the HLB method help calculate?",
+    "options": {
+      "A": "The pH of the emulsion",
+      "B": "The relative quantities of emulgents for a stable emulsion",
+      "C": "The density of the oil phase",
+      "D": "The particle size of the dispersed phase"
+    },
+    "answer": "B"
+  },
+  "pageeea_2_3": {
+    "question": "What does a high HLB number (up to 20) indicate about a surfactant?",
+    "options": {
+      "A": "It is mainly lipophilic",
+      "B": "It is mainly hydrophilic",
+      "C": "It is neutral",
+      "D": "It is insoluble"
+    },
+    "answer": "B"
+  },
+  "pageeea_3_1": {
+    "question": "In the example o/w emulsion, what is the total percentage of the oil phase?",
+    "options": {
+      "A": "35%",
+      "B": "37%",
+      "C": "42%",
+      "D": "100%"
+    },
+    "answer": "B"
+  },
+  "pageeea_3_2": {
+    "question": "What is the calculated required HLB number for the oil phase in the example?",
+    "options": {
+      "A": "11.4",
+      "B": "12.1",
+      "C": "15.0",
+      "D": "10.0"
+    },
+    "answer": "B"
+  },
+  "pageeea_4_1": {
+    "question": "What is a key mechanism of hydrated lyophilic colloids in stabilizing emulsions?",
+    "options": {
+      "A": "Lowering the viscosity",
+      "B": "Providing a protective sheath and charge to droplets",
+      "C": "Reducing the density",
+      "D": "Increasing the temperature"
+    },
+    "answer": "B"
+  },
+  "pageeea_4_2": {
+    "question": "What type of emulsions do hydrocolloids tend to promote?",
+    "options": {
+      "A": "w/o only",
+      "B": "o/w only",
+      "C": "Both o/w and w/o",
+      "D": "None"
+    },
+    "answer": "B"
+  },
+  "pageeea_5_1": {
+    "question": "Which of the following is a vegetable-derived emulsifying agent?",
+    "options": {
+      "A": "Gelatin",
+      "B": "Acacia",
+      "C": "Methylcellulose",
+      "D": "Carbomer"
+    },
+    "answer": "B"
+  },
+  "pageeea_5_2": {
+    "question": "Which category does methylcellulose belong to?",
+    "options": {
+      "A": "Vegetable derivatives",
+      "B": "Animal derivatives",
+      "C": "Semi-synthetic agents",
+      "D": "Synthetic agents"
+    },
+    "answer": "C"
+  },
+  "pageeea_6_1": {
+    "question": "How do finely divided solid particles act as emulsifying agents?",
+    "options": {
+      "A": "By dissolving in the oil phase",
+      "B": "By forming a particulate film at the interface",
+      "C": "By increasing the pH",
+      "D": "By reducing the viscosity"
+    },
+    "answer": "B"
+  },
+  "pageeea_6_2": {
+    "question": "Which of the following is an example of a solid particle emulsifier?",
+    "options": {
+      "A": "Glycerol",
+      "B": "Bentonite",
+      "C": "Stearic acid",
+      "D": "PEG"
+    },
+    "answer": "B"
+  },
+  "pageeea_7_1": {
+    "question": "Why are fatty acids like stearic acid used in combination with other emulsifiers?",
+    "options": {
+      "A": "They are strong primary emulsifiers",
+      "B": "They have only weak emulsifying properties",
+      "C": "They lower the viscosity",
+      "D": "They increase the density"
+    },
+    "answer": "B"
+  },
+  "pageeea_7_2": {
+    "question": "What is the primary function of fatty alcohols like cetyl alcohol in emulsions?",
+    "options": {
+      "A": "To act as antioxidants",
+      "B": "To thicken and stabilize the emulsion",
+      "C": "To act as humectants",
+      "D": "To lower the HLB"
+    },
+    "answer": "B"
+  },
+  "pageeea_8_1": {
+    "question": "Why might buffers be included in an emulsion formulation?",
+    "options": {
+      "A": "To increase the evaporation rate",
+      "B": "To maintain chemical stability and control tonicity",
+      "C": "To act as a primary emulsifier",
+      "D": "To reduce the particle size"
+    },
+    "answer": "B"
+  },
+  "pageeea_8_2": {
+    "question": "What is the purpose of adding humectants like glycerol to an emulsion?",
+    "options": {
+      "A": "To increase creaming",
+      "B": "To reduce water evaporation",
+      "C": "To act as a preservative",
+      "D": "To change the emulsion type"
+    },
+    "answer": "B"
+  },
+  "pageeea_8_3": {
+    "question": "What is the goal of adding density modifiers like sucrose to the aqueous phase?",
+    "options": {
+      "A": "To increase the viscosity",
+      "B": "To reduce the density difference between phases",
+      "C": "To act as an emulsifier",
+      "D": "To lower the pH"
+    },
+    "answer": "B"
+  },
+  "pageeea_8_4": {
+    "question": "What factor does NOT affect the efficiency of an antioxidant in an emulsion?",
+    "options": {
+      "A": "Oil/water partition coefficient",
+      "B": "Compatibility with other ingredients",
+      "C": "Color of the emulsion",
+      "D": "Solubilization within emulgent micelles"
+    },
+    "answer": "C"
+  },
+  "pageeea_9_1": {
+    "question": "Which method is used to prepare an initial emulsion from oil, water, and a hydrocolloid like acacia?",
+    "options": {
+      "A": "Bottle method",
+      "B": "Dry gum method",
+      "C": "Auxiliary method",
+      "D": "Wet gum method"
+    },
+    "answer": "B"
+  },
+  "pageeea_9_2": {
+    "question": "What is the ratio of oil:water:emulsifier in the Dry Gum and Wet Gum methods?",
+    "options": {
+      "A": "1:2:4",
+      "B": "4:2:1",
+      "C": "2:1:4",
+      "D": "1:1:1"
+    },
+    "answer": "B"
+  },
+  "pageeea_9_3": {
+    "question": "Which method is suitable for preparing emulsions of volatile oils?",
+    "options": {
+      "A": "Dry gum method",
+      "B": "Auxiliary method",
+      "C": "Bottle method",
+      "D": "Large scale impeller method"
+    },
+    "answer": "C"
+  },
+  "pageeea_9_4": {
+    "question": "What does the auxiliary method involve?",
+    "options": {
+      "A": "Heating the emulsion",
+      "B": "Passing the emulsion through a hand homogenizer",
+      "C": "Adding alcohol at the start",
+      "D": "Using a colloid mill first"
+    },
+    "answer": "B"
+  },
+  "pageeea_10_1": {
+    "question": "In the Dry Gum method, what is levigated with the oil first?",
+    "options": {
+      "A": "Water",
+      "B": "Active ingredient",
+      "C": "The gum (emulsifier)",
+      "D": "Preservative"
+    },
+    "answer": "C"
+  },
+  "pageeea_10_2": {
+    "question": "When should substances like alcohol be added in the Dry Gum method?",
+    "options": {
+      "A": "At the beginning with the gum",
+      "B": "As near to the end as possible",
+      "C": "After the primary emulsion is formed",
+      "D": "Mixed with the oil initially"
+    },
+    "answer": "B"
+  },
+  "pageeea_11_1": {
+    "question": "In the Wet Gum method, what is formed first by triturating gum with water?",
+    "options": {
+      "A": "Primary emulsion",
+      "B": "Mucilage",
+      "C": "Solution",
+      "D": "Gel"
+    },
+    "answer": "B"
+  },
+  "pageeea_12_1": {
+    "question": "In the Bottle method, what is added to the mixture of powdered gum and oil?",
+    "options": {
+      "A": "Alcohol",
+      "B": "Water all at once",
+      "C": "More oil slowly",
+      "D": "Active ingredient"
+    },
+    "answer": "B"
+  },
+  "pageeea_13_1": {
+    "question": "What is required for large-scale production of emulsions to achieve small globule sizes?",
+    "options": {
+      "A": "Low shear mixing",
+      "B": "Very powerful rate of shearing",
+      "C": "Manual shaking",
+      "D": "Heating only"
+    },
+    "answer": "B"
+  },
+  "pageeea_13_2": {
+    "question": "Which of the following is NOT an example of large-scale emulsion equipment?",
+    "options": {
+      "A": "High-speed impellers",
+      "B": "Mortar and pestle",
+      "C": "Homogenizer",
+      "D": "Colloid mill"
+    },
+    "answer": "B"
+  },
+  "pageeea_15_1": {
+    "question": "What is an important parameter for evaluating emulsions over time?",
+    "options": {
+      "A": "Change in color only",
+      "B": "Change in average particle size",
+      "C": "Change in taste",
+      "D": "Change in container type"
+    },
+    "answer": "B"
+  },
+  "pageeea_15_2": {
+    "question": "What type of viscometer is recommended for measuring emulsion viscosity?",
+    "options": {
+      "A": "Capillary viscometer",
+      "B": "Falling sphere viscometer",
+      "C": "Cone and plate viscometer",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  "pageeea_15_3": {
+    "question": "What does measuring zeta potential help assess in an emulsion?",
+    "options": {
+      "A": "Creaming rate",
+      "B": "Flocculation",
+      "C": "pH",
+      "D": "Density"
+    },
+    "answer": "B"
+  },
+  "pageeea_15_4": {
+    "question": "What does an increase in particle size in an O/W emulsion often indicate?",
+    "options": {
+      "A": "Increased stability",
+      "B": "Droplet aggregation and instability",
+      "C": "Phase inversion",
+      "D": "Improved elegance"
+    },
+    "answer": "B"
+  },
+  "pageeea_16_1": {
+    "question": "What characterizes a physically stable emulsion?",
+    "options": {
+      "A": "Presence of creaming",
+      "B": "Absence of coalescence",
+      "C": "Phase separation",
+      "D": "Constant color change"
+    },
+    "answer": "B"
+  },
+  "pageeea_16_2": {
+    "question": "Which of the following is NOT a form of physical instability?",
+    "options": {
+      "A": "Creaming",
+      "B": "Breaking",
+      "C": "Chemical degradation",
+      "D": "Phase inversion"
+    },
+    "answer": "C"
+  },
+  "pageeea_17_1": {
+    "question": "What is creaming?",
+    "options": {
+      "A": "Downward movement of particles",
+      "B": "Upward movement of dispersed droplets",
+      "C": "Merging of droplets",
+      "D": "Change from o/w to w/o"
+    },
+    "answer": "B"
+  },
+  "pageeea_17_2": {
+    "question": "Why is creaming undesirable?",
+    "options": {
+      "A": "It improves elegance",
+      "B": "It increases the possibility of coalescence",
+      "C": "It lowers viscosity",
+      "D": "It prevents breaking"
+    },
+    "answer": "B"
+  },
+  "pageeea_18_1": {
+    "question": "What is one method to reduce creaming?",
+    "options": {
+      "A": "Decrease viscosity of continuous phase",
+      "B": "Increase droplet size",
+      "C": "Increase viscosity of continuous phase",
+      "D": "Increase density difference"
+    },
+    "answer": "C"
+  },
+  "pageeea_18_2": {
+    "question": "Which method can increase the viscosity of the continuous phase?",
+    "options": {
+      "A": "Adding alcohol",
+      "B": "Adding auxiliary emulsifying agents like hydrophilic colloids",
+      "C": "Heating the emulsion",
+      "D": "Reducing the amount of emulsifier"
+    },
+    "answer": "B"
+  },
+  "pageeea_19_1": {
+    "question": "How is creaming different from breaking?",
+    "options": {
+      "A": "Creaming is irreversible, breaking is reversible",
+      "B": "Both are reversible",
+      "C": "Creaming is reversible, breaking is irreversible",
+      "D": "Both are irreversible"
+    },
+    "answer": "C"
+  },
+  "pageeea_19_2": {
+    "question": "What is the major factor preventing coalescence?",
+    "options": {
+      "A": "Low viscosity",
+      "B": "Mechanical strength of the interfacial barrier",
+      "C": "High temperature",
+      "D": "Presence of electrolytes"
+    },
+    "answer": "B"
+  },
+  "pageeea_19_3": {
+    "question": "What is aggregation?",
+    "options": {
+      "A": "Droplets merging to form large particles",
+      "B": "Droplets coming together but not fusing",
+      "C": "Complete phase separation",
+      "D": "Change in emulsion type"
+    },
+    "answer": "B"
+  },
+  "pageeea_20_1": {
+    "question": "What can cause phase inversion?",
+    "options": {
+      "A": "Changing the phase volume ratio (>60% disperse phase)",
+      "B": "Keeping the phase volume constant",
+      "C": "Decreasing the amount of emulsifier",
+      "D": "Lowering the temperature"
+    },
+    "answer": "A"
+  },
+  "pageeea_20_2": {
+    "question": "How can an o/w emulsion stabilized with sodium stearate be inverted to w/o?",
+    "options": {
+      "A": "By adding water",
+      "B": "By adding calcium chloride",
+      "C": "By heating",
+      "D": "By cooling"
+    },
+    "answer": "B"
+  },
+  "pageeea_20_3": {
+    "question": "What can cause inversion in emulsions stabilized with non-ionic agents?",
+    "options": {
+      "A": "Cooling",
+      "B": "Heating",
+      "C": "Adding water",
+      "D": "Adding oil"
+    },
+    "answer": "B"
+  },
+  "pageeea_22_1": {
+    "question": "What can cause chemical incompatibility in an emulsion?",
+    "options": {
+      "A": "Ionic emulsifiers with cationic drugs",
+      "B": "Non-ionic emulsifiers with water",
+      "C": "Humectants with oils",
+      "D": "Antioxidants with buffers"
+    },
+    "answer": "A"
+  },
+  "pageeea_22_2": {
+    "question": "What is the 'salting out' effect of electrolytes?",
+    "options": {
+      "A": "Increase in emulsion stability",
+      "B": "Causing emulsifiers to slip from hydrated layers and precipitate",
+      "C": "Decrease in globule size",
+      "D": "Promotion of creaming"
+    },
+    "answer": "B"
+  },
+  "pageeea_23_1": {
+    "question": "Why must soap-stabilized emulsions be prepared at alkaline pH?",
+    "options": {
+      "A": "To prevent oxidation",
+      "B": "To prevent liberation of free fatty acids",
+      "C": "To increase viscosity",
+      "D": "To promote creaming"
+    },
+    "answer": "B"
+  },
+  "pageeea_23_2": {
+    "question": "How can hydrophilic colloids be precipitated?",
+    "options": {
+      "A": "By adding water",
+      "B": "By adding oil",
+      "C": "By adding alcohol",
+      "D": "By heating"
+    },
+    "answer": "C"
+  },
+  "pageeea_23_3": {
+    "question": "What can oxidation of oils lead to?",
+    "options": {
+      "A": "Improved stability",
+      "B": "Rancidity and unpleasant odor/taste",
+      "C": "Increased viscosity",
+      "D": "Phase inversion"
+    },
+    "answer": "B"
+  },
+  "pageeea_24_1": {
+    "question": "Which is NOT a physicochemical effect of microbiological contamination?",
+    "options": {
+      "A": "Gas production",
+      "B": "pH stabilization",
+      "C": "Hydrolysis of fats and oils",
+      "D": "Breaking of the emulsion"
+    },
+    "answer": "B"
+  },
+  "pageeea_24_2": {
+    "question": "What is a potential source of microbial contamination?",
+    "options": {
+      "A": "Sterilized equipment",
+      "B": "Emulsifying agents from natural sources",
+      "C": "Properly stored distilled water",
+      "D": "Antimicrobial preservatives"
+    },
+    "answer": "B"
+  },
+  "pageeea_25_1": {
+    "question": "How does high temperature affect emulsion stability?",
+    "options": {
+      "A": "Decreases creaming rate",
+      "B": "Increases viscosity of continuous phase",
+      "C": "Increases kinetic motion, leading to more collisions and coalescence",
+      "D": "Prevents coagulation of emulsifiers"
+    },
+    "answer": "C"
+  },
+  "pageeea_26_1": {
+    "question": "What can freezing cause in an emulsion?",
+    "options": {
+      "A": "Stabilization of the adsorbed film",
+      "B": "Destruction of the adsorbed film of emulgent",
+      "C": "Decrease in electrolyte concentration",
+      "D": "Prevention of precipitation"
+    },
+    "answer": "B"
+  },
+  "pageeea_27_1": {
+    "question": "What does macroscopic examination of an emulsion assess?",
+    "options": {
+      "A": "Molecular structure",
+      "B": "Occurrence of creaming or coalescence over time",
+      "C": "Zeta potential",
+      "D": "Chemical formula"
+    },
+    "answer": "B"
+  },
+  "pageeea_27_2": {
+    "question": "What does an increase in globule size with a decrease in number indicate?",
+    "options": {
+      "A": "Improved stability",
+      "B": "Creaming",
+      "C": "Coalescence",
+      "D": "Phase inversion"
+    },
+    "answer": "C"
+  },
+  "pageeea_27_3": {
+    "question": "How can changes in an emulsion over time be detected indirectly?",
+    "options": {
+      "A": "By change in container color",
+      "B": "By change in apparent viscosity",
+      "C": "By change in label",
+      "D": "By change in storage temperature only"
+    },
+    "answer": "B"
+  },
+  "pageeea_2_4": {
+    "question": "What does the HLB number of a surfactant represent?",
+    "options": {
+      "A": "Its molecular weight",
+      "B": "The relative proportions of its lipophilic and hydrophilic parts",
+      "C": "Its solubility in oil",
+      "D": "Its electrical charge"
+    },
+    "answer": "B"
+  },
+  "pageeea_3_3": {
+    "question": "In the example, what is the percentage contribution of Wool Fat to the total required HLB?",
+    "options": {
+      "A": "0.3",
+      "B": "0.4",
+      "C": "11.4",
+      "D": "2.7"
+    },
+    "answer": "A"
+  },
+  "pageeea_4_3": {
+    "question": "How do hydrated lyophilic colloids help stabilize emulsions?",
+    "options": {
+      "A": "By decreasing the system's viscosity",
+      "B": "By swelling to increase the system's viscosity",
+      "C": "By dissolving the oil phase",
+      "D": "By lowering the interfacial tension only"
+    },
+    "answer": "B"
+  },
+  "pageeea_5_3": {
+    "question": "Which of the following is an animal-derived emulsifying agent?",
+    "options": {
+      "A": "Tragacanth",
+      "B": "Carboxymethylcellulose",
+      "C": "Gelatin",
+      "D": "Acrylic acid"
+    },
+    "answer": "C"
+  },
+  "pageeea_5_4": {
+    "question": "Lecithin is classified as what type of emulsifying agent?",
+    "options": {
+      "A": "Animal derivative",
+      "B": "Semi-synthetic agent",
+      "C": "Vegetable derivative",
+      "D": "Synthetic agent"
+    },
+    "answer": "C"
+  },
+  "pageeea_6_3": {
+    "question": "What property allows solid particles to act as emulsifying agents?",
+    "options": {
+      "A": "Being completely oil-soluble",
+      "B": "Being completely water-soluble",
+      "C": "Being wetted by both oil and water",
+      "D": "Having a high melting point"
+    },
+    "answer": "C"
+  },
+  "pageeea_6_4": {
+    "question": "Which is an example of a magnesium aluminum silicate solid particle emulsifier?",
+    "options": {
+      "A": "Bentonite",
+      "B": "Veegum",
+      "C": "Hectorite",
+      "D": "Magnesium hydroxide"
+    },
+    "answer": "B"
+  },
+  "pageeea_7_3": {
+    "question": "Glyceryl monostearate is an example of what type of stabilizing agent?",
+    "options": {
+      "A": "Fatty acid",
+      "B": "Fatty alcohol",
+      "C": "Fatty ester",
+      "D": "Solid particle"
+    },
+    "answer": "C"
+  },
+  "pageeea_8_5": {
+    "question": "Which additive can help control the tonicity of an emulsion?",
+    "options": {
+      "A": "Antioxidant",
+      "B": "Buffer",
+      "C": "Humectant",
+      "D": "Density modifier"
+    },
+    "answer": "B"
+  },
+  "pageeea_8_6": {
+    "question": "Propylene glycol can serve as what in an emulsion?",
+    "options": {
+      "A": "Primary emulsifier",
+      "B": "Humectant",
+      "C": "Antioxidant",
+      "D": "Solid particle"
+    },
+    "answer": "B"
+  },
+  "pageeea_8_7": {
+    "question": "The effectiveness of an antioxidant is NOT dependent on its:",
+    "options": {
+      "A": "Partition coefficient",
+      "B": "Solubilization in micelles",
+      "C": "Melting point",
+      "D": "Compatibility with ingredients"
+    },
+    "answer": "C"
+  },
+  "pageeea_10_3": {
+    "question": "In the Dry Gum method, when is water added?",
+    "options": {
+      "A": "Slowly while mixing",
+      "B": "All at once after oil and gum are mixed",
+      "C": "Before the gum is added",
+      "D": "Only after homogenization"
+    },
+    "answer": "B"
+  },
+  "pageeea_10_4": {
+    "question": "Where should oil-soluble active ingredients be added in the Dry Gum method?",
+    "options": {
+      "A": "Dissolved in water first",
+      "B": "Directly into the primary emulsion",
+      "C": "Mixed with the gum powder first",
+      "D": "Added only at the very end"
+    },
+    "answer": "B"
+  },
+  "pageeea_11_2": {
+    "question": "In the Wet Gum method, how is the oil added?",
+    "options": {
+      "A": "All at once",
+      "B": "Slowly, in portions",
+      "C": "After all water is added",
+      "D": "Before the gum is added"
+    },
+    "answer": "B"
+  },
+  "pageeea_12_2": {
+    "question": "What is important to minimize in the Bottle method?",
+    "options": {
+      "A": "The amount of oil",
+      "B": "The shaking time after adding water",
+      "C": "The initial mixing time of gum and oil",
+      "D": "The bottle size"
+    },
+    "answer": "C"
+  },
+  "pageeea_13_3": {
+    "question": "Which equipment uses ultrasonic vibrations for emulsion preparation?",
+    "options": {
+      "A": "Colloid mill",
+      "B": "High-speed impeller",
+      "C": "Ultrasonic vibrator",
+      "D": "Turbine mixer"
+    },
+    "answer": "C"
+  },
+  "pageeea_14_1": {
+    "question": "What is the stationary part of a colloid mill called?",
+    "options": {
+      "A": "Rotor",
+      "B": "Stator",
+      "C": "Housing",
+      "D": "Impeller"
+    },
+    "answer": "B"
+  },
+  "pageeea_15_5": {
+    "question": "Phase separation in an emulsion can be determined by:",
+    "options": {
+      "A": "Measuring zeta potential",
+      "B": "Visual observation or measuring separated phase volume",
+      "C": "Using a cone and plate viscometer",
+      "D": "Particle count only"
+    },
+    "answer": "B"
+  },
+  "pageeea_16_3": {
+    "question": "Physical instability does NOT include:",
+    "options": {
+      "A": "Maintenance of elegance",
+      "B": "Creaming",
+      "C": "Phase inversion",
+      "D": "Breaking"
+    },
+    "answer": "A"
+  },
+  "pageeea_17_3": {
+    "question": "Creaming and sedimentation are caused by:",
+    "options": {
+      "A": "Density differences between phases",
+      "B": "Electrical charge on droplets",
+      "C": "Low viscosity",
+      "D": "High emulsifier concentration"
+    },
+    "answer": "A"
+  },
+  "pageeea_18_3": {
+    "question": "Which factor does NOT help prevent creaming?",
+    "options": {
+      "A": "Producing small droplet size",
+      "B": "Increasing continuous phase viscosity",
+      "C": "Eliminating the density difference between phases",
+      "D": "Storing at low temperature"
+    },
+    "answer": "C"
+  },
+  "pageeea_19_4": {
+    "question": "What is essential for minimal coalescence?",
+    "options": {
+      "A": "Low interfacial film thickness",
+      "B": "Formation of a thick interfacial film",
+      "C": "High temperature",
+      "D": "Presence of electrolytes"
+    },
+    "answer": "B"
+  },
+  "pageeea_20_4": {
+    "question": "Phase inversion refers to a change from:",
+    "options": {
+      "A": "Solid to liquid",
+      "B": "o/w to w/o or vice versa",
+      "C": "Creaming to sedimentation",
+      "D": "Stable to unstable"
+    },
+    "answer": "B"
+  },
+  "pageeea_22_3": {
+    "question": "Electrolytes can influence emulsion stability by:",
+    "options": {
+      "A": "Increasing globule size only",
+      "B": "Reducing interaction energy between globules and causing salting out",
+      "C": "Always stabilizing the emulsion",
+      "D": "Preventing phase inversion"
+    },
+    "answer": "B"
+  },
+  "pageeea_23_4": {
+    "question": "Oxidation of microbiological origin is controlled by:",
+    "options": {
+      "A": "Increasing the pH",
+      "B": "Using antimicrobial preservatives and antioxidants",
+      "C": "Adding more oil",
+      "D": "Heating the emulsion"
+    },
+    "answer": "B"
+  },
+  "pageeea_24_3": {
+    "question": "Microbial growth is more likely to propagate in which type of emulsion?",
+    "options": {
+      "A": "w/o emulsion",
+      "B": "o/w emulsion",
+      "C": "Any emulsion equally",
+      "D": "Gel emulsion"
+    },
+    "answer": "B"
+  },
+  "pageeea_25_2": {
+    "question": "High temperature can cause coagulation of:",
+    "options": {
+      "A": "All emulsifiers",
+      "B": "Certain macromolecular emulsifiers",
+      "C": "Solid particles only",
+      "D": "Fatty acids"
+    },
+    "answer": "B"
+  },
+  "pageeea_26_2": {
+    "question": "Freezing may cause electrolytes to concentrate in unfrozen water, affecting:",
+    "options": {
+      "A": "The color of the emulsion",
+      "B": "The charge density on the globules",
+      "C": "The pH only",
+      "D": "The taste"
+    },
+    "answer": "B"
+  },
+  "pageeea_27_4": {
+    "question": "Globule size analysis can be performed using:",
+    "options": {
+      "A": "pH meter",
+      "B": "Coulter counter or laser diffraction",
+      "C": "Viscometer only",
+      "D": "Microscope only"
+    },
+    "answer": "B"
+  },
+  "pageeea_3_4": {
+    "question": "What is the HLB number assigned to Cetyl Alcohol in the example?",
+    "options": {
+      "A": "10",
+      "B": "12",
+      "C": "15",
+      "D": "20"
+    },
+    "answer": "C"
+  },
+  "pageeea_5_5": {
+    "question": "Which of the following is a synthetic emulsifying agent?",
+    "options": {
+      "A": "Lanolin",
+      "B": "Pectin",
+      "C": "Carbomer",
+      "D": "Methylcellulose"
+    },
+    "answer": "C"
+  },
+  "pageeea_6_5": {
+    "question": "Aluminum hydroxide is an example of an emulsifier that works by:",
+    "options": {
+      "A": "Multimolecular adsorption",
+      "B": "Solid particle adsorption",
+      "C": "Fatty acid thickening",
+      "D": "HLB adjustment"
+    },
+    "answer": "B"
+  },
+  "pageeea_8_8": {
+    "question": "Adding sucrose to the aqueous phase primarily acts as a:",
+    "options": {
+      "A": "Humectant",
+      "B": "Density modifier",
+      "C": "Buffer",
+      "D": "Preservative"
+    },
+    "answer": "B"
+  },
+  "pageeea_9_5": {
+    "question": "The primary emulsion in the Dry Gum method is also called the:",
+    "options": {
+      "A": "Final emulsion",
+      "B": "Emulsion nucleus",
+      "C": "Creamed layer",
+      "D": "Broken emulsion"
+    },
+    "answer": "B"
+  },
+  "pageeea_13_4": {
+    "question": "A colloid mill is an example of equipment used for:",
+    "options": {
+      "A": "Small scale preparation only",
+      "B": "Large scale emulsion production",
+      "C": "Bottle method",
+      "D": "Dry gum method"
+    },
+    "answer": "B"
+  },
+  "pageeea_15_6": {
+    "question": "Emulsions typically exhibit what type of flow characteristics?",
+    "options": {
+      "A": "Newtonian",
+      "B": "Non-Newtonian",
+      "C": "Plastic",
+      "D": "Dilatant"
+    },
+    "answer": "B"
+  },
+  "pageeea_18_4": {
+    "question": "Reducing creaming by storing the product at low temperature works because it:",
+    "options": {
+      "A": "Decreases viscosity",
+      "B": "Increases the density difference",
+      "C": "Increases viscosity",
+      "D": "Prevents freezing"
+    },
+    "answer": "C"
+  },
+  "pageeea_19_5": {
+    "question": "Aggregation (flocculation) is:",
+    "options": {
+      "A": "Always irreversible",
+      "B": "To some extent reversible",
+      "C": "The same as coalescence",
+      "D": "Caused by a thick interfacial film"
+    },
+    "answer": "B"
+  },
+  "pageeea_23_5": {
+    "question": "A change to acidic pH can break an emulsion stabilized by soap by:",
+    "options": {
+      "A": "Forming calcium stearate",
+      "B": "Liberating free fatty acids",
+      "C": "Increasing viscosity",
+      "D": "Promoting microbial growth"
+    },
+    "answer": "B"
+  },
+  "pageeea_25_3": {
+    "question": "An increase in kinetic motion of droplets due to high temperature leads to:",
+    "options": {
+      "A": "Fewer collisions",
+      "B": "More collisions and potential coalescence",
+      "C": "Stable interfacial film",
+      "D": "Decreased creaming"
+    },
+    "answer": "B"
+  },
+
+  "pageeeaa_1_1": {
+    "question": "What is the phenomenon where the path of light becomes visible as a cone when directed at a colloidal sol?",
+    "options": {
+      "A": "Brownian motion",
+      "B": "Tyndall effect",
+      "C": "Electrophoresis",
+      "D": "Coacervation"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_1_2": {
+    "question": "Due to light scattering, a colloidal sol appears:",
+    "options": {
+      "A": "Transparent",
+      "B": "Turbid",
+      "C": "Colorless",
+      "D": "Invisible"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_3_1": {
+    "question": "The turbidity of a colloidal material depends primarily on its:",
+    "options": {
+      "A": "Temperature",
+      "B": "Particle size (molecular weight)",
+      "C": "pH value",
+      "D": "Surface tension"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_3_2": {
+    "question": "Colloidal particles are considered too small to be seen with a/an:",
+    "options": {
+      "A": "Electron microscope",
+      "B": "Ultra-microscope",
+      "C": "Optical microscope",
+      "D": "Telescope"
+    },
+    "answer": "C"
+  },
+  "pageeeaa_3_3": {
+    "question": "In an ultra-microscope, colloidal particles are viewed as spots of light against a:",
+    "options": {
+      "A": "Bright background",
+      "B": "Dark background",
+      "C": "White background",
+      "D": "Mirror"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_4_1": {
+    "question": "Which optical property is used specifically to determine the molecular weight (M. Wt.) of a colloid?",
+    "options": {
+      "A": "Reflection",
+      "B": "Light scattering",
+      "C": "Refraction",
+      "D": "Absorption"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_4_2": {
+    "question": "Turbidity measurements are typically taken at what angle to the incident beam?",
+    "options": {
+      "A": "45°",
+      "B": "90°",
+      "C": "180°",
+      "D": "0°"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_5_1": {
+    "question": "Which instrument provides an actual picture of colloidal particles to observe their structure?",
+    "options": {
+      "A": "Optical microscope",
+      "B": "Ultra-microscope",
+      "C": "Electron microscope",
+      "D": "Stethoscope"
+    },
+    "answer": "C"
+  },
+  "pageeeaa_5_2": {
+    "question": "Resolving power (d) is defined as the ______ distance by which two objects remain distinguishable.",
+    "options": {
+      "A": "Largest",
+      "B": "Smallest",
+      "C": "Average",
+      "D": "Fixed"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_5_3": {
+    "question": "What is the approximate resolving power (d value) of an electron microscope?",
+    "options": {
+      "A": "2000 Å",
+      "B": "100 Å",
+      "C": "5 Å",
+      "D": "500 Å"
+    },
+    "answer": "C"
+  },
+  "pageeeaa_5_4": {
+    "question": "A major disadvantage of the electron microscope for viewing colloids is that:",
+    "options": {
+      "A": "It is too fast",
+      "B": "Only dried samples can be examined",
+      "C": "It uses visible light",
+      "D": "Samples must be liquid"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_5_5": {
+    "question": "The electron microscope provides no information regarding which property of particles?",
+    "options": {
+      "A": "Size",
+      "B": "Shape",
+      "C": "Solvation",
+      "D": "Structure"
+    },
+    "answer": "C"
+  },
+  "pageeeaa_6_1": {
+    "question": "Kinetic properties of colloids relate to the motion of particles with respect to the:",
+    "options": {
+      "A": "Container walls",
+      "B": "Dispersion medium",
+      "C": "Atmosphere",
+      "D": "Light source"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_6_2": {
+    "question": "Which of the following is an externally induced kinetic motion?",
+    "options": {
+      "A": "Diffusion",
+      "B": "Viscosity",
+      "C": "Osmosis",
+      "D": "Brownian movement"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_6_3": {
+    "question": "Sedimentation is a kinetic property induced by:",
+    "options": {
+      "A": "Thermal energy",
+      "B": "Gravity",
+      "C": "Electricity",
+      "D": "Magnetism"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_7_1": {
+    "question": "Brownian motion is described as what kind of path followed by a particle?",
+    "options": {
+      "A": "Straight line",
+      "B": "Circular orbit",
+      "C": "Irregular zig-zag",
+      "D": "Vertical drop"
+    },
+    "answer": "C"
+  },
+  "pageeeaa_7_2": {
+    "question": "Brownian movement is caused by the bombardment of colloidal particles by:",
+    "options": {
+      "A": "Electrons",
+      "B": "Molecules of the dispersion medium",
+      "C": "Photons",
+      "D": "Other colloidal particles"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_7_3": {
+    "question": "The velocity of Brownian motion increases when the particle size is:",
+    "options": {
+      "A": "Increased",
+      "B": "Decreased",
+      "C": "Neutralized",
+      "D": "Doubled"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_7_4": {
+    "question": "Adding glycerin to a medium decreases Brownian movement by increasing the:",
+    "options": {
+      "A": "Temperature",
+      "B": "Viscosity",
+      "C": "Pressure",
+      "D": "Conc. of particles"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_8_1": {
+    "question": "Diffusion is a direct result of which other kinetic property?",
+    "options": {
+      "A": "Sedimentation",
+      "B": "Brownian movement",
+      "C": "Viscosity",
+      "D": "Osmosis"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_8_2": {
+    "question": "According to Fick's first law, the negative sign in the equation indicates that diffusion occurs in the direction of:",
+    "options": {
+      "A": "Increasing concentration",
+      "B": "Decreasing concentration",
+      "C": "Constant concentration",
+      "D": "Gravity"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_8_3": {
+    "question": "The diffusion coefficient (D) can be used to obtain the molecular weight if the particles are:",
+    "options": {
+      "A": "Linear",
+      "B": "Approximately spherical",
+      "C": "Dried",
+      "D": "Charged"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_9_1": {
+    "question": "Osmotic pressure is a ______ property that depends on the number of particles.",
+    "options": {
+      "A": "Chemical",
+      "B": "Colligative",
+      "C": "Optical",
+      "D": "Electrical"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_9_2": {
+    "question": "In associated colloids, the osmotic pressure is small because:",
+    "options": {
+      "A": "The particles are too large",
+      "B": "Each aggregate acts as one particle",
+      "C": "There are too many particles",
+      "D": "They are lyophobic"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_9_3": {
+    "question": "Which equation is used to calculate the molecular weight of colloidal material from osmotic pressure?",
+    "options": {
+      "A": "Stokes' law",
+      "B": "Van't Hoff's equation",
+      "C": "Fick's law",
+      "D": "Hofmeister series"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_10_1": {
+    "question": "For particles smaller than 0.5 µm, which force tends to overcome gravity and prevent sedimentation?",
+    "options": {
+      "A": "Magnetic force",
+      "B": "Brownian movement",
+      "C": "Surface tension",
+      "D": "Atmospheric pressure"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_10_2": {
+    "question": "A stronger force required to bring about the sedimentation of colloidal particles is provided by a/an:",
+    "options": {
+      "A": "Optical microscope",
+      "B": "Ultra-centrifuge",
+      "C": "Sieve",
+      "D": "Dialyzer"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_10_3": {
+    "question": "In an ultra-centrifuge, which particles settle faster?",
+    "options": {
+      "A": "Particles with lower molecular weight",
+      "B": "Particles with greater molecular weight",
+      "C": "Neutral particles",
+      "D": "Hydrophilic particles"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_10_4": {
+    "question": "Sedimentation measurements can determine the relative homogeneity of a/an:",
+    "options": {
+      "A": "Solvent",
+      "B": "Polymer",
+      "C": "Electrolyte",
+      "D": "Gas"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_11_1": {
+    "question": "Viscosity is defined as the ______ to flow of a system under applied stress.",
+    "options": {
+      "A": "Capacity",
+      "B": "Resistance",
+      "C": "Speed",
+      "D": "Energy"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_11_2": {
+    "question": "Which type of colloidal particles form high viscosity dispersions?",
+    "options": {
+      "A": "Spherical particles",
+      "B": "Linear particles",
+      "C": "Unsolvated particles",
+      "D": "Small particles"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_11_3": {
+    "question": "Linear particles have high viscosity because they are:",
+    "options": {
+      "A": "Unsolvated",
+      "B": "Solvated",
+      "C": "Symmetric",
+      "D": "Neutral"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_11_4": {
+    "question": "Spherocolloids form dispersions with:",
+    "options": {
+      "A": "High viscosity",
+      "B": "Low viscosity",
+      "C": "Infinite viscosity",
+      "D": "Negative viscosity"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_12_1": {
+    "question": "Electrical properties of colloids depend on the presence of a ______ on the surface of particles.",
+    "options": {
+      "A": "Solvent sheath",
+      "B": "Charge",
+      "C": "Ligand",
+      "D": "Catalyst"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_12_2": {
+    "question": "The movement of a charged surface with respect to an adjacent liquid phase is called a/an ______ phenomenon.",
+    "options": {
+      "A": "Kinetic",
+      "B": "Electrokinetic",
+      "C": "Optical",
+      "D": "Thermodynamic"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_12_3": {
+    "question": "Which of the following is NOT one of the four electrokinetic phenomena listed?",
+    "options": {
+      "A": "Electrophoresis",
+      "B": "Sedimentation potential",
+      "C": "Brownian movement",
+      "D": "Streaming potential"
+    },
+    "answer": "C"
+  },
+  "pageeeaa_13_1": {
+    "question": "Electrophoresis involves the movement of a charged particle under the influence of a/an:",
+    "options": {
+      "A": "Pressure gradient",
+      "B": "Applied potential difference",
+      "C": "Temperature change",
+      "D": "Magnetic field"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_13_2": {
+    "question": "Electrophoresis is used to determine which potential?",
+    "options": {
+      "A": "Streaming potential",
+      "B": "Zeta potential",
+      "C": "Chemical potential",
+      "D": "Sedimentation potential"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_13_3": {
+    "question": "In electrophoresis, anions (negative ions) migrate toward the:",
+    "options": {
+      "A": "Cathode",
+      "B": "Anode",
+      "C": "Dispersion medium",
+      "D": "Solvent"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_13_4": {
+    "question": "In electrophoresis, cations (positive ions) migrate toward the:",
+    "options": {
+      "A": "Anode",
+      "B": "Cathode",
+      "C": "Surface",
+      "D": "Electrolyte"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_14_1": {
+    "question": "Electro-osmosis is the movement of the ______ through a porous membrane.",
+    "options": {
+      "A": "Charged particle",
+      "B": "Liquid",
+      "C": "Electrode",
+      "D": "Container"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_15_1": {
+    "question": "Which phenomenon is the reverse of electrophoresis?",
+    "options": {
+      "A": "Electro-osmosis",
+      "B": "Sedimentation potential",
+      "C": "Streaming potential",
+      "D": "Diffusion"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_15_2": {
+    "question": "Which phenomenon is the reverse of electro-osmosis?",
+    "options": {
+      "A": "Electrophoresis",
+      "B": "Streaming potential",
+      "C": "Sedimentation potential",
+      "D": "Brownian motion"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_15_3": {
+    "question": "Streaming potential is the creation of a potential when a liquid is forced to flow through a:",
+    "options": {
+      "A": "Closed pipe",
+      "B": "Porous plug or membrane",
+      "C": "Vacuum",
+      "D": "Centrifuge"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_16_1": {
+    "question": "For lyophilic colloids, stability is provided by a charge and a:",
+    "options": {
+      "A": "Protective solvent sheath",
+      "B": "Magnetic field",
+      "C": "Higher temperature",
+      "D": "Catalyst"
+    },
+    "answer": "A"
+  },
+  "pageeeaa_17_1": {
+    "question": "Lyophobic colloids are stabilized only by ______ on their surface.",
+    "options": {
+      "A": "Solvent sheaths",
+      "B": "Electrical charges",
+      "C": "Sugar molecules",
+      "D": "Air bubbles"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_17_2": {
+    "question": "If ions are removed from a lyophobic system by dialysis, the particles:",
+    "options": {
+      "A": "Become smaller",
+      "B": "Agglomerate and settle",
+      "C": "Remain stable",
+      "D": "Dissolve"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_17_3": {
+    "question": "Adding a small amount of electrolyte stabilizes a lyophobic colloid until its zeta potential reaches the:",
+    "options": {
+      "A": "Zero value",
+      "B": "Critical value (CZP)",
+      "C": "Maximum value",
+      "D": "Boiling point"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_17_4": {
+    "question": "The lower the CZP of a lyophobic colloid, the ______ its stability against added electrolytes.",
+    "options": {
+      "A": "Lower",
+      "B": "Higher",
+      "C": "More volatile",
+      "D": "Slower"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_17_5": {
+    "question": "Which of these is highly stable because its CZP is nearly zero?",
+    "options": {
+      "A": "Oil hydrosol",
+      "B": "Gold sol",
+      "C": "Benzene",
+      "D": "Distilled water"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_18_1": {
+    "question": "The effectiveness of an electrolyte to coagulate a colloid increases as the ______ of their ions increases.",
+    "options": {
+      "A": "Size",
+      "B": "Valence",
+      "C": "Weight",
+      "D": "Concentration"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_18_2": {
+    "question": "According to the document, divalent ions are ______ effective at coagulation than monovalent ions.",
+    "options": {
+      "A": "Less",
+      "B": "More",
+      "C": "Equally",
+      "D": "Not"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_18_3": {
+    "question": "Lyophobic colloid stability depends on a balance between attractive van der Waals forces and:",
+    "options": {
+      "A": "Repulsive electrostatic forces",
+      "B": "Magnetic forces",
+      "C": "Centrifugal forces",
+      "D": "Gravitational forces"
+    },
+    "answer": "A"
+  },
+  "pageeeaa_18_4": {
+    "question": "The Stern layer and Slipping plane are related to the study of:",
+    "options": {
+      "A": "Viscosity",
+      "B": "Zeta potential",
+      "C": "Tyndall effect",
+      "D": "Diffusion"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_19_1": {
+    "question": "Lyophilic and association colloids are considered to be:",
+    "options": {
+      "A": "Thermodynamically unstable",
+      "B": "Thermodynamically stable",
+      "C": "Explosive",
+      "D": "Insoluble"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_19_2": {
+    "question": "What is the primary factor responsible for lyophilic colloid stability in addition to charge?",
+    "options": {
+      "A": "Gravity",
+      "B": "Solvation of particles",
+      "C": "Magnetic spin",
+      "D": "Particle color"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_19_3": {
+    "question": "The agglomeration and sedimentation of lyophilic particles by high electrolyte concentration is called:",
+    "options": {
+      "A": "Sensitization",
+      "B": "Salting out",
+      "C": "Salting in",
+      "D": "Dehydration"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_19_4": {
+    "question": "Salting out in lyophilic colloids is primarily due to:",
+    "options": {
+      "A": "Increased charge",
+      "B": "Desolvation",
+      "C": "Smaller size",
+      "D": "Light exposure"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_20_1": {
+    "question": "The Hofmeister series ranks ions in order of their ability to ______ hydrophilic sols.",
+    "options": {
+      "A": "Dissolve",
+      "B": "Coagulate",
+      "C": "Electrify",
+      "D": "Brighten"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_20_2": {
+    "question": "According to the Hofmeister series, which ion has a higher coagulation power?",
+    "options": {
+      "A": "Chloride",
+      "B": "Citrate",
+      "C": "Iodide",
+      "D": "Bromide"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_20_3": {
+    "question": "Coagulation power in the Hofmeister series is directly related to the ______ of the ions.",
+    "options": {
+      "A": "Color",
+      "B": "Hydration",
+      "C": "Radioactivity",
+      "D": "Melting point"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_20_4": {
+    "question": "The term 'Lyotropic Series' is another name for the:",
+    "options": {
+      "A": "Fick's laws",
+      "B": "Hofmeister series",
+      "C": "CZP scale",
+      "D": "Tyndall cone"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_20_5": {
+    "question": "'Salting in' of anionic proteins is associated with ______ hydrophobic solubility.",
+    "options": {
+      "A": "Decreased",
+      "B": "Increased",
+      "C": "Constant",
+      "D": "Zero"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_21_1": {
+    "question": "The salting out phenomenon can be reversed by which process?",
+    "options": {
+      "A": "Heating",
+      "B": "Dialysis",
+      "C": "Filtration",
+      "D": "Centrifugation"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_21_2": {
+    "question": "Alcohol and acetone decrease stability by causing ______ of the colloid.",
+    "options": {
+      "A": "Hydration",
+      "B": "Dehydration",
+      "C": "Oxidation",
+      "D": "Reduction"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_21_3": {
+    "question": "Mixing gelatin (+ve) with acacia (-ve) results in which phenomenon?",
+    "options": {
+      "A": "Salting out",
+      "B": "Coacervation",
+      "C": "Sensitization",
+      "D": "Ultra-centrifugation"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_21_4": {
+    "question": "The colloid-rich layer formed during coacervation is known as a/an:",
+    "options": {
+      "A": "Electrolyte",
+      "B": "Coacervate",
+      "C": "Precipitate",
+      "D": "Sheath"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_22_1": {
+    "question": "Sensitization occurs when a small amount of colloid of ______ charge is added to a hydrophobic colloid.",
+    "options": {
+      "A": "Same",
+      "B": "Opposite",
+      "C": "Neutral",
+      "D": "Double"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_22_2": {
+    "question": "Sensitization makes a colloid more sensitive to precipitation upon the addition of:",
+    "options": {
+      "A": "Water",
+      "B": "Electrolyte",
+      "C": "Light",
+      "D": "Acetone"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_22_3": {
+    "question": "The reason for sensitization is the reduction of zeta potential ______ the critical value.",
+    "options": {
+      "A": "Above",
+      "B": "Below",
+      "C": "To exactly zero",
+      "D": "To infinity"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_23_1": {
+    "question": "Protection occurs when a ______ amount of hydrophilic colloid is added to a hydrophobic colloid.",
+    "options": {
+      "A": "Small",
+      "B": "Large",
+      "C": "Trace",
+      "D": "Specific"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_23_2": {
+    "question": "In protection, the hydrophilic colloid is adsorbed as a/an:",
+    "options": {
+      "A": "Solid block",
+      "B": "Monomolecular layer",
+      "C": "Ionic gas",
+      "D": "Crystal"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_23_3": {
+    "question": "The added hydrophilic sol that stabilizes the system is known as a:",
+    "options": {
+      "A": "Sensitizer",
+      "B": "Protective colloid",
+      "C": "Coagulant",
+      "D": "Dialysate"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_23_4": {
+    "question": "In the state of 'most stable' protected colloid, electrolytes cannot reach the colloidal particle even at:",
+    "options": {
+      "A": "Low concentrations",
+      "B": "High concentrations",
+      "C": "Room temperature",
+      "D": "Neutral pH"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_23_5": {
+    "question": "Protective property is expressed in terms of which value?",
+    "options": {
+      "A": "Zeta potential",
+      "B": "Gold number",
+      "C": "Diffusion coefficient",
+      "D": "Molar concentration"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_1_3": {
+    "question": "Faraday-Tyndall effect makes the path of light through a sol appear as a visible:",
+    "options": {
+      "A": "Square",
+      "B": "Cone",
+      "C": "Sphere",
+      "D": "Cylinder"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_5_6": {
+    "question": "The resolving power of an ordinary optical microscope is approximately:",
+    "options": {
+      "A": "5 Å",
+      "B": "2000 Å",
+      "C": "100 Å",
+      "D": "1000 Å"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_7_5": {
+    "question": "Robert Brown first observed Brownian motion in 1827 using:",
+    "options": {
+      "A": "Gold particles",
+      "B": "Pollen grains",
+      "C": "Dust",
+      "D": "Bacteria"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_8_4": {
+    "question": "Diffusion occurs from a region of ______ concentration to a region of ______ concentration.",
+    "options": {
+      "A": "Lower, higher",
+      "B": "Higher, lower",
+      "C": "Neutral, charged",
+      "D": "Hot, cold"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_11_5": {
+    "question": "The equation used for determination of molecular weight via viscosity is:",
+    "options": {
+      "A": "P = C/MRT",
+      "B": "η_int = KM^a",
+      "C": "W = γ × ΔA",
+      "D": "F = ma"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_20_6": {
+    "question": "Which of the following ions is listed as 'weakly hydrated'?",
+    "options": {
+      "A": "Aluminum (Al3+)",
+      "B": "Potassium (K+)",
+      "C": "Magnesium (Mg2+)",
+      "D": "Calcium (Ca2+)"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_21_5": {
+    "question": "Salting out involves trapping ______ in the precipitate that settles to the bottom.",
+    "options": {
+      "A": "Air",
+      "B": "Impurities",
+      "C": "Light",
+      "D": "Energy"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_3_4": {
+    "question": "Light scattering measurements are used for estimating particle:",
+    "options": {
+      "A": "Color",
+      "B": "Size and shape",
+      "C": "Radioactivity",
+      "D": "Taste"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_5_7": {
+    "question": "Which instrument uses electrons as radiation because their wavelength is smaller than visible light?",
+    "options": {
+      "A": "Ultra-microscope",
+      "B": "Electron microscope",
+      "C": "Optical microscope",
+      "D": "Telescope"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_9_4": {
+    "question": "In the Van't Hoff equation P = C/MRT, T represents temperature in:",
+    "options": {
+      "A": "Celsius",
+      "B": "Kelvin",
+      "C": "Fahrenheit",
+      "D": "Rankine"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_10_5": {
+    "question": "Stokes' law is obeyed for particles not less than:",
+    "options": {
+      "A": "1 nm",
+      "B": "0.5 µm",
+      "C": "10 µm",
+      "D": "1 mm"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_17_6": {
+    "question": "Coagulation and precipitation follow when zeta potential is reduced ______ its critical value.",
+    "options": {
+      "A": "Above",
+      "B": "Below",
+      "C": "Exactly to",
+      "D": "Away from"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_20_7": {
+    "question": "Which series ranks anions as Citrate > Sulfate > Chloride > Bromide?",
+    "options": {
+      "A": "Bancroft's rule",
+      "B": "Hofmeister (Lyotropic) series",
+      "C": "Fick's series",
+      "D": "Stokes' series"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_22_4": {
+    "question": "In sensitization, the thickness of the ionic layer surrounding particles is:",
+    "options": {
+      "A": "Increased",
+      "B": "Reduced",
+      "C": "Doubled",
+      "D": "Ignored"
+    },
+    "answer": "B"
+  },
+  "pageeeaa_23_6": {
+    "question": "In the protection diagram, the hydrophobic colloid is ______ charged.",
+    "options": {
+      "A": "Negatively",
+      "B": "Positively",
+      "C": "Neutrally",
+      "D": "Alternating"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_2_1": {
+    "question": "What is the definition of drug incompatibility?",
+    "options": {
+      "A": "Interactions between drugs and food only",
+      "B": "Interactions between two or more substances leading to changes in properties of dosage form",
+      "C": "Only chemical reactions between drugs",
+      "D": "Therapeutic interactions only"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_2_2": {
+    "question": "When can incompatibility problems arise?",
+    "options": {
+      "A": "Only during prescribing",
+      "B": "Only during storage",
+      "C": "During prescribing, compounding, packaging, storage, or administration",
+      "D": "Only during administration"
+    },
+    "answer": "C"
+  },
+  "pageeeaaw_3_1": {
+    "question": "What are the three main types of incompatibilities?",
+    "options": {
+      "A": "Therapeutic, Physical, Chemical",
+      "B": "Oral, Topical, Injectable",
+      "C": "Prescribing, Dispensing, Administration",
+      "D": "Acidic, Basic, Neutral"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_4_1": {
+    "question": "What is therapeutic incompatibility?",
+    "options": {
+      "A": "Physical change in drug appearance",
+      "B": "Chemical reaction between drugs",
+      "C": "Modification of therapeutic effect after administration",
+      "D": "Drug interaction with packaging"
+    },
+    "answer": "C"
+  },
+  "pageeeaaw_4_2": {
+    "question": "Therapeutic incompatibilities are usually known as:",
+    "options": {
+      "A": "Physical changes",
+      "B": "Chemical reactions",
+      "C": "Drug interactions",
+      "D": "Administration errors"
+    },
+    "answer": "C"
+  },
+  "pageeeaaw_5_1": {
+    "question": "What are pharmacokinetic interactions?",
+    "options": {
+      "A": "Effects on drug absorption, distribution, metabolism, and excretion",
+      "B": "Only effects on drug absorption",
+      "C": "Pharmacological activity changes",
+      "D": "Physical property changes"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_5_2": {
+    "question": "What are pharmacodynamic interactions related to?",
+    "options": {
+      "A": "Drug solubility",
+      "B": "Pharmacological activity of interacting drugs",
+      "C": "Drug packaging",
+      "D": "Drug color"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_6_1": {
+    "question": "Which is NOT a mechanism of altered GIT absorption?",
+    "options": {
+      "A": "Altered pH",
+      "B": "Formation of drug chelates",
+      "C": "Displaced protein binding",
+      "D": "Formation of complexes"
+    },
+    "answer": "C"
+  },
+  "pageeeaaw_6_2": {
+    "question": "Which of these is a pharmacodynamic interaction?",
+    "options": {
+      "A": "Additive effect",
+      "B": "Altered metabolism",
+      "C": "Altered pH",
+      "D": "Protein binding displacement"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_7_1": {
+    "question": "Why should acidic drugs be separated by at least 2 hours from antacid administration?",
+    "options": {
+      "A": "To prevent chemical reaction",
+      "B": "To prevent decreased absorption due to increased pH",
+      "C": "To prevent increased absorption",
+      "D": "To prevent color change"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_7_2": {
+    "question": "What happens when tetracycline is taken with milk?",
+    "options": {
+      "A": "Increased absorption",
+      "B": "Formation of unabsorbable complexes with calcium",
+      "C": "No effect",
+      "D": "Improved taste"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_8_1": {
+    "question": "What is displaced protein binding?",
+    "options": {
+      "A": "When drugs bind to different proteins",
+      "B": "When a drug with higher affinity displaces another from plasma proteins",
+      "C": "When proteins are removed from blood",
+      "D": "When drug binding increases absorption"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_8_2": {
+    "question": "What can happen when warfarin is displaced from plasma proteins?",
+    "options": {
+      "A": "Increased effectiveness",
+      "B": "Serious toxic effects",
+      "C": "No change",
+      "D": "Improved stability"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_9_1": {
+    "question": "What is the major site of drug metabolism?",
+    "options": {
+      "A": "Kidneys",
+      "B": "Liver",
+      "C": "Stomach",
+      "D": "Intestines"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_9_2": {
+    "question": "How can one drug affect the metabolism of another?",
+    "options": {
+      "A": "Through enzyme inhibition or induction",
+      "B": "Through color change",
+      "C": "Through pH alteration only",
+      "D": "Through solubility change"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_10_1": {
+    "question": "What are pharmacodynamic interactions?",
+    "options": {
+      "A": "Changes in drug serum concentration",
+      "B": "Alteration of drug action without change in serum concentration",
+      "C": "Changes in drug solubility",
+      "D": "Physical property changes"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_11_1": {
+    "question": "What is an additive effect?",
+    "options": {
+      "A": "Effect greater than sum of individual effects",
+      "B": "Sum of individual effects of combined drugs",
+      "C": "No therapeutic response",
+      "D": "Opposite effects canceling each other"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_11_2": {
+    "question": "What is a synergistic effect?",
+    "options": {
+      "A": "Effect less than individual effects",
+      "B": "Effect greater than sum of individual effects",
+      "C": "Sum of individual effects",
+      "D": "No effect"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_11_3": {
+    "question": "What is an antagonistic effect?",
+    "options": {
+      "A": "Enhanced therapeutic effect",
+      "B": "Combined effect less than either component alone",
+      "C": "Sum of individual effects",
+      "D": "Greater than sum of effects"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_12_1": {
+    "question": "What happens when stimulants and sedatives are combined?",
+    "options": {
+      "A": "Synergistic effect",
+      "B": "Additive effect",
+      "C": "Antagonistic effect",
+      "D": "No interaction"
+    },
+    "answer": "C"
+  },
+  "pageeeaaw_13_1": {
+    "question": "What is another name for physical incompatibilities?",
+    "options": {
+      "A": "Therapeutic incompatibilities",
+      "B": "Pharmaceutical incompatibilities",
+      "C": "Chemical incompatibilities",
+      "D": "Administrative incompatibilities"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_13_2": {
+    "question": "Which is NOT a type of physical incompatibility?",
+    "options": {
+      "A": "Insolubility",
+      "B": "Precipitation without chemical reaction",
+      "C": "Drug metabolism interaction",
+      "D": "Immiscibility of liquids"
+    },
+    "answer": "C"
+  },
+  "pageeeaaw_14_1": {
+    "question": "What is the problem with chalk powder in aqueous mixtures?",
+    "options": {
+      "A": "It dissolves too well",
+      "B": "It is insoluble in water and precipitates",
+      "C": "It changes color",
+      "D": "It causes gas formation"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_14_2": {
+    "question": "How can precipitated chalk particles be suspended?",
+    "options": {
+      "A": "By heating",
+      "B": "By using suspending agents like tragacanth",
+      "C": "By adding alcohol",
+      "D": "By changing pH"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_15_1": {
+    "question": "What causes precipitation without chemical reaction?",
+    "options": {
+      "A": "Adding a non-solvent",
+      "B": "Heating the solution",
+      "C": "Diluting with water",
+      "D": "Both A and C"
+    },
+    "answer": "D"
+  },
+  "pageeeaaw_15_2": {
+    "question": "What happens when alcoholic solution of resins is added to water?",
+    "options": {
+      "A": "Clear solution forms",
+      "B": "Resins precipitate",
+      "C": "Color change occurs",
+      "D": "Gas evolves"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_16_1": {
+    "question": "Why does tincture benzoin precipitate when mixed with rose water?",
+    "options": {
+      "A": "Chemical reaction",
+      "B": "Contains resins insoluble in water",
+      "C": "pH change",
+      "D": "Temperature change"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_17_1": {
+    "question": "What is salting out?",
+    "options": {
+      "A": "Adding salt to increase solubility",
+      "B": "Reduced solubility due to salt addition",
+      "C": "Salt precipitation only",
+      "D": "pH change with salt"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_17_2": {
+    "question": "What happens when erythromycin lactobionate is reconstituted with NaCl solution?",
+    "options": {
+      "A": "Improved solubility",
+      "B": "Precipitation occurs",
+      "C": "Color change",
+      "D": "No effect"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_18_1": {
+    "question": "What is immiscibility?",
+    "options": {
+      "A": "Complete mixing of liquids",
+      "B": "Formation of homogeneous mixture",
+      "C": "Formation of non-homogeneous product from liquids",
+      "D": "Chemical reaction between liquids"
+    },
+    "answer": "C"
+  },
+  "pageeeaaw_19_1": {
+    "question": "Why is castor oil immiscible with water?",
+    "options": {
+      "A": "Chemical reaction",
+      "B": "Different densities",
+      "C": "Oil and water are immiscible liquids",
+      "D": "pH difference"
+    },
+    "answer": "C"
+  },
+  "pageeeaaw_19_2": {
+    "question": "How can castor oil be made miscible with water?",
+    "options": {
+      "A": "By heating",
+      "B": "By emulsification with emulsifying agent",
+      "C": "By adding salt",
+      "D": "By changing pH"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_20_1": {
+    "question": "What is eutaxia?",
+    "options": {
+      "A": "Chemical reaction between solids",
+      "B": "Mixing solids resulting in lower melting point",
+      "C": "Liquid mixing phenomenon",
+      "D": "Gas formation from solids"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_20_2": {
+    "question": "What happens in a eutectic mixture at room temperature if melting point is below room temperature?",
+    "options": {
+      "A": "Solidifies",
+      "B": "Becomes moist or liquefies",
+      "C": "Changes color",
+      "D": "Forms gas"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_21_1": {
+    "question": "What is sorption in packaging interactions?",
+    "options": {
+      "A": "Drug migration from packaging",
+      "B": "Drug adsorption on container surface",
+      "C": "Gas permeation",
+      "D": "Chemical reaction with packaging"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_21_2": {
+    "question": "How can insulin adsorption on glass be reduced?",
+    "options": {
+      "A": "By heating",
+      "B": "By adding human serum albumin",
+      "C": "By changing container color",
+      "D": "By adding salt"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_21_3": {
+    "question": "What is leaching?",
+    "options": {
+      "A": "Drug adsorption on container",
+      "B": "Migration of substance from packaging into medicine",
+      "C": "Gas permeation",
+      "D": "Chemical degradation"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_22_1": {
+    "question": "What is permeation in packaging interactions?",
+    "options": {
+      "A": "Adsorption of drugs",
+      "B": "Migration of packaging components",
+      "C": "Passage of gases, vapors, liquids through packaging",
+      "D": "Chemical reaction with packaging"
+    },
+    "answer": "C"
+  },
+  "pageeeaaw_23_1": {
+    "question": "What is chemical incompatibility?",
+    "options": {
+      "A": "Physical appearance change only",
+      "B": "Reaction leading to change in chemical properties",
+      "C": "Therapeutic effect modification",
+      "D": "Drug administration error"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_23_2": {
+    "question": "Which is NOT a chemical change in incompatibility?",
+    "options": {
+      "A": "Oxidation",
+      "B": "Hydrolysis",
+      "C": "Immiscibility",
+      "D": "Polymerization"
+    },
+    "answer": "C"
+  },
+  "pageeeaaw_24_1": {
+    "question": "What happens to weak acid solutions when pH decreases?",
+    "options": {
+      "A": "More ionized drug, may precipitate",
+      "B": "More unionized drug, may precipitate",
+      "C": "No change",
+      "D": "Always clear solution"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_24_2": {
+    "question": "What are ionic interactions?",
+    "options": {
+      "A": "Interactions between cations and anions",
+      "B": "Hydrogen bonding only",
+      "C": "Covalent bond formation",
+      "D": "Van der Waals forces"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_25_1": {
+    "question": "What gas can be liberated from bicarbonate reactions?",
+    "options": {
+      "A": "Oxygen",
+      "B": "Carbon dioxide",
+      "C": "Hydrogen",
+      "D": "Nitrogen"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_25_2": {
+    "question": "What is the Maillard reaction?",
+    "options": {
+      "A": "Gas formation reaction",
+      "B": "Reaction between aldehyde of sugars and amines forming brown products",
+      "C": "pH change reaction",
+      "D": "Precipitation reaction"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_26_1": {
+    "question": "Which is a readily detected incompatibility?",
+    "options": {
+      "A": "Turbidity or precipitation",
+      "B": "Protein binding displacement",
+      "C": "Enzyme inhibition",
+      "D": "Drug adsorption on plastic"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_26_2": {
+    "question": "What is a hidden incompatibility?",
+    "options": {
+      "A": "Visible precipitation",
+      "B": "Color change",
+      "C": "Detectable only by physical or chemical analysis",
+      "D": "Gas evolution"
+    },
+    "answer": "C"
+  },
+  "pageeeaaw_27_1": {
+    "question": "What is permissible incompatibility?",
+    "options": {
+      "A": "Change is significant and harmful",
+      "B": "Change is of no significance or newly formed compound is desired",
+      "C": "Can be prevented easily",
+      "D": "Prescription cannot be dispensed"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_27_2": {
+    "question": "What is absolute incompatibility?",
+    "options": {
+      "A": "Can be prevented by order change",
+      "B": "Prescription cannot be dispensed in original form",
+      "C": "Change is desirable",
+      "D": "No effect on product"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_28_1": {
+    "question": "What are intentional incompatibilities?",
+    "options": {
+      "A": "Accidental interactions",
+      "B": "Purposely designed interactions",
+      "C": "Always harmful interactions",
+      "D": "Unavoidable interactions"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_29_1": {
+    "question": "Why might morphine and atropine be prescribed together?",
+    "options": {
+      "A": "To enhance respiratory depression",
+      "B": "To prevent excessive respiratory depression",
+      "C": "To increase pain relief",
+      "D": "To reduce cost"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_30_1": {
+    "question": "What is black wash?",
+    "options": {
+      "A": "A cleaning agent",
+      "B": "Mixture producing black precipitate for syphilitic ulcers",
+      "C": "Colorless solution",
+      "D": "Gas-producing mixture"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_30_2": {
+    "question": "Why are effervescent mixtures used?",
+    "options": {
+      "A": "To increase bitter taste",
+      "B": "To decrease salty and bitter taste by causing tongue numbness",
+      "C": "To change color",
+      "D": "To prevent absorption"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_31_1": {
+    "question": "How can incompatibilities in oral liquids be avoided?",
+    "options": {
+      "A": "Always mix all drugs together",
+      "B": "Prescribe separate preparations",
+      "C": "Use only one drug",
+      "D": "Change dosage forms frequently"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_31_2": {
+    "question": "Which topical products present fewer incompatibilities?",
+    "options": {
+      "A": "Hydrous products",
+      "B": "Anhydrous ointments and pastes",
+      "C": "Lotions only",
+      "D": "Gels only"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_32_1": {
+    "question": "What should NOT be added to whole blood?",
+    "options": {
+      "A": "Saline",
+      "B": "Many drugs - no admixtures should be made",
+      "C": "Glucose",
+      "D": "Anticoagulants"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_32_2": {
+    "question": "Why is mixing beta-lactam antibiotics with proteinaceous materials undesirable?",
+    "options": {
+      "A": "Improves stability",
+      "B": "May form immunogenic and allergenic conjugates",
+      "C": "Enhances effect",
+      "D": "Reduces cost"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_7_3": {
+    "question": "Which form of a drug is more readily absorbed from GIT?",
+    "options": {
+      "A": "Ionized form",
+      "B": "Non-ionized form",
+      "C": "Complexed form",
+      "D": "Protein-bound form"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_7_4": {
+    "question": "What reduces ciprofloxacin absorption when taken with antacids?",
+    "options": {
+      "A": "pH change",
+      "B": "Chelation with Al or Mg",
+      "C": "Protein binding",
+      "D": "Metabolism change"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_8_3": {
+    "question": "Which drug can displace phenytoin from plasma proteins?",
+    "options": {
+      "A": "Aspirin",
+      "B": "Water",
+      "C": "Glucose",
+      "D": "NaCl"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_9_3": {
+    "question": "What are the major drug metabolizing enzymes?",
+    "options": {
+      "A": "Cytochrome P450 enzymes",
+      "B": "Amylase enzymes",
+      "C": "Lipase enzymes",
+      "D": "Protease enzymes"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_11_4": {
+    "question": "What type of effect occurs when purgative and anti-diarrheal drugs are combined?",
+    "options": {
+      "A": "Additive",
+      "B": "Synergistic",
+      "C": "Antagonistic",
+      "D": "No effect"
+    },
+    "answer": "C"
+  },
+  "pageeeaaw_13_3": {
+    "question": "Physical incompatibility can result in change in:",
+    "options": {
+      "A": "Color, odor, taste, viscosity",
+      "B": "Therapeutic effect only",
+      "C": "Chemical structure only",
+      "D": "Drug metabolism"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_14_3": {
+    "question": "What percentage of compound tragacanth is recommended as suspending agent?",
+    "options": {
+      "A": "0.5% W/V",
+      "B": "2% W/V",
+      "C": "5% W/V",
+      "D": "10% W/V"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_15_3": {
+    "question": "What causes precipitation of hydrophilic colloids?",
+    "options": {
+      "A": "Addition of water",
+      "B": "Addition of high concentration alcohol or salts",
+      "C": "Heating",
+      "D": "Dilution"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_16_2": {
+    "question": "How can tincture benzoin precipitation be prevented?",
+    "options": {
+      "A": "Add with rapid stirring",
+      "B": "Heat mixture",
+      "C": "Add alcohol",
+      "D": "Change pH"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_17_3": {
+    "question": "What decreases benzoic acid solubility by salting out?",
+    "options": {
+      "A": "NaCl or KCl",
+      "B": "Glucose",
+      "C": "Alcohol",
+      "D": "Water"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_18_2": {
+    "question": "What factors lead to immiscibility?",
+    "options": {
+      "A": "Complete mixing",
+      "B": "Correct surfactant use",
+      "C": "Incomplete mixing or incorrect surfactant use",
+      "D": "Proper storage"
+    },
+    "answer": "C"
+  },
+  "pageeeaaw_20_3": {
+    "question": "Which is an example of eutectic mixture?",
+    "options": {
+      "A": "Phenol with chloral hydrate",
+      "B": "NaCl in water",
+      "C": "Sugar in tea",
+      "D": "Oil in water"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_20_4": {
+    "question": "How can eutaxia problem be solved?",
+    "options": {
+      "A": "By heating",
+      "B": "By adsorbing constituents on inert solids",
+      "C": "By adding water",
+      "D": "By freezing"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_21_4": {
+    "question": "What migrates from PVC bags to blood?",
+    "options": {
+      "A": "DEHP plasticizer",
+      "B": "Glass particles",
+      "C": "Metal ions",
+      "D": "Antioxidants"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_22_2": {
+    "question": "What can permeate through silicone rubber?",
+    "options": {
+      "A": "Water vapor",
+      "B": "Metals",
+      "C": "Proteins",
+      "D": "Cells"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_24_3": {
+    "question": "When might weak base solutions precipitate?",
+    "options": {
+      "A": "When pH is lowered",
+      "B": "When pH is raised",
+      "C": "When diluted",
+      "D": "When heated"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_25_3": {
+    "question": "What can cause bottles to explode?",
+    "options": {
+      "A": "Carbon dioxide liberation",
+      "B": "Oxygen absorption",
+      "C": "Water evaporation",
+      "D": "Light exposure"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_26_3": {
+    "question": "What is an example of hidden incompatibility?",
+    "options": {
+      "A": "Turbidity",
+      "B": "Diazepam sorption onto plastic",
+      "C": "Color change",
+      "D": "Gas evolution"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_27_3": {
+    "question": "What is preventable incompatibility?",
+    "options": {
+      "A": "Can be prevented by changing mixing order",
+      "B": "Cannot be prevented",
+      "C": "Always desirable",
+      "D": "Requires substitution of ingredients"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_29_2": {
+    "question": "Why might CNS stimulants be added to antihistaminics?",
+    "options": {
+      "A": "To increase drowsiness",
+      "B": "To overcome drowsiness",
+      "C": "To enhance allergic reactions",
+      "D": "To reduce cost"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_30_3": {
+    "question": "What is tincture myrrh used for when precipitated with water?",
+    "options": {
+      "A": "Injection",
+      "B": "Gargle",
+      "C": "Ointment",
+      "D": "Capsule"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_32_3": {
+    "question": "Which IV fluids frequently cause incompatibilities with added drugs?",
+    "options": {
+      "A": "Normal saline only",
+      "B": "Fluids with amino acids, mannitol or sodium bicarbonate",
+      "C": "Sterile water only",
+      "D": "Dextrose 5% only"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_6_3": {
+    "question": "What type of interaction is altered metabolism?",
+    "options": {
+      "A": "Pharmacokinetic",
+      "B": "Pharmacodynamic",
+      "C": "Physical",
+      "D": "Therapeutic only"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_6_4": {
+    "question": "Which is a synergistic effect example?",
+    "options": {
+      "A": "1+1=2",
+      "B": "1+1>2",
+      "C": "1+1<1",
+      "D": "1+1=0"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_12_2": {
+    "question": "What happens when demulcents and irritants are combined?",
+    "options": {
+      "A": "Enhanced effect",
+      "B": "Opposing effects",
+      "C": "No interaction",
+      "D": "Chemical reaction"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_18_3": {
+    "question": "How should immiscible liquid products be stored?",
+    "options": {
+      "A": "In refrigerator always",
+      "B": "At room temperature to prevent separation",
+      "C": "In freezer",
+      "D": "In sunlight"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_19_3": {
+    "question": "What emulsifying agent is used in corrected castor oil emulsion?",
+    "options": {
+      "A": "Acacia",
+      "B": "Alcohol",
+      "C": "Salt",
+      "D": "Sugar"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_22_3": {
+    "question": "What can be lost from polyethylene containers by permeation?",
+    "options": {
+      "A": "Benzyl alcohol and chloroxylenol",
+      "B": "Water only",
+      "C": "Metals",
+      "D": "Proteins"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_24_4": {
+    "question": "What type of interaction is cation-anion interaction?",
+    "options": {
+      "A": "Ionic interaction",
+      "B": "Covalent bonding",
+      "C": "Hydrogen bonding",
+      "D": "Van der Waals"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_25_4": {
+    "question": "What reacts in Maillard reaction?",
+    "options": {
+      "A": "Aldehyde group of sugars and amines",
+      "B": "Acids and bases",
+      "C": "Alcohols and esters",
+      "D": "Fats and oils"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_28_2": {
+    "question": "What are the types of intentional incompatibilities?",
+    "options": {
+      "A": "Therapeutic, Chemical, Physical",
+      "B": "Oral, Topical, Injectable",
+      "C": "Acute, Chronic, Subacute",
+      "D": "Minor, Major, Severe"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_30_4": {
+    "question": "What produces effervescence in mixtures?",
+    "options": {
+      "A": "CO2 gas",
+      "B": "O2 gas",
+      "C": "H2 gas",
+      "D": "N2 gas"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_31_3": {
+    "question": "What should pharmacists do regarding oral liquid admixtures?",
+    "options": {
+      "A": "Always prepare them",
+      "B": "Explain hazards and recommend separate preparations",
+      "C": "Ignore possible interactions",
+      "D": "Change all to solid dosage forms"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_5_3": {
+    "question": "Where do pharmacokinetic interactions occur?",
+    "options": {
+      "A": "During ADME processes",
+      "B": "Only during absorption",
+      "C": "Only during distribution",
+      "D": "Only during excretion"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_10_2": {
+    "question": "When do pharmacodynamic interactions occur?",
+    "options": {
+      "A": "Between drugs with similar or opposite effects",
+      "B": "Only with same chemical class",
+      "C": "Only with different routes",
+      "D": "Only in elderly"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_13_4": {
+    "question": "What is Eutexia?",
+    "options": {
+      "A": "Liquification of mixed solids",
+      "B": "Mixing of liquids",
+      "C": "Chemical reaction",
+      "D": "Therapeutic interaction"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_23_3": {
+    "question": "Which chemical change involves breakdown by water?",
+    "options": {
+      "A": "Hydrolysis",
+      "B": "Oxidation",
+      "C": "Polymerization",
+      "D": "Complexation"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_31_4": {
+    "question": "What may result from topical incompatibilities?",
+    "options": {
+      "A": "Improved stability always",
+      "B": "Adverse stability changes or altered clinical effects",
+      "C": "No effect on skin",
+      "D": "Enhanced absorption always"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_9_4": {
+    "question": "What can enzyme induction do?",
+    "options": {
+      "A": "Increase drug metabolism",
+      "B": "Decrease drug metabolism",
+      "C": "No effect on metabolism",
+      "D": "Only affect absorption"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_11_5": {
+    "question": "What is 1+1<1 an example of?",
+    "options": {
+      "A": "Additive effect",
+      "B": "Synergistic effect",
+      "C": "Antagonistic effect",
+      "D": "No effect"
+    },
+    "answer": "C"
+  },
+  "pageeeaaw_14_4": {
+    "question": "What is the role of tragacanth in chalk mixture?",
+    "options": {
+      "A": "Sweetening agent",
+      "B": "Suspending agent",
+      "C": "Preservative",
+      "D": "Colorant"
+    },
+    "answer": "B"
+  },
+  "pageeeaaw_16_3": {
+    "question": "What is in tincture benzoin compound that causes precipitation?",
+    "options": {
+      "A": "Resins",
+      "B": "Sugars",
+      "C": "Proteins",
+      "D": "Metals"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_20_5": {
+    "question": "What does ibuprofen form eutectic mixtures with?",
+    "options": {
+      "A": "Stearic acid or magnesium stearate",
+      "B": "Water only",
+      "C": "Alcohol only",
+      "D": "Sugar only"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_21_5": {
+    "question": "What packaging doesn't contain plasticizers?",
+    "options": {
+      "A": "Ethyl vinyl acetate bags",
+      "B": "PVC bags",
+      "C": "Glass only",
+      "D": "Metal containers"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_24_5": {
+    "question": "What may ionic interactions lead to?",
+    "options": {
+      "A": "Precipitation or partial inactivation",
+      "B": "Always improved solubility",
+      "C": "Color change only",
+      "D": "Gas formation"
+    },
+    "answer": "A"
+  },
+  "pageeeaaw_27_4": {
+    "question": "What requires ingredient substitution?",
+    "options": {
+      "A": "Permissible incompatibility",
+      "B": "Preventable incompatibility",
+      "C": "Absolute incompatibility",
+      "D": "Intentional incompatibility"
+    },
+    "answer": "C"
+  },
+  "pageeeaaw_32_4": {
+    "question": "What may happen when IV injections are added to infusion fluids?",
+    "options": {
+      "A": "Always improved stability",
+      "B": "Physicochemical interactions with adverse changes",
+      "C": "No effect",
+      "D": "Always better therapeutic effect"
+    },
+    "answer": "B"
   }
+  
 };
 export const medicalTerminologyComprehensive: QuestionItem[] =
   shuffleQuestions(baseQuestions);
